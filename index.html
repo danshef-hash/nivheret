@@ -1,0 +1,884 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>נבחרת הפרקים</title>
+<meta name="description" content="פרקי פודקאסטים בעברית, כל אחד עם פוסטר משלו.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0d0d0f">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<style>
+@font-face{font-family:'Heebo';font-weight:400;font-display:swap;src:url(fonts/heebo-hebrew-400-normal.woff2) format('woff2');unicode-range:U+0307-0308,U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F}
+@font-face{font-family:'Heebo';font-weight:400;font-display:swap;src:url(fonts/heebo-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2011-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Heebo';font-weight:500;font-display:swap;src:url(fonts/heebo-hebrew-500-normal.woff2) format('woff2');unicode-range:U+0307-0308,U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F}
+@font-face{font-family:'Heebo';font-weight:500;font-display:swap;src:url(fonts/heebo-latin-500-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2011-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Heebo';font-weight:600;font-display:swap;src:url(fonts/heebo-hebrew-600-normal.woff2) format('woff2');unicode-range:U+0307-0308,U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F}
+@font-face{font-family:'Heebo';font-weight:600;font-display:swap;src:url(fonts/heebo-latin-600-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2011-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Heebo';font-weight:700;font-display:swap;src:url(fonts/heebo-hebrew-700-normal.woff2) format('woff2');unicode-range:U+0307-0308,U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F}
+@font-face{font-family:'Heebo';font-weight:700;font-display:swap;src:url(fonts/heebo-latin-700-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2011-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Karantina';font-weight:700;font-display:swap;src:url(fonts/karantina-hebrew-700-normal.woff2) format('woff2');unicode-range:U+0307-0308,U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F}
+@font-face{font-family:'Karantina';font-weight:700;font-display:swap;src:url(fonts/karantina-latin-700-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2011-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Bellefair';font-weight:400;font-display:swap;src:url(fonts/bellefair-hebrew-400-normal.woff2) format('woff2');unicode-range:U+0307-0308,U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F}
+@font-face{font-family:'Bellefair';font-weight:400;font-display:swap;src:url(fonts/bellefair-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2011-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Suez One';font-weight:400;font-display:swap;src:url(fonts/suez-one-hebrew-400-normal.woff2) format('woff2');unicode-range:U+0307-0308,U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F}
+@font-face{font-family:'Suez One';font-weight:400;font-display:swap;src:url(fonts/suez-one-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2011-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Frank Ruhl Libre';font-weight:900;font-display:swap;src:url(fonts/frank-ruhl-libre-hebrew-900-normal.woff2) format('woff2');unicode-range:U+0307-0308,U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F}
+@font-face{font-family:'Frank Ruhl Libre';font-weight:900;font-display:swap;src:url(fonts/frank-ruhl-libre-latin-900-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2011-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+</style>
+<style>
+:root{--bg:#0d0d0f;--ink:#fff;--soft:#b9b9bf;--panel:#1b1b1f;--line:#ffffff24;--pad:max(18px,4vw);color-scheme:dark}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.5 Heebo,Arial,sans-serif;overflow-x:clip;padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))}
+h1,h2,h3,p{margin:0}h2{font-size:22px;font-weight:700;line-height:1.2;letter-spacing:-.01em}a{color:inherit}button,input,textarea{font:inherit;color:inherit}button{border:0;background:none;padding:0;cursor:pointer;text-align:inherit}img{display:block}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}[hidden]{display:none!important}.soft{color:var(--soft)}.small{font-size:15px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:52px;padding:0 22px;border-radius:8px;background:#fff;color:#0d0d0f;font-weight:700;font-size:17px;text-decoration:none;white-space:nowrap}.btn svg{width:22px;height:22px;fill:currentColor}.btn:disabled{opacity:.5}
+.dim{background:#6d6d7894;color:#fff}.acts{display:flex;gap:10px;flex-wrap:wrap}
+.pill{flex:none;min-height:44px;padding:0 16px;border-radius:22px;background:var(--panel);font-weight:500;white-space:nowrap}.pill[aria-pressed=true]{background:#fff;color:#0d0d0f}
+.strip{display:flex;gap:10px;overflow-x:auto;scrollbar-width:none;padding-inline:var(--pad);scroll-padding-inline:var(--pad);scroll-snap-type:x proximity}.strip::-webkit-scrollbar{display:none}.strip>*{scroll-snap-align:start}
+input,textarea{display:block;width:100%;border:0;border-radius:10px;background:var(--panel);padding:14px 16px}textarea{min-height:104px;resize:vertical}::placeholder{color:#a5a5ad;opacity:1}
+
+/* a poster: painting, veil in its own dark tone, designed title */
+.poster{position:relative;display:block;aspect-ratio:2/3;border-radius:10px;overflow:hidden;background:var(--d);container-type:inline-size;text-decoration:none;color:#fff;transition:scale .25s}
+.poster:active{scale:.965}.poster img{width:100%;height:100%;object-fit:cover}
+.poster::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,var(--d) 3%,color-mix(in srgb,var(--d) 84%,transparent) 24%,color-mix(in srgb,var(--d) 30%,transparent) 46%,transparent 62%)}
+.tt{display:block;text-align:center;color:var(--l);opacity:0;transition:opacity .5s}.ready .tt{opacity:1}.tt span{display:block;white-space:nowrap}
+.poster .tt{position:absolute;z-index:1;inset:auto 0 5cqw;text-shadow:0 .4cqw 3cqw var(--d)}
+.k{font-family:Karantina,Heebo,sans-serif;font-weight:700;line-height:.84}.b{font-family:Bellefair,"Frank Ruhl Libre",serif;font-weight:400;line-height:1;-webkit-text-stroke:.013em currentColor}.f{font-family:"Frank Ruhl Libre",David,serif;font-weight:900;line-height:.94;letter-spacing:-.02em}.s{font-family:"Suez One","Frank Ruhl Libre",serif;font-weight:400;line-height:1}
+.tt .lo{color:#fff;font-weight:inherit;line-height:1.12;opacity:.94}.k .lo{line-height:1}
+.new{position:absolute;z-index:2;top:8px;inset-inline-start:8px;background:#fff;color:#0d0d0f;font-weight:700;font-size:13px;line-height:22px;padding-inline:7px;border-radius:4px}
+
+/* billboard */
+#bill{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;background:#000}#bill::-webkit-scrollbar{display:none}
+.slide{position:relative;flex:0 0 100%;height:min(88svh,860px);min-height:540px;scroll-snap-align:start;scroll-snap-stop:always;overflow:hidden;container-type:inline-size;background:var(--d)}
+.slide .pic{position:absolute;inset:0;overflow:hidden}.slide .pic img{width:100%;aspect-ratio:2/3;object-fit:cover;transform-origin:50% 30%}
+.on .pic img{animation:push 16s cubic-bezier(.2,.4,.3,1) both}@keyframes push{from{transform:scale(1.16)}to{transform:scale(1)}}
+.slide::after,.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,var(--bg) 0,color-mix(in srgb,var(--d) 90%,transparent) 24%,color-mix(in srgb,var(--d) 32%,transparent) 46%,transparent 60%),linear-gradient(to bottom,#0009,transparent 16%);pointer-events:none}
+.slide .copy{position:absolute;z-index:2;inset:auto 0 30px;padding-inline:20px;text-align:center}
+.slide .tt,.hero .tt{text-shadow:0 2px 26px var(--d)}.slide .line{margin:12px auto 16px;font-size:18px;line-height:1.4;max-width:32ch;text-wrap:balance}
+.slide .acts,.hero+.body>.acts{flex-wrap:nowrap}.slide .btn{flex:1}
+.on .tt .hi{animation:rise 1.1s cubic-bezier(.16,.8,.24,1) both}.on .tt .lo{animation:rise 1.1s .18s cubic-bezier(.16,.8,.24,1) both}.on .line,.on .acts{animation:rise 1s .34s cubic-bezier(.16,.8,.24,1) both}@keyframes rise{from{opacity:0;translate:0 26px}}
+.bars{display:flex;gap:6px;justify-content:center;margin-top:-18px;position:relative;z-index:3}.bars button{width:34px;height:36px;display:grid;align-items:center}.bars i{height:3px;border-radius:2px;background:#ffffff45;overflow:hidden;display:block}.bars i::after{content:"";display:block;height:100%;background:#fff;scale:0 1;transform-origin:100% 50%}.bars [aria-current] i::after{scale:1}.auto .bars [aria-current] i::after{animation:fill 9s linear both}@keyframes fill{from{scale:0 1}}
+#dust{position:absolute;inset:0 0 auto;width:100%;height:min(88svh,860px);z-index:2;pointer-events:none}
+.grain{position:absolute;inset:0;z-index:1;opacity:.1;pointer-events:none;mix-blend-mode:normal}
+.brand{position:absolute;z-index:4;inset:calc(12px + env(safe-area-inset-top,0px)) var(--pad) auto;font:700 30px/1 Karantina,Heebo,sans-serif;text-shadow:0 1px 12px #000a}
+
+.rowh{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding:30px var(--pad) 11px}.rowh a{min-height:44px;margin-block:-11px;display:inline-flex;align-items:center;text-decoration:none;color:var(--soft);font-weight:500;flex:none}
+.strip .poster{flex:0 0 clamp(134px,39vw,196px)}.strip.big .poster{flex-basis:clamp(210px,62vw,300px);border-radius:14px}
+.tile{position:relative;flex:0 0 clamp(150px,44vw,230px);aspect-ratio:16/10;border-radius:10px;overflow:hidden;background:var(--d);text-decoration:none;color:#fff;display:block}.tile img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}.tile::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,#000c,#0002 75%)}.tile b{position:absolute;z-index:1;inset:auto 0 6px;text-align:center;font:400 34px/1 Bellefair,"Frank Ruhl Libre",serif}
+.duo{position:relative;flex:0 0 min(84vw,430px);aspect-ratio:16/11;border-radius:14px;overflow:hidden;background:#000;text-decoration:none;color:#fff;display:block}
+.half{position:absolute;inset:0;overflow:hidden}.half img{position:absolute;top:0;width:58%;height:100%;object-fit:cover;object-position:50% 28%}.half.r{clip-path:polygon(56% 0,100% 0,100% 100%,44% 100%)}.half.r img{right:0}.half.l{clip-path:polygon(0 0,55.200% 0,43.200% 100%,0 100%)}.half.l img{left:0}
+.duo::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,#000e 4%,#0006 48%,#0001)}.duo b{position:absolute;z-index:1;inset:auto 14px 14px;text-align:center;font:900 clamp(25px,7vw,34px)/1 "Frank Ruhl Libre",David,serif;letter-spacing:-.02em;text-wrap:balance}
+
+/* one episode */
+.hero{position:relative;height:min(74svh,760px);min-height:460px;overflow:hidden;container-type:inline-size;background:var(--d)}.hero .pic{position:absolute;inset:0}.hero .pic img{width:100%;aspect-ratio:2/3;object-fit:cover;will-change:transform}
+.cap{position:absolute;z-index:2;inset:auto 0 18px;container-type:inline-size}
+.body{position:relative;z-index:2;padding-inline:var(--pad);max-width:760px;margin-inline:auto}
+.facts{display:flex;flex-wrap:wrap;gap:2px 14px;justify-content:center;text-align:center;color:var(--soft);margin-bottom:18px}.facts b{color:#fff;font-weight:600}
+.body .play{flex:1}.icon{flex:0 0 auto;min-width:92px;padding-inline:14px}@media(max-width:374px){.btn{font-size:16px;padding-inline:14px}}
+.lead{font-size:22px;line-height:1.38;font-weight:500;margin-top:24px;text-wrap:pretty}.can{margin-top:20px}.can b,.two b{display:block;color:var(--soft);font-weight:500;font-size:15px;margin-bottom:2px}.can p{font-size:18px}
+.also{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}.also a{text-decoration:none;display:inline-flex;align-items:center}.art{margin-top:26px;color:var(--soft);font-size:15px}
+.back{position:fixed;z-index:9;top:calc(10px + env(safe-area-inset-top,0px));inset-inline-start:12px;width:46px;height:46px;border-radius:50%;background:#000a;display:grid;place-items:center}.back svg{width:24px;height:24px;fill:none;stroke:#fff;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(max(134px,min(40vw,180px)),1fr));gap:12px;padding-inline:var(--pad)}.grid .tile{width:100%}
+.lid{position:relative;height:min(46svh,420px);min-height:280px;overflow:hidden;background:var(--d)}.lid img{width:100%;height:100%;object-fit:cover;object-position:50% 25%}.lid::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,var(--bg),#0000 70%)}.lid h1{position:absolute;z-index:1;inset:auto 0 10px;text-align:center;font:400 clamp(64px,21vw,150px)/1 Bellefair,"Frank Ruhl Libre",serif}
+.lid h1.long{font-size:clamp(42px,12vw,90px)}.sum{padding:0 var(--pad) 16px;text-align:center;color:var(--soft)}
+.topz{padding:calc(18px + env(safe-area-inset-top,0px)) var(--pad) 12px}.topz h1{font:700 52px/1 Karantina,Heebo,sans-serif}#q{height:58px;font-size:19px;margin-top:12px;-webkit-appearance:none;appearance:none}.strip+.strip{margin-top:10px}.count{padding:20px var(--pad) 12px;font-weight:600}
+.wide{padding:20px var(--pad) 0}.box{margin:34px var(--pad) 0;background:var(--panel);border-radius:14px;padding:22px 18px}.box p{margin-top:8px}.box .acts{margin-top:14px}.hit{padding-block:18px;border-top:1px solid var(--line)}.hit h3{font-size:21px;line-height:1.2}.hit .acts{margin-top:12px}#dres{margin-top:14px}
+.said{display:grid;grid-template-columns:86px minmax(0,1fr);gap:14px;padding-block:14px;border-top:1px solid var(--line);align-items:start}.said textarea{min-height:128px}
+
+/* two worlds face to face */
+.stage{position:relative;height:min(70svh,640px);min-height:430px;background:#000;overflow:hidden}.stage .half img{animation:push 14s cubic-bezier(.2,.4,.3,1) both}.stage::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,var(--bg) 0,#0d0d0fb8 30%,#0d0d0f2e 58%,#0006)}
+.stage h1{position:absolute;z-index:2;inset:auto var(--pad) 16px;text-align:center;font:900 clamp(38px,11vw,84px)/.96 "Frank Ruhl Libre",David,serif;letter-spacing:-.03em;text-wrap:balance}
+.stage .n{position:absolute;z-index:2;top:calc(70px + env(safe-area-inset-top,0px));width:46%;text-align:center;font:400 clamp(27px,7.500vw,52px)/1 Bellefair,"Frank Ruhl Libre",serif;text-shadow:0 1px 16px #000,0 0 3px #0008}.stage .n:nth-of-type(3){right:2%}.stage .n:nth-of-type(4){left:2%}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:0 22px;padding-inline:var(--pad);max-width:900px;margin:10px auto 0}.two>div{padding-block:9px}.two h3{font:900 clamp(25px,7.200vw,44px)/1 "Frank Ruhl Libre",David,serif}.two .poster{width:100%;margin-top:6px}.two a:not(.poster){display:inline-flex;min-height:44px;align-items:center;text-underline-offset:4px}
+
+nav{position:fixed;z-index:8;inset:auto 0 0;display:grid;grid-template-columns:repeat(4,1fr);background:#0d0d0ff2;border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom,0px)}nav a{display:grid;justify-items:center;align-content:center;gap:3px;min-height:62px;font-size:13px;text-decoration:none;color:#a5a5ad}nav svg{width:25px;height:25px;fill:currentColor}nav a[aria-current]{color:#fff;font-weight:600}
+#intro{position:fixed;inset:0;z-index:20;background:#000;display:grid;place-items:center;animation:out .5s 1.500s both}#intro b{font:700 clamp(68px,20vw,170px)/.84 Karantina,Heebo,sans-serif;text-align:center;color:transparent;background:linear-gradient(100deg,#5a5a60 38%,#fff 50%,#5a5a60 62%) 130% 0/260% 100% no-repeat;-webkit-background-clip:text;background-clip:text;animation:sweep 1.700s cubic-bezier(.4,0,.2,1) both,grow 2.200s linear both}@keyframes sweep{to{background-position:-10% 0}}@keyframes grow{from{scale:.94}to{scale:1.05}}@keyframes out{to{opacity:0;visibility:hidden}}
+::view-transition-group(*){animation-duration:.46s;animation-timing-function:cubic-bezier(.2,.85,.25,1)}::view-transition-old(poster),::view-transition-new(poster){height:100%;object-fit:cover}
+@media(min-width:900px){body{padding:0 0 60px}nav{inset:0 auto auto 0;display:flex;gap:8px;background:none;border:0;padding:14px 4vw}nav a{min-height:44px;padding-inline:12px;font-size:16px;text-shadow:0 1px 10px #000}nav svg{display:none}
+.slide .pic img,.hero .pic img{height:100%;aspect-ratio:auto;object-position:50% 12%}.slide .pic{inset:0 auto 0 0;width:64%;-webkit-mask:linear-gradient(to left,transparent,#000 45%);mask:linear-gradient(to left,transparent,#000 45%)}.slide .copy{inset:auto 4vw 70px auto;width:40vw;container-type:inline-size;padding:0}.slide::after{background:linear-gradient(to top,var(--bg),transparent 30%)}.slide{background:var(--bg)}.hero .pic{inset:0 auto 0 0;width:60%;-webkit-mask:linear-gradient(to left,transparent,#000 50%);mask:linear-gradient(to left,transparent,#000 50%)}.hero{background:var(--bg)}.hero::after{background:linear-gradient(to top,var(--bg),transparent 34%)}.cap{inset:auto 4vw 40px auto;width:42vw}.back{top:70px;inset-inline-start:3vw}.topz{padding-top:70px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after,::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important;transition:none!important;scroll-behavior:auto!important}#intro{display:none}}
+</style>
+</head>
+<body>
+<div id="intro" hidden aria-hidden="true"><b>נבחרת<br>הפרקים</b></div>
+<button class="back" id="back" hidden aria-label="חזרה"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+<main>
+<section id="v-home" style="position:relative"><div class="brand">נבחרת הפרקים</div><div id="bill" tabindex="0" role="group" aria-label="פרקים מומלצים"></div><canvas id="dust" aria-hidden="true"></canvas><div class="bars" id="bars"></div><div id="rows"></div></section>
+<section id="v-one" hidden></section>
+<section id="v-list" hidden></section>
+<section id="v-find" hidden>
+  <div class="topz"><h1>מה בא לך לשמוע?</h1><input id="q" type="search" autocomplete="off" placeholder="רעיון, אדם, תרבות, שאלה" aria-label="חיפוש פרק"></div>
+  <div class="strip" id="filt" role="group" aria-label="סינון לפי אורך ונושא"></div>
+  <p class="count" id="count" aria-live="polite"></p><div class="grid" id="found"></div><div class="acts wide" id="end"></div>
+  <div class="box" id="deep" hidden><h2>לחפש גם ברשת</h2><p id="dsub" class="soft"></p><div class="acts"><button class="btn" id="web">לחפש ברשת</button><button class="btn dim" id="mean">לפי משמעות, במאגר</button></div><p id="dmsg" aria-live="polite"></p><div id="dres"></div></div>
+</section>
+<section id="v-debates" hidden><div class="topz"><h1>מחלוקות</h1><p class="soft">שאלה אחת, שני עולמות, זה לצד זה.</p></div><div class="grid" id="dall" style="grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr))"></div></section>
+<section id="v-duel" hidden></section>
+<section id="v-mine" hidden><div class="topz"><h1>שלי</h1></div><div id="mine"></div></section>
+</main>
+<nav aria-label="מסכים"><a href="#home"><svg viewBox="0 0 24 24"><path d="M12 3 3 10.500V21h6.500v-6h5v6H21V10.500z"/></svg>בית</a><a href="#find"><svg viewBox="0 0 24 24"><path d="M10.500 3a7.500 7.500 0 1 0 4.600 13.400l4.700 4.700 1.700-1.700-4.700-4.700A7.500 7.500 0 0 0 10.500 3Zm0 2.400a5.100 5.100 0 1 1 0 10.200 5.100 5.100 0 0 1 0-10.200Z"/></svg>חיפוש</a><a href="#debates"><svg viewBox="0 0 24 24"><path d="M3 4h9.500l-3 16H3zM14.500 4H21v16h-9.500z"/></svg>מחלוקות</a><a href="#mine"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4.500L6 21z"/></svg>שלי</a></nav>
+<script>
+{
+const $=i=>document.getElementById(i);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const CIRC={m:'יהדות ומחלוקות',t:'טכנולוגיה ו־AI',h:'היסטוריה ותרבויות',s:'הפתעות'};
+// id, circle, title, show, guest, minutes, platform, url, idea pair, reason, extra words, note
+const E=[
+['goodman','t','הקרב על תשומת הלב בעידן הבינה המלאכותית','עושים פילוסופיה','ד״ר מיכה גודמן',65,'Spreaker','https://www.spreaker.com/episode/hqrb-l-tswmt-hlb-b-ydn-hbynh-hml-kwtyt-d-r-mykh-gwdmn-wsym-pylwswpyh-think-drink-different--76528116','תשומת לב × שליטה','אם הטלפון נלחם על תשומת הלב שלך, מי בעצם מחליט על מה תחשוב?','תודעה טלפון מסך הרגל קשב'],
+['tzezana','t','האם הבינה המלאכותית תהרוג את כולנו?','עושים פילוסופיה','ד״ר רועי צזנה',76,'Spreaker','https://www.spreaker.com/episode/h-m-hbynh-hml-kwtyt-thrwg-t-kwlnw-d-r-rw-y-zznh-wsym-pylwswpyh-think-drink-different--76884924','כוח × אחריות','מה באמת מסוכן ב־AI, ומה עוד אפשר לעשות לפני שמאוחר.','סכנה עתיד אנושות'],
+['kaminitz','t','האם ניתן למדל את הנפש?','עושים תוכנה','שחר קמיניץ',0,'Apple Podcasts','https://podcasts.apple.com/il/podcast/%D7%94%D7%90%D7%9D-%D7%A0%D7%99%D7%AA%D7%9F-%D7%9C%D7%9E%D7%93%D7%9C-%D7%90%D7%AA-%D7%94%D7%A0%D7%A4%D7%A9-%D7%A2%D7%95%D7%A9%D7%99%D7%9D-%D7%AA%D7%95%D7%9B%D7%A0%D7%94/id1383642459?i=1000631418941','נפש × קוד','יזם תוכנה שהפך לסופר שואל אם מכונה יכולה להבין אדם עד הסוף.','ספרות רומן אדם מכונה AI'],
+['erlichson','t','האם המתמטיקה נפלה לידי ה־AI?','עושים תוכנה','ד״ר מייק ארליכסון',0,'אתר הפודקאסט','https://osimhistoria.com/podcast/%d7%94%d7%90%d7%9d-%d7%94%d7%9e%d7%aa%d7%9e%d7%98%d7%99%d7%a7%d7%94-%d7%a0%d7%a4%d7%9c%d7%94-%d7%9c%d7%99%d7%93%d7%99-%d7%94-ai-%d7%93%d7%a8-%d7%9e%d7%99%d7%99%d7%a7-%d7%90%d7%a8%d7%9c%d7%99/','הוכחה × מכונה','מכונה מפריכה השערות ותיקות. איך בודקים הוכחה ארוכה שאף אדם לא כתב?','אמת מדע ידיעה בינה מלאכותית'],
+['juniors','t','ג׳וניורים, תעסוקה ואפוקליפסות ה־AI','עושים תוכנה','דנה ממן ושלי נוי',0,'אתר הפודקאסט','https://osimhistoria.com/podcast/%d7%a4%d7%a8%d7%a7-%d7%a1%d7%a4%d7%99%d7%99%d7%a9%d7%9c-%d7%92%d7%95%d7%a0%d7%99%d7%95%d7%a8%d7%99%d7%9d-%d7%aa%d7%a2%d7%a1%d7%95%d7%a7%d7%94-%d7%95%d7%90%d7%a4%d7%95%d7%a7%d7%9c%d7%99%d7%a4%d7%a1/','עבודה × התחלה','מה קורה למי שרק מתחיל מקצוע, כשהמכונה כבר עושה את העבודה של מתחילים?','קריירה בינה מלאכותית כלכלה'],
+['hebrewai','t','מכונות דוברות עברית','עושים תוכנה','על מיזם Ivrit.AI',0,'אתר הפודקאסט','https://osimhistoria.com/podcast/%D7%9E%D7%9B%D7%95%D7%A0%D7%95%D7%AA-%D7%93%D7%95%D7%91%D7%A8%D7%95%D7%AA-%D7%A2%D7%91%D7%A8%D7%99%D7%AA-%D7%A2%D7%95%D7%A9%D7%99%D7%9D-%D7%AA%D7%95%D7%9B%D7%A0%D7%94-2/','שפה × מכונה','למה כל כך קשה ללמד מכונה עברית, ולמה אלפי מתנדבים מתעקשים לעשות את זה.','בינה מלאכותית התנדבות'],
+['deep','t','למידה עמוקה, חלק א׳','עושים היסטוריה','',44,'Spreaker','https://www.spreaker.com/episode/460-lmydh-mwqh-deep-learning-hlq-s-h-wsym-hystwryh--69745123','כישלון × פריצת דרך','רעיון משנות החמישים שנחשב מבוי סתום, עד שניסוי אחד הפך הכול.','בינה מלאכותית AI מדע רשתות'],
+['zoroaster','m','יוצר אור ובורא חושך: דת זרתוסטרא','דברי הימים, פרק 55','אילן אבקסיס',0,'אתר הפודקאסט','https://ilanabc.co.il/%d7%96%d7%a8%d7%aa%d7%95%d7%a1%d7%98%d7%a8%d7%90/','רע × בריאה','שני אלים נאבקים, או אל אחד שברא גם את הטוב וגם את הרע? כולל השוואה ליהדות.','זורואסטריות פרס טוב מלחמה חושך אור'],
+['christian','m','מה אתם יודעים על הנצרות? חלק 1','היסטוריה עם יובל מלחי, פרק 446','',0,'אתר הפודקאסט','https://historia.co.il/2021/01/18/%D7%A4%D7%A8%D7%A7-446-%D7%9E%D7%94-%D7%90%D7%AA%D7%9D-%D7%99%D7%95%D7%93%D7%A2%D7%99%D7%9D-%D7%A2%D7%9C-%D7%94%D7%A0%D7%A6%D7%A8%D7%95%D7%AA-%D7%97%D7%9C%D7%A7-1-%D7%A0%D7%A9%D7%9C%D7%97%D7%A0/','חטא × כפרה','על מה בדיוק מכפרים, ולמה זה דורש שאלוהים ייעשה אדם? בסיס להבנת המחלוקת.','ישו גאולה רע אדם'],
+['teshuva','m','התשובה ביהדות ובאסלאם','מוואל, פרק 72','זאב סולומון',38,'Apple Podcasts','https://podcasts.apple.com/us/podcast/%D7%A4%D7%A8%D7%A7-72-%D7%94%D7%AA%D7%A9%D7%95%D7%91%D7%94-%D8%A7%D9%84%D8%AA%D9%88%D8%A8%D8%A9-%D7%91%D7%99%D7%94%D7%93%D7%95%D7%AA-%D7%95%D7%91%D7%90%D7%A1%D7%9C%D7%90%D7%9D/id1700849906?i=1000788052673','חטא × תיקון','האם חרטה מספיקה? שתי דתות עונות על אותן שאלות, זו מול זו.','סליחה חרטה יום כיפור קוראן יצר'],
+['sufi','m','אהבה, דת וחכמת הלב של מיסטיקנים סופים','יהדות ואסלאם: מסע משותף','פרופ׳ שרה סבירי',0,'אתר הפודקאסט','https://telaviv360.sites.tau.ac.il/byvgrpyvt-vsprvt-1/%D7%90%D7%94%D7%91%D7%94%2C-%D7%93%D7%AA-%D7%95%D7%97%D7%9B%D7%9E%D7%AA-%D7%94%D7%9C%D7%91-%D7%A9%D7%9C-%D7%9E%D7%99%D7%A1%D7%98%D7%99%D7%A7%D7%A0%D7%99%D7%9D-%D7%A1%D7%95%D7%A4%D7%99%D7%9D-','לב × אלוהות','הזרם המיסטי באסלאם, שבו העבודה הרוחנית מתחילה בפתיחת הלב.','ענווה ביטול תפילה מיסטיקה קבלה אסלאם'],
+['buddha','m','יהדות ובודהיזם: חיבור או פיצוץ?','שיעור שני על דתות הדהרמה','הרב גיא אלאלוף',0,'YouTube','https://www.youtube.com/watch?v=3xusBpkKboY','סבל × השתחררות','רב בוחן את הבודהיזם: האם זו בכלל דת, ואיפה היא מתנגשת עם היהדות.','גוף אני הודו מזרח מדיטציה'],
+['phaedo','m','אפלטון: פיידון','עושים פילוסופיה','פרופ׳ מאיר בוזגלו',47,'Spreaker','https://www.spreaker.com/episode/pltwn-pyydwn-wrh-prwp-m-yr-bwzglw--75335245','גוף × נשמה','הדיאלוג על שעותיו האחרונות של סוקרטס, ועל השאלה מה בנו לא מת.','יוון מוות סוקרטס פילוסופיה'],
+['anatomy','m','האנטומיה של הנשמה','סדרה, כדאי להתחיל בפרק הראשון','הרב דרור שאול',0,'Spotify','https://open.spotify.com/show/1FMF0c7j7nsccIkBOGJXed','גוף × נשמה','האדם הוא חומר ורוח יחד. מה הנשמה צריכה, ומה פוגע בה? דרך סיפורים מהודו.','חומר חסידות נפש'],
+['kuzari','m','הכוזרי 26: למה השכל לא מספיק','על פילוסופיה ויהדות','איתן בן דוד',34,'אתר הפודקאסט','https://www.rlive.co.il/podcast/philosophy-and-judaism/47f87e086949a7317b3fa74d33e490c2','שכל × התגלות','החבר מבקר את הפילוסופים בשם אמת שהשכל לבדו לא מגיע אליה.','אריסטו רבי יהודה הלוי אמונה נבואה'],
+['stoa','m','על גדלות הרוח','אומנות החיים, פרק 192','ברק קידר',0,'אתר הפודקאסט','https://www.stoaisrael.com/post/%D7%A4%D7%A8%D7%A7-192-%D7%A2%D7%9C-%D7%92%D7%93%D7%9C%D7%95%D7%AA-%D7%94%D7%A8%D7%95%D7%97','גדלות × כעס','הסטואים מתאמנים לא להתכווץ מול דברים קטנים. ומה יגיד על זה העניו?','מידות ענווה סטואה יוון רומא','בדף יש טקסט. להאזנה, חפש את פרק 192 ב־Spotify.'],
+['confucius','m','מיהו קונפוציוס?','עושים פילוסופיה','פרופ׳ גליה פת שמיר',60,'Spreaker','https://www.spreaker.com/episode/myhw-qwnpwzyws-wrht-prwp-glyh-pt-smyr--75335203','מידות × יחסים','מהו אדם ראוי, לפי המורה שעיצב את סין.','סין מזרח אדם גדול מוסר'],
+['prayer','m','הדיפלומטיה של התפילה','רדיו תפילות','אלירן ארזי',0,'אתר הפודקאסט','https://awe-radio.schechter-gallery.com/','תפילה × טבע','איך מתפללים בתרבויות שבהן גם לטבע יש נפש, ומי שם החזק יותר.','אנימיזם אנתרופולוגיה','בדף יש רשימה ארוכה. חפש בה את שם הפרק.'],
+['socrates','m','סוקרטס ואפלטון: מן המיתוס אל הפילוסופיה, פרק 2','פילוסופיה ויהדות, תל אביב 360','פרופ׳ ארנה הררי',28,'Apple Podcasts','https://podcasts.apple.com/il/podcast/%D7%94%D7%9E%D7%A1%D7%A2-%D7%9E%D7%9F-%D7%94%D7%9E%D7%99%D7%AA%D7%95%D7%A1-%D7%90%D7%9C-%D7%94%D7%A4%D7%99%D7%9C%D7%95%D7%A1%D7%95%D7%A4%D7%99%D7%94-%D7%A4%D7%A8%D7%A7-2-%D7%A1%D7%95%D7%A7%D7%A8%D7%98%D7%A1-%D7%95%D7%90%D7%A4%D7%9C%D7%98%D7%95%D7%9F/id1823935157?i=1000810071635','ידיעה × טוב','סוקרטס מפרק מילים שכולם בטוחים שהם מבינים.','יוון רע שכל אמת'],
+['buber','m','מרטין בובר והחשיבה הדיאלוגית','עושים פילוסופיה','פרופ׳ רון מרגולין',77,'Spreaker','https://www.spreaker.com/episode/mrtyn-bwbr-whhsybh-hdy-lwgyt-wrh-prwp-rwn-mrgwlyn--75335231','אני × אתה','מה משתנה בחיים כשפוגשים אדם כ״אתה״ ולא כאובייקט.','יחסים חסידות זולת'],
+['macintyre','m','מקינטאייר: מעבר למידה הטובה','עושים פילוסופיה','ד״ר עמיחי עמית',63,'Spreaker','https://www.spreaker.com/episode/mqynt-yyr-m-br-lmydh-htwbh-bsytwp-m-hsprym-hgdwlym-wrh-d-r-myhy-myt--75335205','מידות × מוסר מודרני','למה ויכוחי מוסר לא נגמרים, והאם חזרה למידות היא התשובה.','אריסטו אופי אתיקה'],
+['against','m','פילוסופים נגד אלוהים','עושים פילוסופיה','ד״ר ג׳רמי פוגל',79,'Spreaker','https://www.spreaker.com/episode/pylwswpym-ngd-lwhym-wrh-d-r-g-rmy-pwgl--75335240','אמונה × ביקורת','המבקרים החריפים של האמונה. טוב למי שמחפש קושיות.','אתאיזם כפירה אמת'],
+['rambam','h','הרמב״ם בין יהדות לאסלאם','יהדות ואסלאם: מסע משותף','פרופ׳ שרה סטרומזה ופרופ׳ עומר מיכאליס',0,'Spotify','https://open.spotify.com/episode/0oOXphAF0HAW1R33RXpttX','יהדות × אסלאם','כמה מהרמב״ם צמח בתוך שיחה עם הוגים מוסלמים?','פילוסופיה שכל הלכה'],
+['spinoza','h','ברוך שפינוזה','עושים היסטוריה, פרק 465','',45,'Spreaker','https://www.spreaker.com/episode/465-brwk-spynwzh-wsym-hystwryh--71649688','חרם × השפעה','הוא עיצב את הפילוסופיה המודרנית. למה בישראל כמעט לא מכירים אותו?','אמונה טבע אלוהים'],
+['selassie','h','היילה סלאסי: הקיסר העצוב','עושים היסטוריה','',35,'Spreaker','https://www.spreaker.com/episode/hyyly-sl-sy-hqysr-h-zwb-wsym-hystwryh--76394124','מלך × משיח','קיסר אתיופיה האחרון, שיש מי שמאמינים עד היום באלוהותו.','אפריקה גאולה אתיופיה'],
+['heroes','h','המיתולוגיה היוונית, חלק 3','היסטוריה עם יובל מלחי, פרק 30','',0,'אתר הפודקאסט','https://historia.co.il/2011/06/09/%D7%94%D7%9E%D7%99%D7%AA%D7%95%D7%9C%D7%95%D7%92%D7%99%D7%94-%D7%94%D7%99%D7%95%D7%95%D7%A0%D7%99%D7%AA-%D7%97%D7%9C%D7%A7-%D7%92-2/','גבורה × כבוד','אכילס, אודיסאוס והסוס הטרויאני. מיהו גיבור בעיני היוונים?','יוון אדם גדול מלחמה'],
+['josephus','h','מי היה יוספוס פלביוס?','עושים פילוסופיה','ד״ר סטפני בינדר',71,'Spreaker','https://www.spreaker.com/episode/my-hyh-ywspws-plbyws-wrht-d-r-stpny-byndr--75335206','נאמנות × הישרדות','מפקד יהודי שעבר לרומאים, וכתב את הסיפור שאנחנו מכירים.','רומא מרד בית שני'],
+['mendel','h','משה מנדלסון וההרפתקן מטהיטי','עושים פילוסופיה','ד״ר ג׳רמי פוגל',125,'Spreaker','https://www.spreaker.com/episode/msh-mndlswn-whhrptqn-mthyty-l-hyhdwt-hn-wrh-sskhnw-bdrk-wsym-pylwswpyh-think-drink-different--77163941','יהדות × נאורות','שני אנשים שנעו בין עולמות, והיהדות הנאורה שנשכחה בדרך.','דת סובלנות'],
+['san','h','סאן: כינויי הכבוד של יפן','מילים ביפנית שאין בעברית','ד״ר הלנה גרינשפון',51,'Apple Podcasts','https://podcasts.apple.com/il/podcast/%D7%A1%D7%90%D7%9F-%D7%90%D7%99%D7%9A-%D7%9E%D7%A9%D7%AA%D7%9E%D7%A9%D7%99%D7%9D-%D7%A0%D7%9B%D7%95%D7%9F-%D7%91%D7%9B%D7%99%D7%A0%D7%95%D7%99%D7%99-%D7%9B%D7%91%D7%95%D7%93-%D7%9E%D7%99%D7%9C%D7%99%D7%9D-%D7%91%D7%99%D7%A4%D7%A0%D7%99%D7%AA-%D7%A9%D7%90%D7%99%D7%9F-%D7%91%D7%A2%D7%91%D7%A8%D7%99%D7%AA/id1875673133?i=1000774163426','אני × כבוד','תרבות שבה לא נותנים לעצמך תואר, וה״אני״ משתנה לפי מי שמולך.','ענווה יפן מזרח שפה'],
+['iran','h','ציר הזמן של איראן: מהשבטים הארים','זרש, פרק 14','ד״ר תמר עילם גינדין',0,'אתר הפודקאסט','https://podcast.zeresh.co.il/2018/05/14/iran-timeline-part-1/','נביא × היפוך','איך נביא אחד הפך את האלים הישנים לשדים, ואת החומר לזירת קרב.','פרס זרתוסטרא רע טוב זורואסטריות'],
+['luca','s','לוקה, האב הקדמון המשותף לכל החיים','עושים היסטוריה, פרק 462','',35,'Spreaker','https://www.spreaker.com/episode/462-lwqh-h-b-hqdmwn-hmswtp-lkl-hhyym-wsym-hystwryh--70525340','אחד × הכול','כל מה שחי הגיע מיצור אחד. מה אפשר לדעת עליו היום?','ביולוגיה מדע בריאה חיים'],
+['happy','s','כלכלת אושר','עושים פילוסופיה','ד״ר אריק שרמן',55,'Spreaker','https://www.spreaker.com/episode/klklt-wsr-l-hqsr-byn-ksp-l-wsr-wrh-d-r-ryq-srmn--75335200','כסף × אושר','כמה באמת אחד תלוי בשני, ומה זה אומר על איך כדאי לחיות.','חיים עושר סיפוק'],
+['anava','m','נתיב הענווה, מתוך נתיבות עולם למהר״ל','קול שידורי תורה, שיעור 6','הרב איתמר אלדר',0,'אתר הפודקאסט','https://torah.libsyn.com/-6-8','ענווה × פשיטות','המהר״ל על הענווה: האם היא מידה בין המידות, או משהו שעומד מתחת לכולן?','מהרל מידות עניו שפלות נתיבות עולם'],
+['shagar','m','הרב שג״ר לומד מהר״ל','נתיבות עולם ותפארת ישראל, סדרה','הרב שג״ר',0,'Spotify','https://open.spotify.com/show/2X9dLB9vXYCQinXGaPnfr7','מהר״ל × נפש','הקלטות מישיבת הר עציון: הוגה בן זמננו קורא את המהר״ל מבפנים.','מהרל תורה מידות פילוסופיה יהודית'],
+['rozin','m','נתיבות עולם למהר״ל','ישיבת ברכת משה, סדרה','הרב יונתן רוזין',0,'Spotify','https://open.spotify.com/show/07QeoKzugTNR0MFN6hqeMB','מידות × שורש','ספר המידות של המהר״ל, נתיב אחר נתיב, כתמונה שלמה של אדם.','מהרל תורה ענווה צדקה אמת'],
+['return','m','מהותה של התשובה','נתיבות עולם, נתיב התשובה','',0,'YouTube','https://www.youtube.com/watch?v=duFRbOcFkyE','תשובה × שורש','לפי המהר״ל, חזרה בתשובה היא תיקון של מעשה או חזרה למקום שממנו באת?','מהרל תיקון חטא חרטה'],
+['ramban','m','אין בהם טבע: הרמב״ן על הנס הנסתר','עשרה מאמרות, פרק 3','אלי דן ויעקב מתן',0,'אתר הפודקאסט','https://www.kikar.co.il/ten-utterances/smfeek','טבע × נס','אם הכול נס, מה נשאר מסיבה ותוצאה?','רמבן קבלה עילה עלול סיבה בריאה השגחה','אם הנגן לא נפתח בדף, חפש ״עשרה מאמרות״ ב־Spotify.'],
+['musar','m','תנועת המוסר: גדלות האדם מול שפלותו','עשרה מאמרות, פרק 6','אלי דן ויעקב מתן',0,'אתר הפודקאסט','https://www.kikar.co.il/Ten-articles/snkg4y','גדלות × שפלות','סלבודקה חינכה לגדלות, נובהרדוק לשפלות. שתיהן רצו אותו אדם?','מידות ענווה קלם סלנטר תיקון','אם הנגן לא נפתח בדף, חפש ״עשרה מאמרות״ ב־Spotify.'],
+['mesila','m','מה חובתו בעולמו: מסילת ישרים','עשרה מאמרות, פרק 4','אלי דן ויעקב מתן',0,'אתר הפודקאסט','https://www.kikar.co.il/ten-utterances/smvp6j','חובה × עונג','ההקדמה של הרמח״ל שואלת שאלה פשוטה: בשביל מה אתה כאן?','רמחל משמעות תכלית מידות','אם הנגן לא נפתח בדף, חפש ״עשרה מאמרות״ ב־Spotify.'],
+['hagat','m','חסד, גבורה, תפארת','המכללה התורנית','הרב מנחם מיידנצ׳יק',13,'אתר הפודקאסט','https://thetorahpodcast.net/rav-paz-shavit.html','ספירות × נפש','שלוש הספירות כשלושה כוחות שפועלים בתוך האדם. שיעור קצר.','קבלה חסידות חגת מידות תניא','בדף יש רשימה ארוכה. חפש בה את שם השיעור.'],
+['tfila','m','על התפילה','עושים פילוסופיה','פרופ׳ דליה מרקס',68,'Spreaker','https://www.spreaker.com/episode/l-htpylh-wrht-prwp-dlyh-mrqs--75335233','מילים × כוונה','למי מדברים כשמתפללים, ומה קורה למי שמדבר?','סידור כוונה לב'],
+['genesis','m','ספר בראשית','עושים פילוסופיה','ד״ר אורית אבנרי',87,'Spreaker','https://www.spreaker.com/episode/l-spr-br-syt-wrht-d-r-wryt-bnry-mtwk-hsprym-hgdwlym--75335318','ראשית × אדם','הסיפור שכולם מכירים, בקריאה איטית ומחודשת.','תנך בריאה אדם חוה מדרש'],
+['song','m','שיר השירים','עושים פילוסופיה','ד״ר אורית אבנרי',61,'Spreaker','https://www.spreaker.com/episode/syr-hsyrym-wrht-d-r-wryt-bnry--75335202','אהבה × קדושה','איך שיר אהבה גופני נכנס לכתבי הקודש?','תנך גוף לב תשוקה'],
+['guide','m','מורה נבוכים לרמב״ם','עושים פילוסופיה','פרופ׳ עומר מיכאליס',88,'Spreaker','https://www.spreaker.com/episode/mwrh-nbwkym-lrmb-m-wrh-prwp-wmr-myk-lys--75335260','תורה × פילוסופיה','הספר שנכתב למי שמאמין וחושב, ונקרע ביניהם.','רמבם שכל אמונה אריסטו נבואה'],
+['freud','m','פרויד: תרבות בלא נחת','עושים פילוסופיה','ד״ר עידו חברוני',66,'Spreaker','https://www.spreaker.com/episode/zygmwnd-prwyd-wtrbwt-bl-nht-wrh-d-r-ydw-hbrwny-bsytwp-m-hsprym-hgdwlym--75335228','יצר × תרבות','החברה מרסנת את היצר, והאדם משלם על זה. מה המחיר?','רע יצר הרע נפש אשמה'],
+['dao','m','חידת הדאו','עושים פילוסופיה','פרופ׳ גליה פת שמיר',88,'Spreaker','https://www.spreaker.com/episode/hydt-hd-w-wrht-prwp-glyh-pt-smyr--75335263','דרך × אי־עשייה','מה אם רוב המאמץ שלנו לתקן דברים רק מקלקל אותם?','סין מזרח טבע אמת'],
+['nt','m','הברית החדשה וראשית הנצרות','עושים פילוסופיה','פרופ׳ אביעד קליינברג',77,'Spreaker','https://www.spreaker.com/episode/hbryt-hhdsh-wr-syt-hnzrwt-wrh-prwp-by-d-qlyynbrg--75335268','יהדות × נצרות','איפה בדיוק נפרדו הדרכים, ומה כל צד לקח איתו?','ישו חטא גוף גאולה אדם'],
+['sharia','m','על השריעה','עושים פילוסופיה','פרופ׳ אוריה שביט',65,'Spreaker','https://www.spreaker.com/episode/l-hsry-h-wrh-prwp-wryh-sbyt--75335226','חוק × אמונה','גם באסלאם חיים לפי הלכה. במה היא דומה ובמה היא אחרת?','אסלאם הלכה מצוות'],
+['marvel','m','על המופלא','עושים פילוסופיה','ד״ר דודו רוטמן',80,'Spreaker','https://www.spreaker.com/episode/l-hmwpl-wrh-d-r-dwdw-rwtmn--75335246','פלא × היגיון','שדים, ניסים ויצורים: מה אנשים חיפשו בסיפורים האלה?','נס טבע סיפור קסם'],
+['stoic2','m','פילוסופיה סטואית לימים קשים','עושים פילוסופיה','ד״ר ג׳רמי פוגל',88,'Spreaker','https://www.spreaker.com/episode/pylwswpyh-stw-yt-lymym-qsym-wrh-d-r-g-rmy-pwgl--75335409','שליטה × השלמה','מה בידיים שלך ומה לא, ומה עושים עם החלק השני?','יוון רומא כעס מידות רוגע'],
+['emotions','m','האתיקה של הרגשות','עושים פילוסופיה','ד״ר עודד נעמן',77,'Spreaker','https://www.spreaker.com/episode/h-tyqh-sl-hrgswt-wrh-d-r-wdd-n-mn--75335288','רגש × צדק','האם יכול להיות רגש לא נכון, או שכל מה שמרגישים בסדר?','כעס לב מוסר מידות'],
+['vipassana','m','ויפאסנה ובודהיזם טיבטי','רדיו מהות החיים','דבורה צביאלי',91,'אתר הפודקאסט','https://eolradio.podbean.com/e/%d7%95%d7%99%d7%a4%d7%90%d7%a1%d7%a0%d7%94-%d7%95%d7%91%d7%95%d7%93%d7%94%d7%99%d7%96%d7%9d-%d7%98%d7%99%d7%91%d7%98%d7%99/','שתיקה × נפש','אישה שבחרה בהתבודדות ארוכה כדרך חיים מספרת מה מוצאים שם.','בודהיזם מדיטציה גוף מזרח תפילה אני'],
+['machines','t','עליית המכונות: AI, לאן?','עושים פילוסופיה','מתי מריאנסקי',64,'Spreaker','https://www.spreaker.com/episode/lyyt-hmkwnwt-wrh-mty-mry-nsqy--75335225','מכונה × אדם','לאן זה הולך, ומה מזה נוגע בך כבר היום?','בינה מלאכותית עתיד'],
+['matrix','t','האם אנחנו חיים במטריקס?','עושים פילוסופיה','פרופ׳ יונתן דובי',78,'Spreaker','https://www.spreaker.com/episode/h-m-nhnw-hyym-bmtryqs-wrh-prwp-ywntn-dwby--75335249','מציאות × הדמיה','איך היית יודע שהעולם אמיתי? פיזיקאי לוקח את השאלה ברצינות.','אמת סימולציה מחשב פיזיקה'],
+['fraud','t','הונאות באמצעות בינה מלאכותית','עושים היסטוריה, פרק 456','',82,'Spreaker','https://www.spreaker.com/episode/456-hwn-wt-b-mz-wt-bynh-ml-kwtyt-wsym-hystwryh--68794819','אמון × זיוף','כשאפשר לזייף קול ופנים, על מה עוד אפשר לסמוך?','AI אמת שקר מכונה הגנה'],
+['conway','t','משחק החיים של קונוויי','עושים היסטוריה, פרק 452','',42,'Spreaker','https://www.spreaker.com/episode/452-mshq-hhyym-sl-qwnwwy-wsym-hystwryh--67767383','חוק × חיים','כמה כללים פשוטים, ומהם צומח עולם שנראה חי.','בריאה מחשב מתמטיקה סיבה'],
+['quantum','t','תורת הקוונטים: משמעויות מדעיות ופילוסופיות','עושים פילוסופיה','פרופ׳ אילם גרוס',65,'Spreaker','https://www.spreaker.com/episode/twrt-hqwwntym-msm-wywt-md-ywt-wpylwswpywt-wrh-prwp-ylm-grws--75335215','סיבה × מקרה','האם לכל דבר יש סיבה? הפיזיקה כבר לא בטוחה.','טבע עילה עלול מדע אמת'],
+['japan','h','דת ותרבות ביפן','עושים פילוסופיה','איילת איידלברג',78,'Spreaker','https://www.spreaker.com/episode/dt-wtrbwt-bypn-wrht-yylt-yydlbrg--75335265','טקס × יומיום','איך נראים חיים שבהם הקדושה נמצאת בפרטים הקטנים?','יפן מזרח זן טבע תפילה'],
+['india','h','חפשו את עצמכם בהודו המיסטית','היסטוריה גדולה, בקטנה, פרק 8','ד״ר אייזיק לובלסקי',75,'Apple Podcasts','https://podcasts.apple.com/mt/podcast/8-%D7%97%D7%A4%D7%A9%D7%95-%D7%90%D7%AA-%D7%A2%D7%A6%D7%9E%D7%9B%D7%9D-%D7%91%D7%94%D7%95%D7%93%D7%95-%D7%94%D7%9E%D7%99%D7%A1%D7%98%D7%99%D7%AA-%D7%A2%D7%9D-%D7%93-%D7%A8-%D7%90%D7%99%D7%99%D7%96%D7%99%D7%A7-%D7%9C%D7%95%D7%91%D7%9C%D7%A1%D7%A7%D7%99/id1402508798?i=1000415607368','הודו × מערב','הודו הרוחנית שאנחנו מחפשים, כמה ממנה המציא המערב?','הינדואיזם יוגה מזרח אני'],
+['gandhi','h','גנדי וכינונה של הודו המודרנית','עושים פילוסופיה','ד״ר אייזיק לובלסקי',60,'Spreaker','https://www.spreaker.com/episode/mhtmh-gndy-wkynwnh-sl-hwdw-hmwdrnyt-wrh-d-r-yyzyq-lwblsqy--75335229','כוח × ויתור','איש אחד בלי צבא. איך ויתור הופך לכוח?','הודו אדם גדול ענווה מנהיג'],
+['ottoman','h','סיפורה של האימפריה העות׳מנית','עושים פילוסופיה','פרופ׳ אבנר וישניצר',68,'Spreaker','https://www.spreaker.com/episode/sypwrh-sl-h-ympryh-h-wt-mnyt-wrh-prwp-bnr-wysnyzr--75335227','שלטון × ריבוי','מאות שנים של עמים ודתות תחת שלטון אחד.','אסלאם תורכיה'],
+['ovid','h','המטמורפוזות של אובידיוס','עושים פילוסופיה','ד״ר עידו חברוני',54,'Spreaker','https://www.spreaker.com/episode/hmt-mpwrzwt-sl-wbydyws-bsytwp-m-hsprym-hgdwlym-wrh-d-r-ydw-hbrwny--75335254','צורה × שינוי','מיתוסים שבהם אדם הופך לעץ, לציפור או לכוכב. מה נשאר ממנו?','רומא יוון מיתולוגיה גוף אני'],
+['ledger','h','התשתית של הקפיטליזם: הנהלת חשבונות כפולה','עושים היסטוריה, פרק 454','',59,'Spreaker','https://www.spreaker.com/episode/454-htstyt-sl-hqpytlyzm-l-hnhlt-hsbwnwt-kpwlh-wsym-hystwryh--68200381','מספרים × אמון','המצאה משעממת מאיטליה של המאה ה־14, שאולי שינתה יותר ממהפכות.','כסף כלכלה'],
+['hollywood','h','היהודים שבנו את הוליווד','עושים היסטוריה, פרק 440','',49,'Spreaker','https://www.spreaker.com/episode/440-hyhwdym-sbnw-t-hwlywwd-wsym-hystwryh--64542262','זרות × חלום','זרים שלא קיבלו אותם המציאו את החלום של כולם.','אמריקה סיפור קולנוע'],
+['archimedes','h','ארכימדס','עושים היסטוריה, פרק 446','',40,'Spreaker','https://www.spreaker.com/episode/446-rkymds-s-h-wsym-hystwryh--66369004','רעיון × זמן','מתמטיקאי שהקדים את זמנו, וכתב יד שאבד.','יוון מדע מתמטיקה שכל'],
+['frankl','s','ויקטור פראנקל והחיפוש אחר משמעות','עושים פילוסופיה','מיכל יששכר',69,'Spreaker','https://www.spreaker.com/episode/wyqtwr-pr-nql-whhypws-hr-msm-wt-wrht-mykl-ysskr--75335261','משמעות × סבל','מה מחזיק אדם כשאין לו שליטה על שום דבר?','פסיכולוגיה חירות נפש'],
+['flow','s','מהי זרימה?','עושים פילוסופיה','פרופ׳ אורן קפלן',73,'Spreaker','https://www.spreaker.com/episode/mhy-zrymh-flow-wrh-prwp-wrn-qpln--75335223','ריכוז × שכחת עצמי','הרגעים שבהם האני נעלם והעבודה נעשית מעצמה.','קשב עבודה אושר ביטול פסיכולוגיה'],
+['animals','s','מה יש לבעלי חיים לומר?','עושים פילוסופיה','פרופ׳ עמיעל אילני',73,'Spreaker','https://www.spreaker.com/episode/mh-ys-lb-h-lwmr-wrh-prwp-my-l-ylny--75335236','שפה × חיה','אם גם הם מדברים, מה בעצם מיוחד באדם?','טבע מדע נפש'],
+['optimism','s','אופטימיות כבחירה מוסרית','עושים פילוסופיה','ד״ר יאיר בן דוד',64,'Spreaker','https://www.spreaker.com/episode/wptymywt-kbhyrh-mwsryt-wrh-d-r-y-yr-bn-dwd--75335216','תקווה × חובה','ומה אם אופטימיות היא לא מזג אלא החלטה?','אמונה משמעות מידות'],
+['unhappy','s','אושר לאנשים לא מאושרים','עושים פילוסופיה','רענן שקד',54,'Spreaker','https://www.spreaker.com/episode/wsr-l-nsym-l-m-wsrym-wrh-r-nn-sqd--75335207','אושר × כנות','אפשר לחיות טוב גם בלי להיות מאושר?','משמעות חיים'],
+['lonely','s','בדידות, מוח ובריאות','עושים פילוסופיה','אסתרינה טרכטנברג',75,'Spreaker','https://www.spreaker.com/episode/bdydwt-mwh-wbry-wt-wrht-strynh-trktnbrg--75335241','יחד × גוף','הבדידות לא נשארת בלב. היא נכנסת לגוף.','קהילה נפש מוח'],
+['alone','s','האם אנחנו לבד ביקום?','עושים פילוסופיה','פרופ׳ מריו ליביו',52,'Spreaker','https://www.spreaker.com/episode/h-m-nhnw-lbd-byqwm-wrh-prwp-mryw-lybyw--75335209','יקום × משמעות','ומה זה היה משנה באמונה שלך, אם היינו מגלים שלא?','מדע חלל בריאה'],
+['narrative','s','מהי פסיכולוגיה נרטיבית?','עושים פילוסופיה','ד״ר ניצה רסקין',60,'Spreaker','https://www.spreaker.com/episode/mhy-psykwlwgyh-nrtybyt-wrht-d-r-nyzh-rsqyn--75335222','סיפור × זהות','הסיפור שאתה מספר על עצמך, ומה קורה כשמספרים אותו אחרת.','אני נפש שינוי'],
+['community','s','על חשיבותה של קהילה','עושים פילוסופיה','ד״ר שמעון אזולאי',62,'Spreaker','https://www.spreaker.com/episode/l-hsybwth-sl-qhylh-wrh-d-r-sm-wn-zwl-y--75335208','יחיד × יחד','מה אדם מקבל מקהילה שהוא לא יכול לתת לעצמו?','אהבה חברה יחסים'],
+['rational','s','מהי רציונליות?','עושים פילוסופיה','פרופ׳ גיא הוכמן',72,'Spreaker','https://www.spreaker.com/episode/mhy-rzywnlywt-wrh-prwp-gy-hwkmn--75335242','שכל × טעות','אנחנו בטוחים שאנחנו חושבים ישר. מה קורה באמת?','החלטה הטיה אמת'],
+['bighistory','s','מהי היסטוריה גדולה?','עושים פילוסופיה','שמיר יגר',78,'Spreaker','https://www.spreaker.com/episode/mhy-hystwryh-gdwlh-wrh-smyr-ygr--75335252','יקום × אדם','כל הסיפור, מהמפץ הגדול ועד אליך, ברצף אחד.','בריאה מדע זמן סיפור']
+].map(a=>({id:a[0],c:a[1],t:a[2],show:a[3],g:a[4],min:a[5],p:a[6],u:a[7],x:a[8],why:a[9],w:a[10]||'',note:a[11]||''}));
+// id: what it may change in life, and the two map ideas it joins
+const LIFE={goodman:['לבחור מראש על מה אתה חושב בבוקר.','free machine'],
+tzezana:['לדבר על סיכון בלי להיבהל ובלי להתעלם.','machine power'],
+kaminitz:['לשאול מה בך אי אפשר להכניס לנוסחה.','soul machine'],
+erlichson:['להבדיל בין לדעת לבין לסמוך על מי שיודע.','truth machine'],
+juniors:['להתחיל דווקא במה שהמכונה לא לומדת לבד.','machine meaning'],
+hebrewai:['לתרום קצת, כשכולם מרוויחים.','machine meet'],
+deep:['לא למהר לקבור רעיון שנכשל.','machine story'],
+zoroaster:['לשאול אם הרע שלך הוא אויב או כוח תועה.','evil meet'],
+christian:['להבין מה מאמין אחר מבקש כשהוא מבקש כפרה.','repair faith'],
+teshuva:['להבדיל בין צער על מה שעשית לבין שינוי.','repair meet'],
+sufi:['לפנות מקום בלב לפני שמחפשים תשובה.','heart humble'],
+buddha:['לראות במה אתה נאחז.','self meet'],
+phaedo:['לשאול מה בך נשאר כשהכול משתנה.','body soul'],
+anatomy:['לתת לנשמה אוכל, לא רק לגוף.','body soul'],
+kuzari:['לדעת מתי ההסבר נגמר והניסיון מתחיל.','mind faith'],
+stoa:['לא להתכווץ מול עלבון קטן.','great virtue'],
+confucius:['להיות אדם טוב יותר דרך נימוס קטן אחד.','virtue meet'],
+prayer:['להתייחס למה שסביבך כאל מישהו.','pray nature'],
+socrates:['לבדוק מילה אחת שאתה בטוח שאתה מבין.','truth mind'],
+buber:['לפגוש היום אדם אחד בלי מטרה.','self heart'],
+macintyre:['לשאול איזה אדם אתה רוצה להיות, לא רק מה מותר.','virtue story'],
+against:['לחזק אמונה דרך השאלה הקשה עליה.','faith truth'],
+rambam:['ללמוד מכל אדם, גם ממי שחולק עליך.','mind meet'],
+spinoza:['לשאול מה היית מוכן לשלם על מה שנראה לך אמת.','truth nature'],
+selassie:['לראות איך אנשים בונים תקווה סביב אדם.','power faith'],
+heroes:['לבדוק את מי אתה מעריץ ולמה.','great power'],
+josephus:['לשאול מתי פשרה היא בגידה ומתי היא הצלה.','story power'],
+mendel:['להחזיק שני עולמות בלי למחוק אחד.','faith meet'],
+san:['לשים לב לשם שאתה נותן לעצמך.','self humble'],
+iran:['לזכור שגם רעיונות מתהפכים.','evil story'],
+luca:['להסתכל על כל דבר חי כעל קרוב רחוק.','nature story'],
+happy:['לבדוק כמה באמת מספיק לך.','meaning heart'],
+anava:['להפסיק להוכיח, לשעה אחת.','humble soul'],
+shagar:['לקרוא טקסט ישן כאילו הוא מדבר עליך.','soul truth'],
+rozin:['לבחור מידה אחת לשבוע.','virtue soul'],
+return:['לחזור למי שהיית לפני הטעות, לא רק להתנצל.','repair soul'],
+ramban:['לראות נס גם ביום רגיל.','nature faith'],
+musar:['לדעת מתי אתה צריך להתרומם ומתי להתכופף.','great humble'],
+mesila:['לנסח במשפט אחד בשביל מה אתה כאן.','meaning virtue'],
+hagat:['לשאול מה חסר עכשיו: לתת, לעצור או לאזן.','heart virtue'],
+tfila:['לומר משפט אחד לאט ובכוונה.','pray heart'],
+genesis:['לקרוא סיפור ישן כאילו לא קראת אותו.','story evil'],
+song:['לא להפריד בין אהבה לקדושה.','heart body'],
+guide:['להחזיק שאלה בלי לברוח ממנה.','mind faith'],
+freud:['להכיר את המחיר של מה שאתה מרסן.','evil free'],
+dao:['להניח לדבר אחד שאתה דוחף חזק מדי.','nature free'],
+nt:['להכיר את האחר מהמקור ולא מהשמועה.','faith meet'],
+sharia:['לשאול מה חוק נותן שרגש לא נותן.','faith meet'],
+marvel:['להשאיר מקום למה שאין לו הסבר.','story nature'],
+stoic2:['להפריד בין מה שבידך למה שלא.','free virtue'],
+emotions:['לשאול את הכעס שלך על מה הוא מגן.','heart truth'],
+vipassana:['לשבת עשר דקות בשקט ולראות מה עולה.','self pray'],
+machines:['לבחור כלי אחד ולהבין אותו באמת.','machine power'],
+matrix:['להיות קצת פחות בטוח במובן מאליו.','truth machine'],
+fraud:['לקבוע מילת קוד עם המשפחה.','machine truth'],
+conway:['לשנות כלל קטן ולראות מה צומח.','nature machine'],
+quantum:['להסכים לחיות גם עם לא ידוע.','nature truth'],
+japan:['להפוך פעולה יומית אחת לטקס.','meet pray'],
+india:['לשאול אם אתה מחפש מקום או בריחה.','self meet'],
+gandhi:['לבדוק איפה ויתור חזק יותר מלחץ.','power humble'],
+ottoman:['לראות איך שונים חיים יחד לאורך זמן.','power meet'],
+ovid:['לשאול מה בך לא ישתנה אף פעם.','self story'],
+ledger:['לרשום את שני הצדדים של כל החלטה.','power truth'],
+hollywood:['להפוך זרות ליתרון.','story meet'],
+archimedes:['לכתוב רעיונות גם אם אין להם עדיין שימוש.','mind story'],
+frankl:['לשאול מה החיים מבקשים ממך היום.','meaning evil'],
+flow:['למצוא שעה אחת בלי הפרעות.','self meaning'],
+animals:['להקשיב למי שלא מדבר בשפה שלך.','nature heart'],
+optimism:['לבחור תקווה כמו שבוחרים מעשה.','meaning virtue'],
+unhappy:['להוריד מעצמך את החובה להיות מאושר.','meaning truth'],
+lonely:['להתקשר היום לאדם אחד.','body heart'],
+alone:['לזכור כמה קטן אתה, ולא להיבהל.','nature humble'],
+narrative:['לספר על כישלון אחד סיפור אחר.','story self'],
+community:['להצטרף למשהו שלא אתה מנהל.','heart meaning'],
+rational:['לחפש ראיה אחת נגד מה שאתה בטוח בו.','mind free'],
+bighistory:['לראות את היום שלך בתוך סיפור ארוך.','story nature']};
+for(const e of E){const l=LIFE[e.id];if(l){e.life=l[0];e.m=l[1].split(' ')}}
+// ideas on the map, with the words that place a new episode on them
+const IDEA={evil:['רע','רע רוע יצר חטא חושך שטן סבל'],repair:['תיקון','תיקון תשובה כפרה סליחה חרטה גאולה'],body:['גוף','גוף חומר בשר בריאות'],soul:['נשמה','נשמה נפש רוח מהרל'],humble:['ענווה','ענווה ענוה עניו שפלות פשיטות ביטול'],great:['גדלות','גדלות גבורה גיבור מנהיג'],pray:['תפילה','תפילה כוונה מדיטציה שתיקה טקס'],truth:['אמת','אמת שקר הוכחה ידיעה מציאות'],mind:['שכל','שכל פילוסופיה היגיון חכמה מדע'],faith:['אמונה','אמונה אלוהים נס נבואה דת התגלות'],self:['אני','אני זהות עצמי תודעה'],heart:['לב','לב אהבה רגש כעס יחסים קהילה'],virtue:['מידות','מידות מידה מוסר אופי ספירות'],meaning:['משמעות','משמעות אושר תכלית תקווה חיים עבודה'],machine:['מכונה','מכונה AI בינה מחשב קוד טכנולוגיה'],nature:['טבע','טבע ביולוגיה יקום פיזיקה סיבה בריאה חיה'],story:['סיפור','סיפור היסטוריה מיתולוגיה זיכרון תנך'],power:['כוח','כוח שלטון מלך כסף מלחמה אימפריה'],free:['שליטה','שליטה חופש בחירה הרגל קשב'],meet:['תרבויות','תרבויות נצרות אסלאם מזרח יפן הודו סין']};
+const IK=Object.keys(IDEA);
+
+const SH='https://ravsherki.org/index.php/2013-02-13-17-15-16/629-2023-07-20-21-31-08/278-278/3210-32103210-3210',SA='https://ravsherki.org/index.php?option=com_content&view=article&id=8646:2021-12-24-07-05-52&catid=605&Itemid=100513';
+const D=[
+{id:'evil',k:'הרע',q:'מה עושים עם הרע?',j:{s:'רותמים אותו',v:'במדרש, יצר הרע הוא ה״טוב מאד״ של הבריאה: בלעדיו אדם לא היה בונה בית, נושא אישה או סוחר.',l:'לא להיבהל מכוח אפל בנפש, אלא לתת לו כיוון.',b:'ברא אותי כך, ועם זה אני עובד.',src:'בראשית רבה ט, ז',r:['הרב שרקי: מהו יצר הרע? (לקריאה)',SH]},
+w:[{n:'פרס',s:'נלחמים בו',v:'אצל הזורואסטרים הטוב והרע הם שני כוחות נפרדים, והעולם הוא שדה הקרב.',l:'בכל רגע בוחרים צד.',b:'מחשבה טובה, מילה טובה, מעשה טוב.',e:'zoroaster'},
+{n:'נצרות',s:'נגאלים ממנו',v:'האדם נולד אחרי הנפילה, ואינו יכול לתקן אותה לבדו. הישועה באה מבחוץ.',l:'להישען על חסד לפני שמנסים להשתפר.',b:'אני לא מציל את עצמי. אני מקבל.',e:'nt'},
+{n:'יוון',s:'לומדים להכיר אותו',v:'לפי סוקרטס איש אינו עושה רע מרצונו. מי שחוטא טועה במה שטוב.',l:'לברר מה באמת טוב, והמעשה יבוא אחרי.',b:'הטעות שלי היא בידיעה, לא בלב.',e:'socrates'},
+{n:'פרויד',s:'מרסנים ומשלמים',v:'התרבות קיימת רק אם מרסנים את היצר, והמחיר הוא אשמה וחוסר נחת.',l:'להכיר במחיר של כל ויתור.',b:'אין ניצחון, יש פשרה.',e:'freud'}],
+h:'גם חז״ל מדברים על מלחמה ביצר, ובמסכת סוכה (נב) הוא אפילו נשחט לעתיד לבוא. אז רותמים אותו או מנצחים אותו?'},
+{id:'body',k:'גוף וחומר',q:'מה עושים עם הגוף?',j:{s:'מקדשים דרכו',v:'הלל הולך לרחוץ וקורא לזה מצווה, כי הגוף נברא בצלם.',l:'אכילה, מנוחה ועבודה יכולות להיות עבודת ה׳.',b:'הגוף הוא הכלי, ובלעדיו האור לא מתגלה.',src:'ויקרא רבה לד, ג',e:'anatomy'},
+w:[{n:'יוון',s:'משתחררים ממנו',v:'אצל אפלטון הגוף מסיח את הנשמה מן האמת, והפילוסוף מתאמן כל חייו להיפרד ממנו.',l:'להקטין תשוקות כדי לראות ברור.',b:'מה שבי באמת אינו הגוף.',e:'phaedo'},
+{n:'בודהיזם',s:'מרפים ממנו',v:'הגוף משתנה בכל רגע, ולכן אינו ״אני״. האחיזה בו מולידה סבל.',l:'להתבונן בכאב ובתענוג בלי להיאחז בהם.',b:'זה לא אני, וזה לא שלי.',e:'vipassana'},
+{n:'נצרות',s:'מרסנים אותו',v:'הגוף עתיד לקום לתחייה, אבל התשוקה פגומה. הנזיר הופך ויתור לדרך חיים.',l:'צום, עוני ופרישות כחירות.',b:'אני מוותר כדי להיות פנוי לאלוהים.',e:''}],
+h:'במסכת תענית (יא) נחלקו אם מי שיושב בתענית נקרא חוטא או קדוש. אז גם אצלנו זה לא סגור.'},
+{id:'great',k:'אדם גדול',q:'מיהו אדם גדול?',j:{s:'העניו',v:'משה, הגדול בנביאים, מתואר כעניו מכל אדם. אצל הרב קוק הענווה עצמה צומחת מתוך גדלות.',l:'לדעת את הכוח שלך ולפנות מקום.',b:'הגדולה שבי אינה שלי.',src:'במדבר יב, ג',e:'anava',r:['הרב שרקי: מידות הראי״ה, ענווה (לקריאה)',SA]},
+w:[{n:'יוון ורומא',s:'בעל גדלות הנפש',v:'הוא יודע מה הוא שווה, ולכן עלבון או הפסד לא מקטינים אותו.',l:'לא לתת לדברים קטנים להזיז אותך.',b:'אני ראוי, ולכן אני לא נוקם.',e:'stoa'},
+{n:'סין',s:'מי שמתאמן כל יום',v:'אצל קונפוציוס אדם נעשה ראוי בתוך יחסים: עם הורה, חבר ושליט.',l:'נימוס וטקס קטן כאימון של אופי.',b:'אני נבחן במי שאני בשביל אחרים.',e:'confucius'},
+{n:'אסלאם סופי',s:'מי שהתרוקן מעצמו',v:'הקדוש הסופי שואף שהאני שלו ייעלם, עד שרק האל נשאר בלב.',l:'לנקות את הלב לפני שמבקשים תשובות.',b:'כשאני לא שם, הוא שם.',e:'sufi'},
+{n:'הודו',s:'מי שמוותר על כוח',v:'גנדי הפך צום, פשטות וסירוב להרים יד לכוח שמניע המונים.',l:'לבדוק איפה ויתור חזק יותר מלחץ.',b:'האמת מנצחת בלי שאכה.',e:'gandhi'}],
+h:'אם העניו יודע שהוא גדול, במה הוא שונה מבעל גדלות הנפש של אריסטו?'},
+{id:'nature',k:'טבע או נס',q:'יש בכלל טבע?',j:{s:'הכול נס נסתר',v:'הרמב״ן כותב שכל מה שקורה לנו הוא נס, ושאין בו טבע ומנהג של עולם.',l:'לראות גם ביום רגיל משהו שניתן לך.',b:'גם הגשם של היום הוא תשובה.',src:'רמב״ן לשמות יג, טז',e:'ramban'},
+w:[{n:'יוון',s:'לכל דבר יש טבע',v:'אצל אריסטו האבן נופלת והזרע צומח כי כך הם. העולם מסודר מתוך עצמו.',l:'להבין איך דבר פועל לפני שמנסים לשנות אותו.',b:'הסדר עצמו הוא הדבר המופלא.',e:''},
+{n:'אסלאם',s:'רק האל פועל',v:'אל־ע׳זאלי כתב שלא האש שורפת את הכותנה. האל יוצר את השרפה בכל פעם מחדש.',l:'לעשות את שלך בלי לחשוב שהתוצאה בידיך.',b:'אם ירצה האל.',e:''},
+{n:'הפיזיקה',s:'יש חוק ויש מקרה',v:'בתורת הקוונטים אפשר לחשב סיכוי מדויק, אבל לא מה יקרה הפעם.',l:'להחליט גם בלי ודאות.',b:'אני יודע את הסיכוי, לא את הסוף.',e:'quantum'}],
+h:'הרמב״ם דווקא מחפש את האל בסדר הקבוע של הטבע. אז מי מהם מאמין יותר: מי שרואה נס בכל דבר, או מי שלא זקוק לנס?'},
+{id:'repair',k:'חטא ותיקון',q:'מי מתקן אדם?',j:{s:'הוא עצמו',v:'במקום שבעלי תשובה עומדים, צדיקים גמורים אינם עומדים. הנפילה נעשית חלק מהגובה.',l:'להשתמש בטעות כחומר, לא רק למחוק אותה.',b:'הדרך חזרה פתוחה, ואני זה שהולך בה.',src:'ברכות לד ע״ב',e:'return'},
+w:[{n:'נצרות',s:'הגואל',v:'החטא עמוק מכוחו של האדם. כפרה באה דרך מי שסבל במקומו.',l:'להודות בחולשה ולקבל חסד.',b:'מישהו שילם בשבילי.',e:'christian'},
+{n:'אסלאם',s:'השב, והאל המרחם',v:'חרטה, עזיבת החטא והחלטה לא לשוב. האל נקרא ״המרבה לקבל שבים״.',l:'לחזור מיד, ולא לחכות ליום מיוחד.',b:'הדלת פתוחה כל עוד אני חי.',e:'teshuva'},
+{n:'הודו',s:'המעשה עצמו',v:'לפי הקארמה כל מעשה נושא את תוצאתו, גם מעבר לחיים האלה.',l:'לחשוב על מה שאתה זורע, לא על מי שיסלח.',b:'מה שעשיתי יחזור אליי.',e:'india'}],
+h:'אם תשובה הופכת זדונות לזכויות, האם היה עדיף לחטוא ולתקן מאשר לא לחטוא כלל?'},
+{id:'pray',k:'תפילה',q:'מה תפילה עושה?',j:{s:'עבודה שבלב',v:'חז״ל קוראים לתפילה עבודה. היא מעשה שהלב עושה, ולא רק בקשה.',l:'לשאול מה השתנה בך אחרי המילים.',b:'אני עומד לפני מי שאני תלוי בו.',src:'תענית ב ע״א',e:'tfila'},
+w:[{n:'עמים אנימיסטיים',s:'משא ומתן',v:'גם לנהר ולחיה יש רצון, והתפילה שומרת על יחסים טובים איתם.',l:'לא לקחת מהעולם בלי לבקש.',b:'אני שכן כאן, לא בעל הבית.',e:'prayer'},
+{n:'בודהיזם',s:'שתיקה בלי נמען',v:'במדיטציה לא פונים לאיש. מתבוננים עד שהרעש שוקע.',l:'לשבת עם מה שיש בלי לבקש שישתנה.',b:'אין מה לבקש, יש מה לראות.',e:'vipassana'},
+{n:'הסטואה',s:'לרצות את מה שיש',v:'הסטואי לא מבקש שהעולם ישתנה, אלא שהרצון שלו יתאים לעולם.',l:'להחליף ״שיקרה״ ב״שאדע לשאת״.',b:'תן לי לרצות את מה שבא.',e:'stoic2'}],
+h:'אם האל יודע מה אתה צריך, למה לבקש? ואם התפילה משנה רק אותך, במה היא שונה ממדיטציה?'},
+{id:'anger',k:'כעס',q:'מה עושים עם כעס?',j:{s:'קשה לכעוס, נוח לרצות',v:'במשנה מי שקשה לכעוס ונוח לרצות הוא חסיד. לא נדרש ממנו לא לכעוס אף פעם.',l:'להאריך את הדרך אל הכעס ולקצר את הדרך ממנו.',b:'הכעס יבוא, ולא יישאר.',src:'אבות ה, יא',e:'rozin'},
+w:[{n:'הסטואה',s:'עוקרים אותו',v:'הכעס הוא טעות בשיפוט: חשבת שנפגעת, אבל רק אתה יכול לפגוע בנפשך.',l:'לבדוק מה בדיוק נלקח ממך.',b:'זה לא נוגע במה שאני.',e:'stoa'},
+{n:'בודהיזם',s:'מביטים בו',v:'הכעס עולה ושוקע כמו גל. מי שלא נאחז בו לא נסחף.',l:'לתת לו שם, ולחכות.',b:'יש כעס. אני לא הכעס.',e:'vipassana'},
+{n:'פילוסופים היום',s:'לפעמים מקשיבים לו',v:'יש הטוענים שמול עוול כעס הוא התגובה הנכונה, ומי שלא כועס לא ראה.',l:'לשאול על מה הכעס מגן.',b:'הכעס שלי יודע משהו.',e:'emotions'}],
+h:'משה כעס, והכעס עלה לו ביוקר. אבל האם היינו רוצים מנהיג שלא מסוגל לכעוס על עוול?'},
+{id:'truth',k:'אמת',q:'איך מגיעים לאמת?',j:{s:'זוכרים וממשיכים',v:'בכוזרי האמת אינה מסקנה של חכם אחד, אלא דבר שעם שלם עמד בו ומסר הלאה.',l:'לתת אמון גם במה שקיבלת, לא רק במה שהוכחת.',b:'אבותיי היו שם.',src:'הכוזרי, מאמר ראשון',e:'kuzari'},
+w:[{n:'יוון',s:'שואלים עד הסוף',v:'סוקרטס לא מלמד. הוא שואל עד שמתברר מה לא ידעת.',l:'לבחור מילה אחת ולברר אותה באמת.',b:'אני יודע שאיני יודע.',e:'socrates'},
+{n:'סין, הדאו',s:'מפסיקים לתפוס',v:'הדרך שאפשר לומר במילים אינה הדרך עצמה. הידיעה באה כשמרפים.',l:'לפעול פחות ולשים לב יותר.',b:'המים יודעים את הדרך.',e:'dao'},
+{n:'המדע',s:'מנסים להפריך',v:'טענה שווה משהו רק אם אפשר לגלות שהיא שגויה.',l:'לחפש ראיה נגד מה שאתה בטוח בו.',b:'נכון, עד שיוכח אחרת.',e:'rational'}],
+h:'הכוזרי נשען על עדות של עם שלם. גם לעמים אחרים יש סיפור משותף. מה הופך עדות אחת לחזקה מאחרת?'},
+{id:'world',k:'העולם הזה',q:'לתקן את העולם או לצאת ממנו?',j:{s:'לתקן אותו',v:'בתפילת ״עלינו״ התקווה היא לתקן עולם. הקדושה אמורה לרדת אל תוך הארץ, העבודה והבית.',l:'לשאול מה המקום הקטן שלך לתקן.',b:'לא עליי לגמור, ולא אני בן חורין להיבטל.',src:'תפילת עלינו; אבות ב, טז',e:'mesila'},
+w:[{n:'נצרות',s:'מלכות שאינה מכאן',v:'״מלכותי אינה מן העולם הזה״, אומר ישו. הארץ היא מעבר.',l:'לא לתלות הכול בהצלחה כאן.',b:'ביתי במקום אחר.',e:'nt'},
+{n:'בודהיזם',s:'לצאת מהגלגל',v:'הסבל טבוע בחיים של אחיזה. החירות היא לצאת מהמעגל.',l:'להרפות ממה שאינו תלוי בך.',b:'מי שלא נאחז, לא נשבר.',e:'buddha'},
+{n:'סין, הדאו',s:'לא להתערב',v:'העולם הוא כלי עדין. מי שמנסה לסדר אותו בכוח, מקלקל אותו.',l:'לתקן פחות ולהקשיב יותר.',b:'הנח, וזה יסתדר.',e:'dao'}],
+h:'גם במסכת אבות כתוב שהעולם הזה דומה לפרוזדור. אז הוא מטרה או מסדרון?'}
+];
+// word families: how a word in one world finds an episode in another
+const FAM=['רע רוע יצר חטא חושך שטן','תיקון תשובה חרטה סליחה כפרה','גוף חומר בשר גשמי','נשמה נפש רוח תודעה','ענווה ענוה עניו שפלות ביטול צניעות','גדלות כבוד גבורה גיבור','מידות מידה אופי מוסר אתיקה','תפילה כוונה דבקות מדיטציה','קשב ריכוז','שכל פילוסופיה ידיעה חכמה','אמת הוכחה','סיבה עילה עלול בריאה','גאולה משיח ישועה','קבלה מיסטיקה סוד זוהר ספירות','נצרות ישו נוצרי כנסייה','אסלאם מוסלמי קוראן סופי סופים שריעה','פרס איראן זרתוסטרא זורואסטריות','יוון יווני אפלטון סוקרטס אריסטו סטואה','מזרח הודו סין יפן בודהיזם זן קונפוציוס דאו','ai בינה מלאכותית מכונה מכונות מחשב רובוט','עבודה תעסוקה קריירה מקצוע','אושר סיפוק משמעות','אני עצמי זהות אגו','אלוהים אלוהות אל אמונה','נס טבע פלא','כעס רגש','מהרל ליווא','רמבן נחמנידס','רמבם מיימוני','בדידות קהילה חברה','זמן היסטוריה'].map(s=>s.split(' '));
+const norm=s=>String(s).toLowerCase().replace(/[\u0591-\u05c7]/g,'').replace(/["'״׳`]/g,'').replace(/[^\u05d0-\u05eaa-z0-9]+/g,' ').trim();
+const bare=w=>{const o=[w];let x=w;while((x.length>3&&/^[הובלמשכ]/.test(x))||(x.length===3&&x[0]==='ה')){x=x.slice(1);o.push(x)}return o};
+const same=(a,b)=>a===b||(a.length>3&&b.length>3&&(a.startsWith(b)||b.startsWith(a))&&Math.abs(a.length-b.length)<3);
+const near=(a,b)=>{ // one typing slip
+  if(a.length<4||b.length<4||Math.abs(a.length-b.length)>1)return false;
+  let i=0;while(i<a.length&&a[i]===b[i])i++;const A=a.slice(i),B=b.slice(i);
+  return A.slice(1)===B.slice(1)||A===B.slice(1)||A.slice(1)===B||(A[0]===B[1]&&A[1]===B[0]&&A.slice(2)===B.slice(2))};
+const words=s=>norm(s).split(' ').filter(Boolean);
+const idx=e=>e.i||(e.i=[[e.t,5],[e.x,4],[e.g+' '+e.show,3],[e.why+' '+(e.life||''),2],[e.w,2]].map(([s,n])=>[words(s).map(bare),n]));
+const hit=(e,q,eq=same)=>{let b=0;for(const [ws,n] of idx(e))if(n>b&&ws.some(v=>v.some(x=>eq(x,q))))b=n;return b};
+function find(e,q,slip){ // every query word must meet the episode: directly, through its family, or past one typing slip
+  let sum=0;const via=[];
+  for(const w of words(q)){
+    const forms=bare(w);let best=Math.max(...forms.map(f=>hit(e,f)));
+    if(!best){let v='';for(const f of FAM)if(f.some(x=>forms.some(y=>same(x,y))))for(const x of f){const h=hit(e,x)*.35;if(h>best){best=h;v=x}}if(v)via.push([w,v])}
+    if(!best&&slip)best=hit(e,w,near)*.4;
+    if(!best)return null;sum+=best}
+  return {e,sum,via}}
+
+// state
+let marks={},notes={},prefs={},extra=[],db=null,sample=null,view='home',di=0,wi=0,circ='',len='',q='',salt=String(Math.random());
+const store=(k,d)=>{try{return JSON.parse(localStorage.getItem(k)||'null')||d}catch{return d}},keep=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
+marks=store('nivheret-marks',{});notes=store('nivheret-notes',{});prefs=store('nivheret-prefs',{});
+const fit=e=>{if(Array.isArray(e.m)&&e.m.length===2&&e.m.every(k=>IDEA[k])&&e.m[0]!==e.m[1])return e;
+  const s=IK.map(k=>[k,IDEA[k][1].split(' ').reduce((a,w)=>a+hit(e,norm(w)),0)]).sort((a,b)=>b[1]-a[1]);e.m=[s[0][0],s[1][0]];return e};
+const all=()=>{const m=new Map(E.map(e=>[e.id,e]));for(const e of extra)m.set(e.id,e);return [...m.values()]};
+const get=id=>all().find(e=>e.id===id);
+const queue={},put=(path,row)=>{if(!db)return;queue[path]=(queue[path]||Promise.resolve()).then(()=>db.doc(path).set(row)).catch(()=>{})};
+function mark(id,ch){marks[id]={...marks[id],...ch};keep('nivheret-marks',marks);put('marks/'+id,{...marks[id]})}
+const wait={};
+function jot(id,text){notes[id]={text,at:Date.now()};keep('nivheret-notes',notes);clearTimeout(wait[id]);wait[id]=setTimeout(()=>put('notes/'+id,{...notes[id]}),700)}
+const seed=s=>{let h=2166136261;for(const c of s)h=Math.imul(h^c.charCodeAt(0),16777619);return ()=>{h=Math.imul(h^(h>>>15),2246822507);h^=h>>>13;return (h>>>0)/4294967296}};
+const safe=u=>/^https:\/\//.test(u||'')?u:'#';
+const time=n=>!n?'':n>=60?`${Math.floor(n/60)}:${String(n%60).padStart(2,'0')} שעות`:`${n} דק׳`;
+const meta=e=>[e.show,e.g].filter(Boolean).map(esc).join(' · ');
+const seek=(e,app)=>{const s=encodeURIComponent(e.t+' '+(e.g||e.show));return app==='YouTube'?'https://www.youtube.com/results?search_query='+s:'https://open.spotify.com/search/'+s};
+// posters: painting name -> [dark tone, light tone, credit]; spare paintings also carry ideas
+const ART={
+"goodman":["0f0d0d", "ebe6e0", "יוהנס ורמיר, 1664"],
+"tzezana":["150f07", "fae8d1", "השרפה הגדולה של לונדון, צייר לא ידוע, המאה ה־17"],
+"kaminitz":["110f0b", "e9e6e2", "פרנאן קנופף, 1889"],
+"erlichson":["110e0b", "f7dad4", "וסילי קנדינסקי, 1921"],
+"juniors":["0e0e0e", "f0e7db", "בוריס קוסטודייב, 1906"],
+"hebrewai":["12110a", "f7edd4", "עיר דמיונית, צייר לא ידוע, 1850 בערך"],
+"deep":["130e09", "f3e7d8", "חואקין סורויה, 1897"],
+"zoroaster":["161106", "f2e9d9", "אודילון רדון, 1876"],
+"christian":["160e06", "e9e6e2", "קרל גוסטב קארוס, 1828 בערך"],
+"teshuva":["100e0c", "ede7de", "ניקולאי ירושנקו, 1878"],
+"sufi":["160e06", "efe8dc", "צייר לא ידוע, המאה ה־19"],
+"buddha":["0d0d0f", "ebe3e0", "אבנינדרנאת טאגור, 1914"],
+"phaedo":["11100b", "ece9df", "רמברנדט, 1632"],
+"anatomy":["161106", "e5ebe0", "החורשה הקדושה, ארנולד בקלין, 1882"],
+"kuzari":["100c0c", "f2ded9", "אלברט בירשטאדט, 1875 בערך"],
+"stoa":["150b07", "f3e5d8", "ג׳ורג׳ונה, 1502"],
+"confucius":["130f09", "ebe2e0", "ויליאם מריט צ׳ייס, 1890 בערך"],
+"prayer":["0c100d", "dfece4", "אלכסנדר ויאנט, 1881"],
+"socrates":["110f0b", "f2edd9", "רפאל, 1511"],
+"buber":["0f0e0d", "ebe5e0", "הנס פון מארה, 1863"],
+"macintyre":["120e0b", "efecdc", "לורנס אלמה־טדמה, 1868"],
+"against":["0c0e10", "ece8df", "רובר דלוני, 1909"],
+"rambam":["140e08", "f2e6d9", "שוק בקהיר, אדריאן דוזה, 1839"],
+"spinoza":["151007", "e4e7e6", "יאקוב ואן רויסדאל, 1650 בערך"],
+"selassie":["160f06", "efe9dc", "תומאס קול, 1838"],
+"heroes":["130d09", "f1e5da", "ג׳ון ויליאם ווטרהאוס, 1891"],
+"josephus":["11100b", "e9eedd", "ליונל רואייה, 1899"],
+"mendel":["110f0b", "f3e8d8", "טהיטי, ויליאם הודג׳ס, 1776"],
+"san":["130f09", "f1eada", "שארל מלן, 1645 בערך"],
+"iran":["100e0c", "f3e4d8", "אדמון דולאק, 1909"],
+"luca":["0b1111", "f0e3db", "צ׳ארלס נייט, 1897"],
+"happy":["160e07", "fae5d1", "אלינור ברייקדייל, 1901"],
+"anava":["0c100f", "dfeaec", "ואוטר ואן טרוסטווייק, 1810"],
+"shagar":["10100c", "eae8e1", "מיקאליוס צ׳יורליוניס, 1907"],
+"rozin":["151007", "f8f0d3", "תומאס קול, 1842"],
+"return":["161106", "f7e9d4", "מעיין ווקליז, תומאס קול, 1841"],
+"ramban":["0e0e0e", "e0e3eb", "השביט דונאטי, ויליאם טרנר מאוקספורד, 1859"],
+"musar":["130f09", "f4ecd7", "ויליאם הולברוק בירד, 1882"],
+"mesila":["161006", "fbe7d0", "תומאס קול, 1839"],
+"hagat":["131009", "f4ead7", "מיקאליוס צ׳יורליוניס, 1908"],
+"tfila":["0f100c", "eeeedd", "איליה רפין, 1879"],
+"genesis":["110f0b", "e8e7e3", "פרדריק אדווין צ׳רץ׳, 1857"],
+"song":["0f1309", "efe7dc", "שארל אמיל ז׳אק, 1876"],
+"guide":["110e0b", "e4e4e7", "ג׳ון רוברט קוזנס, 1776"],
+"freud":["0b0e11", "e1e6ea", "אדוורד מונק, 1895"],
+"dao":["100d0c", "f2ead9", "קספר דויד פרידריך, 1820"],
+"nt":["0f0e0d", "dfe6ec", "קספר דויד פרידריך, 1819"],
+"sharia":["110e0b", "efe2dc", "לודוויג דויטש, 1900"],
+"marvel":["151007", "f2e9d9", "הגביע של הטיטאן, תומאס קול, 1833"],
+"stoic2":["100f0c", "ede7de", "וינסלו הומר, 1885"],
+"emotions":["0d0f0d", "ebe7e0", "ג׳ון סינגר סרג׳נט, 1889"],
+"vipassana":["110d0b", "eee1dd", "ויליאם ברדפורד, 1871"],
+"machines":["131009", "f1edda", "ג׳ורג׳ קלאוזן, 1918"],
+"matrix":["130d09", "f0e3db", "וינסנט ואן גוך, 1889"],
+"fraud":["0b1011", "eee1dd", "תעתוע עין, ואן דר ספלט וואן מיריס, 1658"],
+"conway":["0f0e0d", "edeade", "אדוורד ודסוורת׳, 1914"],
+"quantum":["0e0a12", "e5dfec", "פאול קליי, 1924"],
+"japan":["10100c", "e8e8e3", "קלוד מונה, 1899"],
+"india":["120e0b", "efe8dc", "אדווין לורד ויקס, 1885 בערך"],
+"gandhi":["150f07", "f3e6d8", "ויליאם סימפסון, 1867"],
+"ottoman":["140d08", "f1e6da", "אלפרד דה דרה, 1855 בערך"],
+"ovid":["131109", "f5dfd6", "נפילת איקרוס, פיטר ברויגל, 1558"],
+"ledger":["110e0b", "eee8dd", "הבנק, ויליאם לוגסדייל, 1887"],
+"hollywood":["0e0e0e", "f8e9d3", "ג׳ וסי ליינדקר, 1903"],
+"archimedes":["110e0b", "ebe5e0", "פיליפ פולץ, 1852"],
+"frankl":["141108", "e3e6e8", "אנחנו בונים עולם חדש, פול נאש, 1918"],
+"flow":["120a0b", "f2ddd9", "תומאס אייקינס, 1904"],
+"animals":["11100b", "ece9df", "יאן אסליין, 1650 בערך"],
+"optimism":["130e09", "f3e9d8", "תקווה, ג׳ורג׳ פרדריק ווטס, 1886"],
+"unhappy":["140f08", "f0e3db", "ג׳יימס מקניל ויסלר, 1859"],
+"lonely":["0f0e0d", "e9e8e2", "וילהלם המרסהוי, 1900"],
+"alone":["160f06", "f1e6da", "שני אנשים מתבוננים בירח, קספר דויד פרידריך, 1830 בערך"],
+"narrative":["160d06", "f9e6d2", "וינסלו הומר, 1880"],
+"community":["120e0a", "f0e5db", "אלפונס מוכה, 1914"],
+"rational":["160806", "f4dbd7", "בנג׳מין פרנקלין, דייוויד מרטין, 1767"],
+"bighistory":["0a0e12", "e0e7eb", "בריאת העולם, מיקאליוס צ׳יורליוניס, 1906"],
+"x-ice":["140e08", "dce4ef", "קספר דויד פרידריך, 1824"],
+"x-moonruin":["110f0b", "e3e7e8", "יוזף מגנוס סטק, 1850"],
+"x-spire":["12100a", "eae7e1", "ג׳ון קונסטבל, 1825 בערך"],
+"x-readerman":["100c0d", "eae5e1", "גוסטב קורבה, 1851"],
+"x-rock":["0d0f0f", "e8e5e3", "וינסלו הומר, 1895"],
+"x-pine":["120c0a", "e4e8e3", "טום תומסון, 1917"],
+"x-mill":["120e0a", "e6ecdf", "איוואן שישקין, 1897"],
+"x-phantom":["12120a", "f5efd6", "אלברט פינקהם ריידר, 1887"],
+"x-oath":["130d09", "f2e9d9", "ז׳אק לואי דויד וז׳ירודה, 1786"],
+"x-snowdog":["120f0a", "fafad1", "אלפרד קובלסקי"],
+"x-wolf":["12100a", "f1eada", "אלפרד קובלסקי"],
+"x-sails":["11100b", "edeade", "ז׳ול דופרה, 1870"],
+"x-collector":["151107", "eee9dd", "אונורה דומייה, 1863"],
+"x-study":["160f06", "f2e9d9", "ג׳וזף סוורן, 1822 בערך"],
+"x-storm":["10100c", "eae9e1", "ג׳ מ״ו טרנר, 1842"],
+"x-shore":["12100a", "d7e5f4", "צ׳יילד האסם, 1911"],
+"x-fog":["0d0f0f", "dae7f1", "קלוד מונה, 1904"],
+"x-gale":["110f0b", "e8e6e3", "וילם ואן דה ולדה, 1660"],
+"x-facets":["0f0e0d", "e7e8e3", "אלבר גלז, 1910"],
+"x-snowstreet":["0f0e0d", "e8e6e3", "אדוורד מונק, 1885"],
+"x-cavalry":["161406", "ede5de", "ארנסט מסונייה, 1875 בערך"],
+"x-woods":["141108", "eee8dd", "אוגוסט היינריך, 1820 בערך"],
+"x-quixote":["150e07", "f3ead8", "אונורה דומייה, 1864 בערך"],
+"x-prince":["150907", "f3e2d8", "סנטי די טיטו, 1550 בערך"],
+"x-rails":["100e0c", "f3e9d8", "אלסון סקינר קלארק, 1906"],
+"x-hobbes":["120a0b", "eae4e1", "ג׳ון מייקל רייט, 1670 בערך"],
+"x-dots":["111309", "f7edd4", "ז׳ורז׳ סרא, 1888"],
+"x-plough":["100f0c", "e1e8ea", "וינסנט ואן גוך, 1889"],
+"x-harvest":["141108", "efeadc", "קמי פיסארו, 1881"],
+"x-caesar":["120c0a", "f0e7db", "פטר פאול רובנס, 1619"],
+"x-lear":["150c07", "f2e9d9", "בנג׳מין וסט, 1788"],
+"x-square":["12100a", "e2e8e9", "קנאלטו, שנות ה־20 של המאה ה־18"],
+"x-newyork":["110f0b", "ede9de", "רוברט הנרי, 1902"],
+"x-gallery":["150e07", "f4e6d7", "ססיליה פוסטר, 1880"],
+"x-strayed":["110f0c", "deeaed", "בריטון ריוויר, 1905"],
+"x-babbage":["13090a", "e7e4e4", "סמואל לורנס, 1845"],
+"x-rainbow":["110f0b", "ece8df", "ג׳ון קונסטבל, 1831"],
+"x-yard":["0b1110", "e5e8e3", "וינסנט ואן גוך, 1890"],
+"x-miners":["110e0b", "efe6dc", "קונסטנטין מנייה, 1905"],
+"x-refugee":["110e0b", "eee7dd", "ז׳ורז׳ רושגרוס, 1915"],
+"x-armour":["160b06", "fadad1", "ג׳ון אוורט מיליי, 1865"],
+"x-station":["0d0f0e", "e4e6e7", "קלוד מונה, 1877"],
+"x-crowd":["0d0f0e", "e2e6e9", "ג׳ורג׳ בלוז, 1911"],
+"x-moonroad":["12110a", "e9ebe0", "ג׳ון אטקינסון גרימשו, 1886"],
+"x-peaks":["161207", "d6e9f5", "אלברט בירשטאדט, 1863"],
+"x-river":["151007", "f6ecd5", "אלברט בירשטאדט, 1866"],
+"x-flowers":["10100c", "edeade", "יאקוב מאריס, 1878"],
+"x-desk":["130e09", "e7eae1", "איליה רפין, 1891"],
+"x-candle":["0c100f", "efe8dc", "ז׳ורז׳ דה לה טור, 1640 בערך"],
+"x-writer":["0f0e0d", "f1e6da", "ג׳ון אופי, 1791"],
+"x-fox":["100e0d", "e9ecdf", "רוזה בונר, 1869"],
+"x-lute":["150d07", "f0e6db", "ארנסט מסונייה, 1865"],
+"x-violin":["0f0d0d", "f2d9d9", "לואי מרקוסיס, 1914"],
+"x-umbrellas":["110f0b", "f7e6d4", "צ׳יילד האסם, 1919"],
+"x-ulysses":["160f06", "f7e5d4", "ז׳אן אוגוסט דומיניק אנגר, 1827"],
+"x-poppies":["110f0b", "e2e5e9", "קלוד מונה, 1885"],
+"x-bridge":["0e0d0f", "dbe6f0", "נילס קרויגר, 1900"],
+"x-tree":["10110b", "eae7e1", "פול גוגן, 1891"],
+"x-walker":["120e0a", "efe8dc", "ג׳ון פטי, 1877 בערך"],
+"x-flare":["0e0e0e", "e3e8e6", "פול נאש, 1918"],
+"x-lab":["100d0c", "eee4dd", "הנרי אלכסנדר, 1856 בערך"],
+"x-pasteur":["120d0a", "f3e7d8", "אלברט אדלפלט, 1905 בערך"],
+"x-books":["110e0b", "ede6de", "גריט ואן ווכט, 1697 בערך"],
+"x-triumph":["110e0b", "e9e8e2", "ג׳ובאני בטיסטה טייפולו, 1729"],
+"x-prophet":["0f0e0d", "ebe5e0", "ז׳יימס טיסו, 1888"],
+"x-scroll":["11100b", "efe8dc", "וואנג הוי, 1698"],
+"x-theatre":["150f07", "ebe7e0", "ויליאם בלייק ריצ׳מונד, 1884"],
+"x-sower":["160f06", "fbf7d0", "ז׳ול ברטון, 1884"]};
+const SPARE={ // name: ideas // what the painting shows
+"x-ice":"nature power", // a ship crushed by towering slabs of ice
+"x-moonruin":"soul story", // castle ruins above a gorge under a full moon
+"x-spire":"", // a cathedral spire framed by trees; only for an episode on Christianity
+"x-readerman":"mind truth", // a bearded man in shadow holding a book
+"x-rock":"nature free", // green sea breaking on dark rocks
+"x-pine":"nature free", // a lone pine bent by wind over a lake
+"x-mill":"nature self", // a small mill hidden in a green forest
+"x-phantom":"evil soul", // a ghost ship in a golden storm
+"x-oath":"virtue power great", // three brothers swear an oath on raised swords
+"x-snowdog":"heart meaning", // a dog alone on a snowy night
+"x-wolf":"self nature", // a lone wolf on a snowy hill at night
+"x-sails":"free story", // a sailing boat on a heavy grey sea
+"x-collector":"mind free", // a man in a hat studying prints on a wall
+"x-study":"mind story", // a young man absorbed in a book by the window
+"x-storm":"nature power", // a steamboat lost in a whirl of snow and sea
+"x-shore":"nature heart", // a bright stony shore
+"x-fog":"power truth", // towers of a parliament dissolving in blue fog
+"x-gale":"evil free", // ships near cliffs in a gale
+"x-facets":"machine truth", // a figure broken into grey planes
+"x-snowstreet":"heart self", // a cold village street in snow
+"x-cavalry":"power story", // a cavalry charge before an emperor
+"x-woods":"pray humble", // the dark edge of a wood at dusk
+"x-quixote":"story self", // Don Quixote riding alone through brown hills
+"x-prince":"power mind", // Machiavelli in black and red with a knowing smile
+"x-rails":"machine body", // a city bridge, smoke and winter light
+"x-hobbes":"power truth", // an old philosopher coming out of the dark
+"x-dots":"heart nature", // a calm sea seen from green cliffs, in dots of colour
+"x-plough":"humble body meaning", // a ploughman in a wide yellow field
+"x-harvest":"body meaning", // villagers working on a sunny hillside
+"x-caesar":"great power", // a Roman ruler in laurel and red cloak
+"x-lear":"evil heart", // an old king raging in a storm
+"x-square":"meet power", // a grand sunny city square
+"x-newyork":"self heart", // a grey city street under snow
+"x-gallery":"story free", // a long empty wooden gallery in golden light
+"x-strayed":"heart meaning", // a lost dog among carriages in a big city
+"x-babbage":"machine mind", // the inventor Charles Babbage in dark red light
+"x-rainbow":"", // a storm clearing, with a rainbow over a cathedral; only for an episode on Christianity
+"x-yard":"free repair evil", // prisoners walking in a circle between high walls
+"x-miners":"body power", // tired miners walking home bent
+"x-refugee":"heart evil", // a mother and child on a road at dusk
+"x-armour":"great virtue", // Joan of Arc kneeling in shining armour; never for a Jewish subject
+"x-station":"machine story", // a steam train enters a glass station
+"x-crowd":"meet heart power", // a dense winter crowd between tall buildings
+"x-moonroad":"soul self", // an empty road under a winter moon
+"x-peaks":"nature pray faith", // snowy peaks over a still valley lake
+"x-river":"nature meaning repair faith", // golden cliffs above a quiet river
+"x-flowers":"heart nature", // a girl in white sitting in the grass
+"x-desk":"mind truth meaning", // a writer at his desk in a vaulted room
+"x-candle":"self", // a woman thinks by a candle in front of a mirror; never for a Jewish subject
+"x-writer":"mind truth", // a woman with a book looks straight at us
+"x-fox":"nature body", // a fox sitting in the grass
+"x-lute":"heart story", // a cheerful soldier plays a lute
+"x-violin":"machine heart", // a musician broken into planes of blue
+"x-umbrellas":"meet heart", // a wet golden avenue full of umbrellas
+"x-ulysses":"story great", // a bearded Greek sailor in profile
+"x-poppies":"heart nature", // a field of red poppies in a green valley
+"x-bridge":"self soul", // a river bridge at blue dusk
+"x-tree":"meet nature", // a big tree in a bright tropical village
+"x-walker":"repair free meaning", // a soldier walks home alone against the wind
+"x-flare":"evil power", // a white flare bursts over a night battlefield
+"x-lab":"mind machine truth", // a chemist alone among bottles by a window
+"x-pasteur":"mind body truth", // Louis Pasteur looks into a glass jar
+"x-books":"mind meaning", // an hourglass, a skull and old books
+"x-triumph":"power meet", // a Roman victory parade with captives
+"x-prophet":"faith story", // a biblical prophet with a staff
+"x-scroll":"meet nature free", // a Chinese scroll of mountains and paths
+"x-theatre":"story mind", // an Athenian audience watching a tragedy
+"x-sower":"body meaning heart", // a farm worker stops to hear a lark at sunrise
+};
+// episode -> [title face, poster title: / breaks a line, * marks a big one]
+const LOOK={
+goodman:["k", "הקרב על/*תשומת הלב/בעידן הבינה המלאכותית"],
+tzezana:["k", "האם הבינה המלאכותית/*תהרוג/*את כולנו?"],
+kaminitz:["b", "האם ניתן למדל/*את הנפש?"],
+erlichson:["k", "האם המתמטיקה/*נפלה/לידי ה־AI?"],
+juniors:["k", "ג׳וניורים, תעסוקה/*ואפוקליפסות/ה־AI"],
+hebrewai:["k", "*מכונות/דוברות עברית"],
+deep:["s", "*למידה/*עמוקה/חלק א׳"],
+zoroaster:["b", "*יוצר אור/*ובורא חושך/דת זרתוסטרא"],
+christian:["f", "מה אתם יודעים על/*הנצרות?/חלק 1"],
+teshuva:["f", "*התשובה/ביהדות ובאסלאם"],
+sufi:["b", "אהבה, דת/*וחכמת הלב/של מיסטיקנים סופים"],
+buddha:["b", "יהדות ובודהיזם/*חיבור/*או פיצוץ?"],
+phaedo:["f", "אפלטון/*פיידון"],
+anatomy:["b", "האנטומיה של/*הנשמה"],
+kuzari:["s", "הכוזרי/*למה השכל/*לא מספיק"],
+stoa:["f", "על/*גדלות/*הרוח"],
+confucius:["s", "מיהו/*קונפוציוס?"],
+prayer:["b", "הדיפלומטיה של/*התפילה"],
+socrates:["f", "*סוקרטס/*ואפלטון/מן המיתוס אל הפילוסופיה"],
+buber:["f", "*מרטין בובר/והחשיבה הדיאלוגית"],
+macintyre:["f", "מקינטאייר/*מעבר למידה/*הטובה"],
+against:["k", "פילוסופים/*נגד/*אלוהים"],
+rambam:["s", "*הרמב״ם/בין יהדות לאסלאם"],
+spinoza:["f", "ברוך/*שפינוזה"],
+selassie:["s", "היילה סלאסי/*הקיסר/*העצוב"],
+heroes:["s", "*המיתולוגיה/*היוונית/חלק 3"],
+josephus:["s", "מי היה/*יוספוס/*פלביוס?"],
+mendel:["s", "משה מנדלסון/*וההרפתקן/*מטהיטי"],
+san:["b", "*סאן/כינויי הכבוד של יפן"],
+iran:["b", "ציר הזמן של/*איראן/מהשבטים הארים"],
+luca:["k", "*לוקה/האב הקדמון המשותף/לכל החיים"],
+happy:["f", "כלכלת/*אושר"],
+anava:["b", "*נתיב הענווה/מתוך נתיבות עולם למהר״ל"],
+shagar:["b", "הרב שג״ר/*לומד/*מהר״ל"],
+rozin:["b", "*נתיבות/*עולם/למהר״ל"],
+return:["f", "מהותה של/*התשובה"],
+ramban:["f", "*אין בהם/*טבע/הרמב״ן על הנס הנסתר"],
+musar:["f", "תנועת המוסר/*גדלות האדם/*מול שפלותו"],
+mesila:["b", "*מסילת/*ישרים/מה חובתו בעולמו"],
+hagat:["b", "*חסד/*גבורה/*תפארת"],
+tfila:["b", "על/*התפילה"],
+genesis:["s", "ספר/*בראשית"],
+song:["b", "*שיר/*השירים"],
+guide:["f", "*מורה/*נבוכים/לרמב״ם"],
+freud:["k", "פרויד/*תרבות/*בלא נחת"],
+dao:["b", "חידת/*הדאו"],
+nt:["f", "*הברית/*החדשה/וראשית הנצרות"],
+sharia:["s", "על/*השריעה"],
+marvel:["b", "על/*המופלא"],
+stoic2:["k", "*פילוסופיה/*סטואית/לימים קשים"],
+emotions:["f", "האתיקה של/*הרגשות"],
+vipassana:["b", "*ויפאסנה/ובודהיזם טיבטי"],
+machines:["k", "*עליית/*המכונות/AI, לאן?"],
+matrix:["k", "האם אנחנו חיים/*במטריקס?"],
+fraud:["k", "*הונאות/באמצעות בינה מלאכותית"],
+conway:["k", "*משחק/*החיים/של קונוויי"],
+quantum:["k", "תורת/*הקוונטים/משמעויות מדעיות ופילוסופיות"],
+japan:["b", "דת ותרבות/*ביפן"],
+india:["b", "חפשו את עצמכם/*בהודו/*המיסטית"],
+gandhi:["s", "*גנדי/וכינונה של הודו המודרנית"],
+ottoman:["s", "סיפורה של/*האימפריה/*העות׳מנית"],
+ovid:["f", "*המטמורפוזות/של אובידיוס"],
+ledger:["f", "התשתית של/*הקפיטליזם/הנהלת חשבונות כפולה"],
+hollywood:["k", "היהודים שבנו את/*הוליווד"],
+archimedes:["s", "*ארכימדס"],
+frankl:["f", "ויקטור פראנקל/והחיפוש אחר/*משמעות"],
+flow:["b", "מהי/*זרימה?"],
+animals:["f", "מה יש/*לבעלי חיים/לומר?"],
+optimism:["b", "*אופטימיות/כבחירה מוסרית"],
+unhappy:["f", "*אושר/לאנשים לא מאושרים"],
+lonely:["b", "*בדידות/מוח ובריאות"],
+alone:["b", "האם אנחנו/*לבד/ביקום?"],
+narrative:["f", "מהי/*פסיכולוגיה/*נרטיבית?"],
+community:["s", "על חשיבותה של/*קהילה"],
+rational:["f", "מהי/*רציונליות?"],
+bighistory:["k", "מהי/*היסטוריה/*גדולה?"]};
+const LIDS={evil:'frankl',repair:'return',body:'x-miners',soul:'x-moonruin',humble:'anava',great:'stoa',pray:'prayer',truth:'x-writer',mind:'socrates',faith:'kuzari',self:'freud',heart:'flow',virtue:'x-oath',meaning:'optimism',machine:'machines',nature:'spinoza',story:'heroes',power:'x-caesar',free:'x-storm',meet:'gandhi',m:'guide',t:'juniors',h:'rambam',s:'marvel',short:'ramban',long:'mesila',new:'x-sower',saved:'x-gallery'};
+const FACE={evil:'x-plough',body:'x-harvest',great:'anava',nature:'ramban',repair:'return',pray:'tfila',anger:'x-river',truth:'kuzari',world:'mesila'};
+const WORLD={'פרס':'zoroaster','נצרות':'christian','יוון':'socrates','פרויד':'freud','בודהיזם':'buddha','יוון ורומא':'x-caesar','סין':'confucius','אסלאם סופי':'sufi','הודו':'india','אסלאם':'sharia','הפיזיקה':'quantum','עמים אנימיסטיים':'prayer','הסטואה':'stoic2','פילוסופים היום':'rational','סין, הדאו':'dao','המדע':'deep'};
+const pic=n=>`art/${n}.webp`,tone=n=>`--d:#${ART[n][0]};--l:#${ART[n][1]}`,img=(n,lazy=1)=>`<img src="${pic(n)}" alt=""${lazy?' loading="lazy"':''} decoding="async">`;
+const given=new Map();
+function art(e){ // an episode that joined later gets the spare painting that fits its ideas best
+  if(ART[e.id])return e.id;if(ART['x-'+e.img])return 'x-'+e.img;
+  if(!given.has(e.id)){const use={};for(const n of given.values())use[n]=(use[n]||0)+1;for(const x of extra)if(ART['x-'+x.img])use['x-'+x.img]=(use['x-'+x.img]||0)+1;
+    fit(e);const best=Object.entries(SPARE).map(([n,ideas])=>[n,!ideas?-9:e.m.reduce((a,k)=>a+ideas.split(' ').includes(k),0)-(use[n]||0)*3+seed(e.id+n)()*.5]).sort((a,b)=>b[1]-a[1])[0][0];given.set(e.id,best)}
+  return given.get(e.id)}
+const FONT={k:'700 100px Karantina',b:'400 100px Bellefair',f:'900 100px "Frank Ruhl Libre"',s:'400 100px "Suez One"'},MAX={k:44,b:35,f:28,s:26};
+const pen=document.createElement('canvas').getContext('2d'),W1={};
+const wide=(f,t)=>W1[f+t]||=(pen.font=FONT[f],pen.measureText(t).width/100*(f==='f'?.965:1));
+function split(e){ // a poster title for an episode that came without one
+  if(e.k)return String(e.k).slice(0,140).split('/').slice(0,4);
+  const t=e.t.replace(/\s*[|–—]\s*/g,': '),[a,b]=t.split(/:\s*/);
+  if(b)return a.length<=b.length?[a.length<13?'*'+a:a,a.length<13?b:'*'+b]:[a,'*'+b];
+  const o=[];for(const w of t.split(' ')){const l=o.length-1;if(l>=0&&(o[l]+' '+w).length<=13)o[l]+=' '+w;else o.push(w)}
+  return o.length<3?o.map(x=>'*'+x):[o[0],...o.slice(1,3).map(x=>'*'+x),o.slice(3).join(' ')].filter(Boolean)}
+function title(e,w=88){ // every line is cut to the poster's width, as on a real one
+  const [f,t]=LOOK[e.id]||[FONT[e.f]?e.f:{m:'f',t:'k',h:'s',s:'b'}[e.c]||'f',0],L=(t?t.split('/'):split(e)).map(x=>[x[0]==='*',x.replace(/^\*/,'')]);
+  const big=L.filter(l=>l[0]).map(l=>w/wide(f,l[1])),low=Math.min(...big,MAX[f]),top=Math.min(low*1.3,MAX[f]*(big.length>2?.8:1));
+  return `<span class="tt ${f}" aria-hidden="true">${L.map(([b,x])=>{const s=w/wide(f,x);return `<span class="${b?'hi':'lo'}" style="font-size:${(b?Math.min(s,top):Math.min(s,Math.max(f==='k'?8.500:6.200,low*.36),f==='k'?12:9)).toFixed(2)}cqw">${esc(x)}</span>`}).join('')}</span>`}
+const isNew=e=>e.added&&fresh().some(x=>x.id===e.id);
+const poster=e=>{const n=art(e);return `<a class="poster" href="#e-${esc(e.id)}" data-e="${esc(e.id)}" aria-label="${esc(e.t)}. ${esc(e.show)}" style="${tone(n)}">${img(n)}${isNew(e)?'<span class="new">חדש</span>':''}${title(e)}</a>`};
+const PLAY='<svg viewBox="0 0 24 24"><path d="M7 4v16l13-8z"/></svg>';
+const okLen=e=>!len||(e.min>0&&(len==='s'?e.min<=45:len==='m'?e.min<=75:e.min>75)),LEN=[['s','עד 45 דק׳'],['m','עד שעה ורבע'],['l','ארוך']];
+const luck=e=>seed(e.id+salt)()+(marks[e.id]?.opened?1:0),shuffle=l=>l.map(e=>[luck(e),e]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]);
+const fresh=()=>{const d=new Date(Date.now()-7*864e5),k=`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;return extra.filter(e=>e.added>k).sort((a,b)=>a.added<b.added?1:-1)};
+const link=(e,u,t,c='')=>`<a class="${c}" data-open="${esc(e.id)}" target="_blank" rel="noopener" href="${esc(u)}">${t}</a>`;
+const main=(e,c='btn play',short)=>{const app=prefs.app,flip=app&&app!==e.p;return flip?link(e,seek(e,app),PLAY+(short?'לשמוע':'ב־'+app),c):link(e,safe(e.u),PLAY+(short?'לשמוע':e.p==='אתר הפודקאסט'?'לדף הפרק':'לשמוע ב־'+esc(e.p)),c)};
+const saveB=e=>`<button class="btn dim icon" data-save="${esc(e.id)}" aria-pressed="${!!marks[e.id]?.saved}">${marks[e.id]?.saved?'נשמר':'לשמור'}</button>`;
+
+// home
+const STARS='tzezana kuzari zoroaster guide stoa mendel return hollywood musar alone rambam freud sharia ramban nt animals flow machines spinoza socrates marvel juniors rational narrative genesis'.split(' ');
+let homeKey='',auto=true,bi=0;
+const strip=(t,l,to,big)=>l.length?`<div class="rowh"><h2>${t}</h2>${to?`<a href="#${to}">הכול</a>`:''}</div><div class="strip${big?' big':''}">${l.slice(0,16).map(poster).join('')}</div>`:'';
+const tile=(k,t,to)=>`<a class="tile" href="#${to}" style="${tone(LIDS[k])}">${img(LIDS[k])}<b>${t}</b></a>`;
+const duo=(d,w=0)=>`<a class="duo" href="#d-${d.id}">${halves(d,d.w[w])}<b>${d.q}</b></a>`;
+const halves=(d,w)=>`<span class="half r">${img(FACE[d.id])}</span><span class="half l">${img(WORLD[w.n])}</span>`;
+function drawHome(){
+  const a=all().map(fit),key=a.length+'/'+Object.keys(marks).filter(k=>marks[k].saved).join()+(prefs.app||'')+document.body.className;
+  if(key===homeKey)return;homeKey=key;
+  if(!$('bill').children.length||$('bill').dataset.t!==document.body.className){$('bill').dataset.t=document.body.className;
+    const s=shuffle(STARS.map(get)).slice(0,5);
+    $('bill').innerHTML=s.map((e,i)=>`<article class="slide${i===bi?' on':''}" style="${tone(art(e))}" aria-label="${esc(e.t)}"><div class="pic">${img(art(e),i)}</div><div class="grain"></div><div class="copy">${title(e,86)}<p class="line">${esc(e.why)}</p><div class="acts">${main(e,'btn',1)}<a class="btn dim" href="#e-${e.id}" data-e="${e.id}">פרטים</a></div></div></article>`).join('');
+    $('bars').innerHTML=s.map((e,i)=>`<button data-b="${i}" aria-label="המלצה ${i+1}"${i===bi?' aria-current="true"':''}><i></i></button>`).join('')}
+  const by=c=>shuffle(a.filter(e=>e.c===c)),saved=a.filter(e=>marks[e.id]?.saved);
+  $('rows').innerHTML=strip('מחכים לך',saved,'saved')+strip('חדשים במאגר',fresh(),'new')+strip('אולי זה',shuffle(a).slice(0,10),'',1)+
+    `<div class="rowh"><h2>לפי רעיון</h2></div><div class="strip">${IK.map(k=>tile(k,IDEA[k][0],'i-'+k)).join('')}</div>`+
+    strip('קצרים, עד 45 דקות',shuffle(a.filter(e=>e.min>0&&e.min<=45)),'short')+strip('היהדות והשאלות הגדולות',by('m'),'c-m')+
+    `<div class="rowh"><h2>זה מול זה</h2><a href="#debates">הכול</a></div><div class="strip">${D.map((d,i)=>duo(d,i%d.w.length)).join('')}</div>`+
+    strip('מכונות ובני אדם',by('t'),'c-t')+strip('מלכים, מסעות ותרבויות',by('h'),'c-h')+strip('לא ציפית לזה',by('s'),'c-s')+strip('ארוכים, לנסיעה טובה',shuffle(a.filter(e=>e.min>75)),'long');
+}
+const bill=$('bill'),turn=i=>bill.scrollTo({left:-i*bill.clientWidth,behavior:'smooth'});
+bill.addEventListener('scroll',()=>{const i=Math.round(Math.abs(bill.scrollLeft)/bill.clientWidth);if(i===bi||!bill.clientWidth)return;bi=i;[...bill.children].forEach((s,j)=>s.classList.toggle('on',j===i));[...$('bars').children].forEach((b,j)=>j===i?b.setAttribute('aria-current','true'):b.removeAttribute('aria-current'))},{passive:true});
+bill.addEventListener('keydown',ev=>{const m={ArrowLeft:1,ArrowRight:-1}[ev.key];if(m&&ev.target===bill){ev.preventDefault();stop();turn(Math.max(0,Math.min(bill.children.length-1,bi+m)))}});
+const stop=()=>{auto=false;$('v-home').classList.remove('auto')};for(const n of ['pointerdown','wheel','touchstart'])bill.addEventListener(n,stop,{passive:true});
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;if(still)auto=false;else $('v-home').classList.add('auto');
+let since=Date.now();setInterval(()=>{if(!auto||view!=='home'||document.visibilityState!=='visible'||scrollY>300){since=Date.now();return}if(Date.now()-since>9000){since=Date.now();turn((bi+1)%bill.children.length)}},500);
+// dust in the projector's beam
+if(!still){const c=$('dust'),x=c.getContext('2d');let P=[],w=0,h=0;const size=()=>{w=c.width=c.clientWidth;h=c.height=c.clientHeight;P=Array.from({length:42},()=>({x:Math.random()*w,y:Math.random()*h,r:.5+Math.random()*1.7,v:.08+Math.random()*.25,a:Math.random()*6.300}))};
+  const f=()=>{requestAnimationFrame(f);if(view!=='home'||scrollY>h)return;if(!w||w!==c.clientWidth)size();x.clearRect(0,0,w,h);for(const p of P){p.a+=.008;p.y-=p.v;p.x+=Math.sin(p.a)*.22;if(p.y<-4){p.y=h+4;p.x=Math.random()*w}x.globalAlpha=(.16+.3*Math.abs(Math.sin(p.a*1.300)))*Math.min(1,p.y/120);x.fillStyle='#ffefd6';x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fill()}};f()}
+
+// one episode
+function drawOne(id){
+  const e=get(id);if(!e)return false;fit(e);const n=art(e),sim=shuffle(all().map(fit).filter(x=>x.id!==id&&x.m.some(k=>e.m.includes(k)))).sort((a,b)=>b.m.filter(k=>e.m.includes(k)).length-a.m.filter(k=>e.m.includes(k)).length);
+  $('v-one').innerHTML=`<div class="hero on" style="${tone(n)}"><div class="pic" id="pic">${img(n,0)}</div><div class="grain"></div><div class="cap">${title(e,86)}</div></div>
+  <div class="body"><h1 style="position:absolute;clip-path:inset(50%)">${esc(e.t)}</h1><p class="facts"><b>${esc(e.show)}</b>${e.g?`<span>${esc(e.g)}</span>`:''}${e.min?`<span>${time(e.min)}</span>`:''}</p>
+  <div class="acts">${main(e)}${saveB(e)}</div><p class="lead">${esc(e.why)}</p>${e.life?`<div class="can"><b>מה זה יכול לשנות</b><p>${esc(e.life)}</p></div>`:''}${e.note?`<p class="soft small" style="margin-top:14px">${esc(e.note)}</p>`:''}
+  <div class="also">${e.m.map(k=>`<a class="pill" href="#i-${k}">עוד על ${IDEA[k][0]}</a>`).join('')}${['Spotify','YouTube'].filter(a=>a!==e.p||(prefs.app&&prefs.app!==e.p)).map(a=>a===e.p?link(e,safe(e.u),a,'pill'):link(e,seek(e,a),'לחפש ב־'+a,'pill')).join('')}</div>
+  <textarea id="n-one" data-n="${esc(e.id)}" aria-label="מה נשאר איתי מהפרק" placeholder="מה נשאר איתי מהפרק? זה נשמר רק אצלך." style="margin-top:22px;min-height:64px">${esc(notes[e.id]?.text)}</textarea>
+  <p class="art">בפוסטר: ${esc(ART[n][2])}</p></div>${strip('עוד בכיוון הזה',sim.slice(0,12),'i-'+e.m[0])}`;return true}
+addEventListener('scroll',()=>{if(view==='one'){const p=$('pic')?.firstChild,y=Math.min(700,scrollY);if(p)p.style.transform=`translateY(${y*.34}px) scale(${1+y*.0003})`}},{passive:true});
+
+// a list: an idea, a circle, a length
+function drawList(h){
+  const k=h.slice(2),a=all().map(fit),T={short:['קצרים','עד 45 דקות',a.filter(e=>e.min>0&&e.min<=45)],long:['ארוכים','מעל שעה ורבע',a.filter(e=>e.min>75)],new:['חדשים','נוספו למאגר השבוע',fresh()],saved:['מחכים לך','',a.filter(e=>marks[e.id]?.saved)]}[h];
+  let t,s,l,lid=h;
+  if(T)[t,s,l]=T;else if(h[0]==='i'&&IDEA[k]){t=IDEA[k][0];l=shuffle(a.filter(e=>e.m.includes(k)||hit(e,t)>3)).sort((x,y)=>y.m.includes(k)-x.m.includes(k));lid=k}else if(h[0]==='c'&&CIRC[k]){t=CIRC[k];l=shuffle(a.filter(e=>e.c===k));lid=k}else return false;
+  s=[l.length===1?'פרק אחד':l.length?l.length+' פרקים':'אין כאן פרקים כרגע',s].filter(Boolean).join(', ');
+  const duel=D.filter(d=>h[0]==='i'&&(d.id===k||({pray:'pray',body:'body',great:'great',truth:'truth',nature:'nature',repair:'repair',evil:'evil',heart:'anger',meaning:'world'})[k]===d.id));
+  $('v-list').innerHTML=`<div class="lid" style="${tone(LIDS[lid])}">${img(LIDS[lid],0)}<h1 class="${t.length>7?'long':''}">${t}</h1></div><p class="sum">${s}</p><div class="grid">${l.map(poster).join('')}</div>${duel.length?`<div class="rowh"><h2>המחלוקת</h2></div><div class="strip">${duel.map(d=>duo(d)).join('')}</div>`:''}`;return true}
+
+// debates
+function drawDebates(){$('dall').innerHTML=D.map((d,i)=>duo(d,i%d.w.length).replace('class="duo"','class="duo" style="width:100%"')).join('')}
+function drawDuel(id){
+  const i=D.findIndex(d=>d.id===id);if(i<0)return false;if(i!==di){di=i;wi=0}const d=D[di],w=d.w[wi]||d.w[0];
+  const src=s=>{const e=s.e&&get(s.e);return (e?`<b>לשמוע</b>${poster(e)}`:'<b>לשמוע</b><span class="soft">עוד לא מצאתי פרק טוב.</span>')+(s.r?`<a target="_blank" rel="noopener" href="${esc(s.r[1])}">${esc(s.r[0])}</a>`:'')};
+  const row=f=>`<div>${f(d.j)}</div><div>${f(w)}</div>`;
+  $('v-duel').innerHTML=`<div class="stage">${halves(d,w).replaceAll(' loading="lazy"','')}<span class="n">יהדות</span><span class="n">${w.n}</span><h1>${d.q}</h1></div>
+  <div class="strip" role="group" aria-label="יהדות מול" id="worlds" style="padding-block:6px 12px">${d.w.map((x,j)=>`<button class="pill" data-w="${j}" aria-pressed="${x===w}">מול ${x.n}</button>`).join('')}</div>
+  <div class="two">${row(s=>`<h3>${s.s}</h3>`)}${row(s=>s.v+(s.src?` <span class="soft">(${s.src})</span>`:''))}${row(s=>`<b>בחיים</b>${s.l}`)}${row(s=>`<b>כך המאמין היה אומר</b>${s.b}`)}${row(src)}</div>
+  <div class="box"><h2>קושיה</h2><p style="font-size:19px">${d.h}</p></div>
+  <div class="wide" style="margin-top:14px"><h2>התשובה שלי, בינתיים</h2><textarea id="n-duel" data-n="d-${d.id}" aria-label="התשובה שלי" placeholder="זה נשמר רק אצלך." style="margin-top:12px">${esc(notes['d-'+d.id]?.text)}</textarea><p class="soft small" style="margin-top:16px">התקצירים ומשפטי המאמין נוסחו על ידי Claude. הם פרשנות, לא ציטוט.</p></div>
+  <div class="rowh"><h2>עוד מחלוקות</h2></div><div class="strip">${D.filter(x=>x!==d).map(x=>duo(x)).join('')}</div>`;return true}
+
+// find
+const topic=()=>[q.trim(),circ&&CIRC[circ]].filter(Boolean).join(', ');let many=24;
+function drawFind(){
+  $('filt').innerHTML=LEN.map(([k,n])=>`<button class="pill" data-l="${k}" aria-pressed="${k===len}">${n}</button>`).join('')+Object.entries(CIRC).map(([k,n])=>`<button class="pill" data-c="${k}" aria-pressed="${k===circ}">${n}</button>`).join('');
+  const has=words(q).length>0,any=has||circ||len,pool=all().map(fit).filter(e=>(!circ||e.c===circ)&&okLen(e));
+  let res=has?pool.map(e=>find(e,q)).filter(Boolean):shuffle(pool).map(e=>({e,sum:0}));if(has&&!res.length)res=pool.map(e=>find(e,q,true)).filter(Boolean);if(has)res.sort((a,b)=>b.sum-a.sum);
+  const n=res.length;$('count').textContent=!any?'או לבחור רעיון':!n?'אין עדיין פרק כזה במאגר.':n===1?'פרק אחד':n+' פרקים';
+  $('found').innerHTML=any?res.slice(0,many).map(r=>poster(r.e)).join(''):IK.map(k=>tile(k,IDEA[k][0],'i-'+k)).join('');
+  const s=encodeURIComponent(q.trim()),out=(u,t)=>`<a class="btn dim" target="_blank" rel="noopener" href="${u}">${t}</a>`;
+  $('end').innerHTML=(any&&n>many?'<button class="btn dim" data-many="1">להראות עוד</button>':'')+(has?out('https://open.spotify.com/search/'+s,'להמשיך ב־Spotify')+out('https://www.youtube.com/results?search_query='+s+encodeURIComponent(' פודקאסט'),'ב־YouTube'):'');
+  $('deep').hidden=!sample;$('mean').hidden=!has;const t=topic();$('dsub').textContent=(t?`Claude יחפש עכשיו: ${t}. `:'Claude יחפש פרקים שמתאימים לטעם שלך. ')+'זה משתמש במכסה של המנוי.';
+  if($('dres').dataset.q!==t){$('dres').innerHTML='';$('dmsg').textContent=''}
+}
+const TASTE='The listener wants episodes that change something in life, open an unknown world, turn a familiar thing around, or bring two opposing views together. Depth over the usual explanation. Fields: Jewish thought (Maharal, midrash, Kabbalah) against other religions and philosophies, technology and AI, history and cultures, and surprises from any field. Not party politics, not dated current affairs, not practical halacha.';
+const parse=t=>{const a=t.indexOf('['),b=t.lastIndexOf(']');try{const r=JSON.parse(t.slice(a,b+1));return Array.isArray(r)?r:[]}catch{return []}};
+let busy=null,got=[];
+async function ask(kind){
+  busy?.abort();const me=busy=new AbortController(),ql=topic(),out=$('dres'),msg=t=>{$('dmsg').textContent=t};
+  out.innerHTML='';out.dataset.q=ql;got=[];for(const b of ['mean','web'])$(b).disabled=true;
+  msg(kind==='web'?'מחפש ברשת. זה יכול לקחת דקה.':'קורא את המאגר.');
+  try{
+    if(kind==='mean'){
+      const r=await sample(`${TASTE}\nThe listener searches a bank of Hebrew podcast episodes for this idea: ${JSON.stringify(ql)}\nPick up to 5 episodes that truly fit its meaning, also when they share no words with it. If none fits, return [].\nReturn only a JSON array: [{"id":"...","why":"one short plain Hebrew sentence, up to 90 characters, on the link to the idea"}]\nEpisodes (id | title | ideas | reason | in life):\n`+all().map(e=>[e.id,e.t,e.x,e.why,e.life||''].join(' | ')).join('\n'),{signal:me.signal});
+      const l=parse(r.text).map(x=>[get(String(x?.id)),x?.why]).filter(x=>x[0]);
+      msg(l.length?'לפי משמעות:':'גם לפי משמעות אין במאגר פרק מתאים. אפשר לחפש ברשת.');
+      out.innerHTML=l.map(([e,w])=>`<div class="said">${poster(e)}<div><b>${esc(e.t)}</b>${w?`<p class="soft">הקשר, לפי Claude: ${esc(w)}</p>`:''}</div></div>`).join('');
+    }else{
+      const r=await sample(`${TASTE}\nSearch the web for real podcast episodes or recorded lectures IN HEBREW about: ${ql?JSON.stringify(ql):'anything that fits this taste, and choose something unexpected'}. Prefer pages on Spotify, YouTube, Apple Podcasts, Spreaker or the podcast's own site. Use only episodes that a search result shows, and copy each url exactly from the results. Up to 4. If you find none, return []. Do not return any of these, he already has them: ${all().map(e=>e.t).join('; ')}.\nReturn only a JSON array: [{"t":"title in Hebrew","show":"podcast","g":"guest or empty","min":0,"u":"https url","c":"m|t|h|s","x":"two ideas that meet, in Hebrew, like נפש × קוד","why":"one short plain Hebrew sentence on the question it opens","life":"one short Hebrew line on what it can change in life","w":"five Hebrew search words"}]\nCircles: m ideas and religions, t technology and AI, h history and cultures, s anything else. min is minutes, 0 if unknown.`,{webSearch:true,signal:me.signal});
+      const key=u=>{try{const a=new URL(u);return a.host.replace(/^www\.|^m\./,'')+decodeURIComponent(a.pathname).replace(/\/$/,'')+(a.searchParams.get('v')||'')+(a.searchParams.get('i')||'')}catch{return ''}};
+      const src=new Set((r.sources||[]).map(s=>key(s.url))),host=u=>{try{return new URL(u).host}catch{return ''}};
+      got=parse(r.text).filter(x=>x&&x.t).slice(0,4).map((x,i)=>{const u=safe(String(x.u||'')),h=host(u),ok=u!=='#'&&src.has(key(u));
+        return {id:'web-'+Math.abs([...(x.t+u)].reduce((a,c)=>Math.imul(a,31)+c.charCodeAt(0)|0,7)).toString(36),c:CIRC[x.c]?x.c:'s',t:String(x.t).slice(0,120),show:String(x.show||'').slice(0,80),g:String(x.g||'').slice(0,80),min:Math.max(0,Math.round(+x.min||0)),u,ok,p:/spotify/.test(h)?'Spotify':/youtu/.test(h)?'YouTube':/apple/.test(h)?'Apple Podcasts':/spreaker/.test(h)?'Spreaker':'אתר הפודקאסט',x:String(x.x||'').slice(0,60),why:String(x.why||'').slice(0,200),life:String(x.life||'').slice(0,160),w:String(x.w||'').slice(0,160),note:''}});
+      msg(got.length?'מצאתי ברשת. לא האזנתי, בדוק לפני שאתה מתחיל:':'לא מצאתי ברשת פרק מתאים בעברית.');
+      out.innerHTML=got.map((e,i)=>`<article class="hit"><h3>${esc(e.t)}</h3><p class="soft">${[meta(e),time(e.min)].filter(Boolean).join(', ')}</p><p>${esc(e.why)}</p><div class="acts">${e.ok?`<a class="btn" target="_blank" rel="noopener" href="${esc(e.u)}">לפתוח</a>${get(e.id)?'<b>כבר במאגר</b>':`<button class="btn dim" data-add="${i}">להוסיף למאגר</button>`}`:`<a class="btn" target="_blank" rel="noopener" href="${esc(seek(e,'Spotify'))}">לחפש ב־Spotify</a><a class="btn dim" target="_blank" rel="noopener" href="${esc(seek(e,'YouTube'))}">YouTube</a>`}</div>${e.ok?'':'<p class="soft small">לא הצלחתי לאמת את הקישור, לכן יש רק חיפוש.</p>'}</article>`).join('');
+    }
+  }catch(err){if(me.signal.aborted)return;const c=err?.code;msg(c==='not_granted'?'בלי אישור אי אפשר להשתמש ב־Claude מתוך הדף. החיפוש הרגיל עובד כרגיל.':c==='rate_limited'?'הגעת למגבלת השימוש כרגע. נסה שוב מאוחר יותר.':'החיפוש לא הצליח. נסה שוב בעוד רגע.')}
+  finally{if(busy===me)for(const b of ['mean','web'])$(b).disabled=false}
+}
+$('mean').addEventListener('click',()=>ask('mean'));$('web').addEventListener('click',()=>ask('web'));
+
+
+// mine
+function drawMine(){
+  const s=all().filter(e=>marks[e.id]?.saved),o=all().filter(e=>marks[e.id]?.opened).sort((a,b)=>marks[b.id].opened-marks[a.id].opened).slice(0,20),b=Object.entries(notes).filter(([k,n])=>n?.text?.trim()).sort((a,b)=>b[1].at-a[1].at);
+  $('mine').innerHTML=`<div class="rowh" style="padding-top:8px"><h2>לשמוע</h2></div>${s.length?`<div class="grid">${s.map(poster).join('')}</div>`:'<p class="soft" style="padding-inline:var(--pad)">פרק שתלחץ בו ״לשמור״ יחכה לך כאן.</p>'}
+  <div class="rowh"><h2>המחברת</h2></div><div style="padding-inline:var(--pad)">${b.length?b.map(([k,n])=>{const d=k.startsWith('d-')&&D.find(x=>x.id===k.slice(2)),e=!d&&get(k);return `<div class="said">${d?`<a class="tile" href="#d-${d.id}" style="aspect-ratio:2/3;${tone(FACE[d.id])}">${img(FACE[d.id])}</a>`:e?poster(e):'<span></span>'}<div><b>${esc(d?d.q:e?e.t:'פרק')}</b><p style="white-space:pre-wrap;overflow-wrap:anywhere;margin-top:4px">${esc(n.text)}</p></div></div>`}).join(''):'<p class="soft">מה שתכתוב על פרקים ובמחלוקות ייאסף כאן.</p>'}</div>
+  ${o.length?strip('פתחת לאחרונה',o):''}
+  <div class="rowh"><h2>איפה לפתוח פרקים</h2></div><div class="strip" id="app">${[['','הקישור הישיר'],['Spotify','Spotify'],['YouTube','YouTube']].map(([k,n])=>`<button class="pill" data-app="${k}" aria-pressed="${(prefs.app||'')===k}">${n}</button>`).join('')}</div>
+  <div class="rowh"><h2>גיבוי</h2></div><div style="padding-inline:var(--pad)"><p class="soft">מה ששמרת וכתבת נמצא רק בטלפון הזה. קובץ גיבוי שומר עליו גם אם הטלפון יימחק.</p><div class="acts" style="margin-top:12px"><button class="btn dim" id="save-file">להוריד גיבוי</button><label class="btn dim" for="load-file" style="cursor:pointer">לשחזר מגיבוי</label><input type="file" id="load-file" accept=".json,application/json" style="position:absolute;opacity:0;width:1px;height:1px;padding:0"></div><p id="file-note" aria-live="polite" style="margin-top:10px"></p></div>`}
+
+// moving between screens
+const VIEWS=['home','one','list','find','debates','duel','mine'],TAB={one:'home',list:'home',duel:'debates'};
+let route='',moves=0;const at={},sides={};
+function show(h,back){
+  h=({today:'home',map:'find',search:'find',saved0:'mine'})[h]||h||'home';
+  if(route){at[route]=scrollY;if(view==='home')sides.home=[...$('rows').querySelectorAll('.strip')].map(s=>s.scrollLeft)}
+  let v=h.startsWith('e-')?drawOne(h.slice(2))&&'one':h.startsWith('d-')?drawDuel(h.slice(2))&&'duel':/^[ic]-/.test(h)||['short','long','new','saved'].includes(h)?drawList(h)&&'list':VIEWS.includes(h)&&!['one','list','duel'].includes(h)?h:'';
+  if(!v){v='home';h='home'}view=v;route=h;
+  for(const k of VIEWS)$('v-'+k).hidden=k!==v;if({home:1,find:1,debates:1,mine:1}[v])({home:drawHome,find:drawFind,debates:drawDebates,mine:drawMine})[v]();
+  $('back').hidden=!TAB[v];for(const a of document.querySelectorAll('nav a'))a.hash==='#'+(TAB[v]||v)?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current');
+  scrollTo(0,back?at[h]||0:0);if(v==='home'&&sides.home)[...$('rows').querySelectorAll('.strip')].forEach((s,i)=>s.scrollLeft=sides.home[i]||0);
+  if(v==='home')bill.scrollTo({left:-bi*bill.clientWidth,behavior:'instant'})}
+function go(h,el){
+  if(h===route){scrollTo({top:0,behavior:'smooth'});return}const run=()=>{moves++;history.pushState(null,'','#'+h);show(h)};
+  const from=el&&(el.classList.contains('poster')?el:el.closest('.slide')?.querySelector('.pic'));
+  if(!document.startViewTransition||still||h==='find')return run();
+  if(from)from.style.viewTransitionName='poster';const v=document.startViewTransition(()=>{if(from)from.style.viewTransitionName='';run();if(from&&$('pic'))$('pic').style.viewTransitionName='poster'});
+  v.finished.finally(()=>{if($('pic'))$('pic').style.viewTransitionName=''}).catch(()=>{})}
+const typing=()=>document.activeElement?.tagName==='TEXTAREA';
+const refresh=()=>{if(view==='home'||view==='find'||(view==='mine'&&!typing()))({home:drawHome,find:drawFind,mine:drawMine})[view]()};
+for(const n of ['popstate','hashchange'])addEventListener(n,()=>{const h=location.hash.slice(1)||'home';if(h!==route)show(h,true)});
+$('back').addEventListener('click',()=>{if(moves>0){moves--;history.back()}else go(TAB[view]||'home')});
+const keepAt=(id,f)=>{const x=$(id).scrollLeft,i=[...$(id).children].indexOf(document.activeElement);f();$(id).scrollLeft=x;$(id).children[i]?.focus({preventScroll:true})};
+document.addEventListener('click',ev=>{
+  const l=ev.target.closest('a[href^="#"]');if(l&&!ev.metaKey&&!ev.ctrlKey){ev.preventDefault();go(l.hash.slice(1),l);return}
+  const b=ev.target.closest('[data-open],[data-save],[data-w],[data-c],[data-l],[data-b],[data-many],[data-app],[data-add]');if(!b)return;const s=b.dataset;
+  if(s.open)mark(s.open,{opened:Date.now()});
+  else if(s.save){const on=!marks[s.save]?.saved;mark(s.save,{saved:on});b.textContent=on?'נשמר':'לשמור';b.setAttribute('aria-pressed',on)}
+  else if('w' in s){wi=+s.w;const y=scrollY,x=$('worlds').scrollLeft;drawDuel(D[di].id);$('worlds').scrollLeft=x;$('worlds').children[wi].focus({preventScroll:true});scrollTo(0,y)}
+  else if('c' in s){circ=circ===s.c?'':s.c;many=24;keepAt('filt',drawFind)}
+  else if('l' in s){len=len===s.l?'':s.l;many=24;keepAt('filt',drawFind)}
+  else if('b' in s){stop();turn(+s.b)}
+  else if('many' in s){many+=24;drawFind()}
+  else if('app' in s){prefs={...prefs,app:s.app};keep('nivheret-prefs',prefs);put('prefs/me',{...prefs});keepAt('app',drawMine)}
+  else if('add' in s){const {id,ok,i,m,...e}=got[+s.add];const n=new Date(),row={...e,added:`${n.getFullYear()}-${String(n.getMonth()+1).padStart(2,'0')}-${String(n.getDate()).padStart(2,'0')}`};extra=[...extra.filter(x=>x.id!==id),{...row,id}];put('episodes/'+id,row);mark(id,{saved:true});b.outerHTML='<b>נוסף ונשמר ב״שלי״</b>'}
+});
+document.addEventListener('input',ev=>{const n=ev.target.dataset?.n;if(n)jot(n,ev.target.value)});
+$('q').addEventListener('input',()=>{q=$('q').value;many=24;drawFind()});
+const boot=d=>{if(d&&d.route){di=d.di||0;wi=d.wi||0;circ=d.circ||'';len=d.len||'';q=d.q||'';$('q').value=q}show(location.hash.slice(1)||d?.route||'home')};
+{const c=document.createElement('canvas');c.width=c.height=128;const x=c.getContext('2d'),d=x.createImageData(128,128);for(let i=0;i<d.data.length;i+=4){d.data[i]=d.data[i+1]=d.data[i+2]=Math.random()*255;d.data[i+3]=70}x.putImageData(d,0,0);const s=document.createElement('style');s.textContent=`.grain{background-image:url(${c.toDataURL()})}`;document.head.append(s)}
+{const day=new Date().toDateString();let seen='';try{seen=localStorage.getItem('nivheret-intro')}catch{}if(seen!==day&&!still&&!location.hash){$('intro').hidden=false;$('intro').addEventListener('pointerdown',()=>$('intro').remove());setTimeout(()=>$('intro')?.remove(),2100);try{localStorage.setItem('nivheret-intro',day)}catch{}}}
+view='';show(location.hash.slice(1)||'home');
+// titles are measured with their own faces, so draw them again once those have loaded
+Promise.race([Promise.all(Object.values(FONT).map(f=>document.fonts.load(f,'אבג'))),new Promise(r=>setTimeout(r,3000))]).catch(()=>{}).then(()=>{for(const k in W1)delete W1[k];document.body.classList.add('ready');const y=scrollY;route='';show(location.hash.slice(1)||'home');scrollTo(0,y)});
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({route,di,wi,circ,len,q}));
+if(hot?.ready)hot.ready(boot);else if(hot?.data)boot(hot.data);
+
+// the bank grows from episodes.json; what he saves and writes stays on this phone
+fetch('episodes.json',{cache:'no-cache'}).then(r=>r.json()).then(l=>{
+  extra=l.map(d=>({w:'',note:'',g:'',min:0,show:'',...d})).filter(e=>e.id&&e.t&&e.x&&e.why&&safe(e.u)!=='#');refresh();
+  const h=location.hash.slice(1);if(h.startsWith('e-')&&view==='home')show(h)}).catch(()=>{});
+navigator.storage?.persist?.().catch(()=>{});
+document.addEventListener('click',ev=>{if(ev.target.id!=='save-file')return;
+  const n=new Date(),a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({app:'nivheret',at:n.getTime(),marks,notes,prefs})],{type:'application/json'}));
+  a.download=`nivheret-${n.getFullYear()}-${String(n.getMonth()+1).padStart(2,'0')}-${String(n.getDate()).padStart(2,'0')}.json`;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000);$('file-note').textContent='הגיבוי ירד לטלפון.'});
+document.addEventListener('change',async ev=>{if(ev.target.id!=='load-file')return;let msg='זה לא קובץ גיבוי של האפליקציה הזאת.';
+  try{const d=JSON.parse(await ev.target.files[0].text());if(d.app==='nivheret'){
+    for(const [k,v] of Object.entries(d.marks||{}))marks[k]={...v,...marks[k],saved:!!(v.saved||marks[k]?.saved)};
+    for(const [k,v] of Object.entries(d.notes||{}))if(typeof v?.text==='string'&&!(notes[k]?.at>=v.at))notes[k]={text:v.text,at:+v.at||0};
+    prefs={...d.prefs,...prefs};keep('nivheret-marks',marks);keep('nivheret-notes',notes);keep('nivheret-prefs',prefs);drawMine();msg='הגיבוי שוחזר. מה שכבר היה כאן נשאר.'}}catch{}
+  $('file-note').textContent=msg});
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').then(()=>navigator.serviceWorker.ready).then(r=>setTimeout(()=>r.active?.postMessage('posters'),4000)).catch(()=>{});
+}
+</script>
+</body>
+</html>
