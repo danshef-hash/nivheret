@@ -6,8 +6,8 @@ IDEAS='evil repair body soul humble great pray truth mind faith self heart virtu
 # a link must be the page of one episode, on a service that answers when we ask it (see links.js)
 DIRECT=(r'https://open\.spotify\.com/episode/[A-Za-z0-9]{22}',r'https://www\.youtube\.com/watch\?v=[\w-]{11}',r'https://www\.spreaker\.com/episode/(?:[\w%-]+--)?\d{6,}',r'https://podcasts\.apple\.com/[a-z]{2}/podcast/(?:[^/?]+/)?id\d+\?i=\d+')
 PLAYER={'open.spotify.com':'Spotify','www.youtube.com':'YouTube','www.spreaker.com':'Spreaker','podcasts.apple.com':'Apple Podcasts'}
-FIRST=set('autonomous-cars bacteria-rule cicero-old-age coffee-story encryption-secrets galvani-volta machiavelli-devil nature-nurture pidyon-shvuyim rabbi-nachman secular-religiosity'.split()) # before the field seen
-OLD={'demons-judaism'} # one page of its own site, opened and checked by hand on 2026-12-31
+FIRST=set('autonomous-cars bacteria-rule coffee-story encryption-secrets galvani-volta machiavelli-devil nature-nurture pidyon-shvuyim rabbi-nachman secular-religiosity'.split()) # before the field seen
+OLD=set() # pages without a direct link: none
 words=lambda t:re.sub(r'[^\u05d0-\u05eaa-z0-9]+',' ',re.sub(r'[\u0591-\u05c7"\'״׳`’”“]','',str(t).lower())).split()
 def like(a,b):
     A,B=words(a),words(b);part=lambda x,y:sum(any(w==v or(len(w)>3<len(v) and(w in v or v in w)) for v in y) for w in x)/len(x)
