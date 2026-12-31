@@ -300,7 +300,12 @@ bighistory:['לראות את היום שלך בתוך סיפור ארוך.','sto
 for(const e of E){const l=LIFE[e.id];if(l){e.life=l[0];e.m=l[1].split(' ')}}
 // ideas on the map, with the words that place a new episode on them
 const IDEA={evil:['רע','רע רוע יצר חטא חושך שטן סבל'],repair:['תיקון','תיקון תשובה כפרה סליחה חרטה גאולה'],body:['גוף','גוף חומר בשר בריאות'],soul:['נשמה','נשמה נפש רוח מהרל'],humble:['ענווה','ענווה ענוה עניו שפלות פשיטות ביטול'],great:['גדלות','גדלות גבורה גיבור מנהיג'],pray:['תפילה','תפילה כוונה מדיטציה שתיקה טקס'],truth:['אמת','אמת שקר הוכחה ידיעה מציאות'],mind:['שכל','שכל פילוסופיה היגיון חכמה מדע'],faith:['אמונה','אמונה אלוהים נס נבואה דת התגלות'],self:['אני','אני זהות עצמי תודעה'],heart:['לב','לב אהבה רגש כעס יחסים קהילה'],virtue:['מידות','מידות מידה מוסר אופי ספירות'],meaning:['משמעות','משמעות אושר תכלית תקווה חיים עבודה'],machine:['מכונה','מכונה AI בינה מחשב קוד טכנולוגיה'],nature:['טבע','טבע ביולוגיה יקום פיזיקה סיבה בריאה חיה'],story:['סיפור','סיפור היסטוריה מיתולוגיה זיכרון תנך'],power:['כוח','כוח שלטון מלך כסף מלחמה אימפריה'],free:['שליטה','שליטה חופש בחירה הרגל קשב'],meet:['תרבויות','תרבויות נצרות אסלאם מזרח יפן הודו סין']};
-const IK=Object.keys(IDEA);
+const IK=Object.keys(IDEA),IK0=IK.slice();
+// ideas that joined later (ideas.json): {"k":"doubt","t":"ספק","img":"painting","e":["episodes that were here before it"],"added":"2027-01-10"}
+const HAS={},SINCE={},young=k=>SINCE[k]>new Date(Date.now()-21*864e5).toISOString().slice(0,10),ideasNow=()=>[...IK.filter(young).reverse(),...IK.filter(k=>!young(k))];
+const ideasOf=e=>{fit(e);return [...e.m,...IK.filter(k=>HAS[k]?.has(e.id)&&!e.m.includes(k))]},shared=(a,b)=>{const B=ideasOf(b);return ideasOf(a).filter(k=>B.includes(k)).length};
+function grow(l){for(const x of Array.isArray(l)?l:[]){if(!x||!/^[a-z]{3,14}$/.test(x.k)||IK0.includes(x.k)||typeof x.t!=='string'||!x.t.trim())continue;
+  IDEA[x.k]=[esc(x.t.trim().slice(0,14)),''];HAS[x.k]=new Set(Array.isArray(x.e)?x.e:[]);SINCE[x.k]=String(x.added||'');LIDS[x.k]=ART['x-'+x.img]?'x-'+x.img:'x-gallery';if(!IK.includes(x.k))IK.push(x.k)}taste0=null}
 
 const SH='https://ravsherki.org/index.php/2013-02-13-17-15-16/629-2023-07-20-21-31-08/278-278/3210-32103210-3210',SA='https://ravsherki.org/index.php?option=com_content&view=article&id=8646:2021-12-24-07-05-52&catid=605&Itemid=100513';
 const D=[
@@ -378,7 +383,7 @@ let marks={},notes={},prefs={},extra=[],db=null,sample=null,view='home',di=0,wi=
 const store=(k,d)=>{try{return JSON.parse(localStorage.getItem(k)||'null')||d}catch{return d}},keep=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
 marks=store('nivheret-marks',{});notes=store('nivheret-notes',{});prefs=store('nivheret-prefs',{});
 const fit=e=>{if(Array.isArray(e.m)&&e.m.length===2&&e.m.every(k=>IDEA[k])&&e.m[0]!==e.m[1])return e;
-  const s=IK.map(k=>[k,IDEA[k][1].split(' ').reduce((a,w)=>a+hit(e,norm(w)),0)]).sort((a,b)=>b[1]-a[1]);e.m=[s[0][0],s[1][0]];return e};
+  const s=IK0.map(k=>[k,IDEA[k][1].split(' ').reduce((a,w)=>a+hit(e,norm(w)),0)]).sort((a,b)=>b[1]-a[1]);e.m=[s[0][0],s[1][0]];return e};
 const all=()=>{const m=new Map(E.map(e=>[e.id,e]));for(const e of extra)m.set(e.id,e);return [...m.values()]};
 const get=id=>all().find(e=>e.id===id);
 const queue={},put=(path,row)=>{if(!db)return;queue[path]=(queue[path]||Promise.resolve()).then(()=>db.doc(path).set(row)).catch(()=>{})};
@@ -388,8 +393,8 @@ let taste0=null;
 const heard=e=>!!marks[e.id]?.heard,off=e=>marks[e.id]?.feel===-1,todo=e=>!heard(e)&&!off(e);
 const base=e=>String(e.show).split(/[,|]/)[0].trim();
 const taste=()=>{if(taste0)return taste0;const w={};let n=0;for(const e of all()){const m=marks[e.id],g=!m?0:m.feel===2?3:m.feel===1?1:m.feel===-1?-2.5:m.heard?.6:m.saved?.5:0;if(!g)continue;n++;
-  const add=(k,v)=>w[k]=(w[k]||0)+v;for(const k of fit(e).m)add('i'+k,g);add('s'+base(e),g*.7);add('c'+e.c,g*.4)}return taste0={w,n}};
-const like=e=>{const {w,n}=taste();if(!n)return 0;fit(e);return Math.max(-.8,Math.min(.55,((w['i'+e.m[0]]||0)+(w['i'+e.m[1]]||0)+(w['s'+base(e)]||0)+(w['c'+e.c]||0))/(6+n)))};
+  const add=(k,v)=>w[k]=(w[k]||0)+v;for(const k of ideasOf(e))add('i'+k,g);add('s'+base(e),g*.7);add('c'+e.c,g*.4)}return taste0={w,n}};
+const like=e=>{const {w,n}=taste();if(!n)return 0;const I=ideasOf(e);return Math.max(-.8,Math.min(.55,(I.reduce((a,k)=>a+(w['i'+k]||0),0)*2/I.length+(w['s'+base(e)]||0)+(w['c'+e.c]||0))/(6+n)))};
 const wait={};
 function jot(id,text){notes[id]={text,at:Date.now()};keep('nivheret-notes',notes);clearTimeout(wait[id]);wait[id]=setTimeout(()=>put('notes/'+id,{...notes[id]}),700)}
 const seed=s=>{let h=2166136261;for(const c of s)h=Math.imul(h^c.charCodeAt(0),16777619);return ()=>{h=Math.imul(h^(h>>>15),2246822507);h^=h>>>13;return (h>>>0)/4294967296}};
@@ -731,7 +736,7 @@ const FEEL=[[2,'שינה לי משהו'],[1,'היה טוב'],[-1,'לא בשבי�
 const dayOf=t=>new Date(t).toDateString()===new Date().toDateString()?'היום':'ב־'+new Date(t).toLocaleDateString('he-IL',{day:'numeric',month:'long'});
 // the other side of an episode: in a debate the voice that disagrees with it, elsewhere the same idea in another field
 const across=e=>{for(const d of D){const S=[d.j,...d.w].map(s=>s.e&&get(s.e)),i=S.findIndex(x=>x?.id===e.id);if(i<0)continue;const o=(i?[S[0],...S.slice(1)]:S.slice(1)).find(x=>x&&x.id!==e.id&&todo(x));if(o)return [o,d.q]}return null};
-function next(e){const a=all().map(fit).filter(x=>x.id!==e.id&&todo(x)),n=x=>x.m.filter(k=>e.m.includes(k)).length,s=across(e),other=s?s[0]:shuffle(a.filter(x=>x.c!==e.c&&n(x)))[0];
+function next(e){const a=all().map(fit).filter(x=>x.id!==e.id&&todo(x)),n=x=>shared(e,x),s=across(e),other=s?s[0]:shuffle(a.filter(x=>x.c!==e.c&&n(x)))[0];
   const same=shuffle(a.filter(x=>x!==other&&x.id!==other?.id&&n(x))).sort((x,y)=>n(y)-n(x))[0];return [same&&['להמשיך באותו כיוון',same],other&&[s?'הצד השני: '+s[1]:'אותו רעיון, מעולם אחר',other]].filter(Boolean)}
 const noteOf=e=>`<textarea id="n-one" data-n="${esc(e.id)}" aria-label="מה נשאר איתי מהפרק" placeholder="מה נשאר איתי מהפרק? זה נשמר רק אצלך." style="${heard(e)?'':'margin-top:22px;min-height:64px'}">${esc(notes[e.id]?.text)}</textarea>`;
 function me(e){ // the part of an episode's page that is his
@@ -752,11 +757,11 @@ function echo(){ // something he wrote more than a week ago comes back, another 
   const [k,n]=l[Math.floor(seed(new Date().toDateString())()*l.length)],d=k.startsWith('d-')&&D.find(x=>x.id===k.slice(2)),g=Math.floor((Date.now()-n.at)/864e5),x=n.text.trim();
   return `<a class="echo" href="#${d?k:'e-'+esc(k)}"><span class="soft">כתבת לפני ${g} ימים. זה עדיין נכון לך?</span><p>${esc(x.length>170?x.slice(0,165).replace(/\s+\S*$/,'')+'…':x)}</p><span class="soft">${esc(d?d.q:get(k).t)}</span></a>`}
 const strip=(t,l,to,big)=>l.length?`<div class="rowh"><h2>${t}</h2>${to?`<a href="#${to}">הכול</a>`:''}</div><div class="strip${big?' big':''}">${l.slice(0,16).map(poster).join('')}</div>`:'';
-const tile=(k,t,to)=>`<a class="tile" href="#${to}" style="${tone(LIDS[k])}">${img(LIDS[k])}<b>${t}</b></a>`;
+const tile=(k,t,to)=>`<a class="tile" href="#${to}" style="${tone(LIDS[k])}">${img(LIDS[k])}${young(k)?'<span class="new">חדש</span>':''}<b>${t}</b></a>`;
 const duo=(d,w=0)=>`<a class="duo" href="#d-${d.id}">${halves(d,d.w[w])}<b>${d.q}</b></a>`;
 const halves=(d,w)=>`<span class="half r">${img(FACE[d.id])}</span><span class="half l">${img(WORLD[w.n])}</span>`;
 function drawHome(){
-  const a=all().map(fit),key=a.length+'/'+JSON.stringify(Object.entries(marks).map(([k,m])=>[k,!!m.opened,m.saved,m.heard,m.feel,m.at]))+(prefs.app||'')+document.body.className;
+  const a=all().map(fit),key=a.length+'/'+IK.length+'/'+JSON.stringify(Object.entries(marks).map(([k,m])=>[k,!!m.opened,m.saved,m.heard,m.feel,m.at]))+(prefs.app||'')+document.body.className;
   if(key===homeKey)return;homeKey=key;
   const gone=[...$('bill').querySelectorAll('[data-e]')].some(x=>{const e=get(x.dataset.e);return !e||!todo(e)});
   if(!$('bill').children.length||gone||$('bill').dataset.t!==document.body.className){$('bill').dataset.t=document.body.className;if(gone)bi=0;
@@ -764,12 +769,12 @@ function drawHome(){
     $('bill').innerHTML=s.map((e,i)=>`<article class="slide${i===bi?' on':''}" style="${tone(art(e))}" aria-label="${esc(e.t)}"><div class="pic">${img(art(e),i)}</div><div class="grain"></div><div class="copy">${title(e,86)}<p class="line">${esc(e.why)}</p><div class="acts">${main(e,'btn',1)}<a class="btn dim" href="#e-${e.id}" data-e="${e.id}">פרטים</a></div></div></article>`).join('');
     $('bars').innerHTML=s.map((e,i)=>`<button data-b="${i}" aria-label="המלצה ${i+1}"${i===bi?' aria-current="true"':''}><i></i></button>`).join('')}
   const l=a.filter(todo),by=c=>shuffle(l.filter(e=>e.c===c)),now=Date.now(),on=l.filter(e=>marks[e.id]?.opened>now-21*864e5).sort((x,y)=>marks[y.id].opened-marks[x.id].opened).slice(0,8);
-  const love=shuffle(a.filter(e=>marks[e.id]?.feel===2))[0],near2=love?shuffle(l.filter(e=>e.m.some(k=>love.m.includes(k)))).sort((x,y)=>y.m.filter(k=>love.m.includes(k)).length-x.m.filter(k=>love.m.includes(k)).length):[];
+  const love=shuffle(a.filter(e=>marks[e.id]?.feel===2))[0],near2=love?shuffle(l.filter(e=>shared(love,e))).sort((x,y)=>shared(love,y)-shared(love,x)):[];
   const other=[...new Map(a.filter(heard).map(across).filter(Boolean).map(x=>[x[0].id,x[0]])).values()];
   $('rows').innerHTML=(on.length?`<div class="rowh"><h2>להמשיך לשמוע</h2></div><div class="strip">${on.map(e=>`<div class="card">${poster(e)}<button class="pill" data-heard="${esc(e.id)}">שמעתי</button></div>`).join('')}</div>`:'')+
     `<div class="rowh"><h2>כמה זמן יש לך?</h2></div><div class="strip">${TIME.map(([k,t])=>`<a class="pill" style="display:inline-flex;align-items:center;text-decoration:none" href="#t-${k}">${t}</a>`).join('')}<button class="pill" data-pick="1">תבחר לי</button></div>`+
     strip('מחכים לך',l.filter(e=>marks[e.id]?.saved),'saved')+strip('חדשים במאגר',fresh().filter(todo),'new')+(near2.length>2?strip(`כי ״${esc(love.t.split(/[:|?]/)[0].trim())}״ שינה לך משהו`,near2):'')+strip('הצד השני של מה ששמעת',other)+strip('אולי זה',shuffle(l).slice(0,10),'',1)+echo()+
-    `<div class="rowh"><h2>לפי רעיון</h2></div><div class="strip">${IK.map(k=>tile(k,IDEA[k][0],'i-'+k)).join('')}</div>`+
+    `<div class="rowh"><h2>לפי רעיון</h2></div><div class="strip">${ideasNow().map(k=>tile(k,IDEA[k][0],'i-'+k)).join('')}</div>`+
     strip('קצרים, עד 45 דקות',shuffle(l.filter(e=>e.min>0&&e.min<=45)),'short')+strip('היהדות והשאלות הגדולות',by('m'),'c-m')+
     `<div class="rowh"><h2>זה מול זה</h2><a href="#debates">הכול</a></div><div class="strip">${D.map((d,i)=>duo(d,i%d.w.length)).join('')}</div>`+
     strip('מכונות ובני אדם',by('t'),'c-t')+strip('מלכים, מסעות ותרבויות',by('h'),'c-h')+strip('לא ציפית לזה',by('s'),'c-s')+strip('ארוכים, לנסיעה טובה',shuffle(l.filter(e=>e.min>75)),'long');
@@ -786,11 +791,11 @@ if(!still){const c=$('dust'),x=c.getContext('2d');let P=[],w=0,h=0;const size=()
 
 // one episode
 function drawOne(id){
-  const e=get(id);if(!e)return false;fit(e);const n=art(e),sim=shuffle(all().map(fit).filter(x=>x.id!==id&&todo(x)&&x.m.some(k=>e.m.includes(k)))).sort((a,b)=>b.m.filter(k=>e.m.includes(k)).length-a.m.filter(k=>e.m.includes(k)).length);
+  const e=get(id);if(!e)return false;fit(e);const n=art(e),sim=shuffle(all().map(fit).filter(x=>x.id!==id&&todo(x)&&shared(e,x))).sort((a,b)=>shared(e,b)-shared(e,a));
   $('v-one').innerHTML=`<div class="hero on" style="${tone(n)}"><div class="pic" id="pic">${img(n,0)}</div><div class="grain"></div><div class="cap">${title(e,86)}</div></div>
   <div class="body"><h1 style="position:absolute;clip-path:inset(50%)">${esc(e.t)}</h1><p class="facts"><b>${esc(e.show)}</b>${e.g?`<span>${esc(e.g)}</span>`:''}${e.min?`<span>${time(e.min)}</span>`:''}</p>
   <div class="acts" id="play">${main(e)}</div>${dead[e.id]?'<p class="soft small" style="margin-top:12px">הקישור הישיר הפסיק לעבוד. הכפתור מחפש את הפרק בשמו.</p>':''}<div id="me">${me(e)}</div><p class="lead">${esc(e.why)}</p>${e.life?`<div class="can"><b>מה זה יכול לשנות</b><p>${esc(e.life)}</p></div>`:''}${e.note?`<p class="soft small" style="margin-top:14px">${esc(e.note)}</p>`:''}
-  <div class="also">${e.m.map(k=>`<a class="pill" href="#i-${k}">עוד על ${IDEA[k][0]}</a>`).join('')}${['Spotify','YouTube'].filter(a=>a!==e.p||(prefs.app&&prefs.app!==e.p)).map(a=>a===e.p?link(e,safe(e.u),a,'pill'):link(e,seek(e,a),'לחפש ב־'+a,'pill')).join('')}</div>
+  <div class="also">${ideasOf(e).map(k=>`<a class="pill" href="#i-${k}">עוד על ${IDEA[k][0]}</a>`).join('')}${['Spotify','YouTube'].filter(a=>a!==e.p||(prefs.app&&prefs.app!==e.p)).map(a=>a===e.p?link(e,safe(e.u),a,'pill'):link(e,seek(e,a),'לחפש ב־'+a,'pill')).join('')}</div>
   <div id="mynote">${heard(e)?'':noteOf(e)}</div>
   <p class="art">בפוסטר: ${esc(ART[n][2])}</p></div>${strip('עוד בכיוון הזה',sim.slice(0,12),'i-'+e.m[0])}`;return true}
 addEventListener('scroll',()=>{if(view==='one'){const p=$('pic')?.firstChild,y=Math.min(700,scrollY);if(p)p.style.transform=`translateY(${y*.34}px) scale(${1+y*.0003})`}},{passive:true});
@@ -799,7 +804,7 @@ addEventListener('scroll',()=>{if(view==='one'){const p=$('pic')?.firstChild,y=M
 function drawList(h){
   const k=h.slice(2),every=all().map(fit),a=every.filter(e=>!off(e)),T={short:['קצרים','עד 45 דקות',a.filter(e=>e.min>0&&e.min<=45)],long:['ארוכים','מעל שעה ורבע',a.filter(e=>e.min>75)],new:['חדשים','נוספו למאגר השבוע',fresh()],saved:['מחכים לך','',a.filter(e=>marks[e.id]?.saved&&!heard(e))],heard:['שמעתי','',every.filter(heard).sort((x,y)=>marks[y.id].heard-marks[x.id].heard)],loved:['שינו לי משהו','',a.filter(e=>marks[e.id]?.feel===2)],off:['לא בשבילי','כדי להחזיר פרק, נכנסים אליו ולוחצים שוב על ״לא בשבילי״',every.filter(off)]}[h];
   let t,s,l,lid=h;
-  if(T)[t,s,l]=T;else if(h[0]==='i'&&IDEA[k]){t=IDEA[k][0];l=shuffle(a.filter(e=>e.m.includes(k)||hit(e,t)>3)).sort((x,y)=>y.m.includes(k)-x.m.includes(k));lid=k}else if(h[0]==='c'&&CIRC[k]){t=CIRC[k];l=shuffle(a.filter(e=>e.c===k));lid=k}else if(h[0]==='t'&&TIME.some(x=>x[0]===+k)){t=TIME.find(x=>x[0]===+k)[1];l=shuffle(a.filter(e=>todo(e)&&inTime(e,+k)));lid=+k<60?'short':'long'}else return false;
+  if(T)[t,s,l]=T;else if(h[0]==='i'&&IDEA[k]){t=IDEA[k][0];const own=e=>ideasOf(e).includes(k);l=shuffle(a.filter(e=>own(e)||hit(e,t)>3)).sort((x,y)=>own(y)-own(x));lid=k}else if(h[0]==='c'&&CIRC[k]){t=CIRC[k];l=shuffle(a.filter(e=>e.c===k));lid=k}else if(h[0]==='t'&&TIME.some(x=>x[0]===+k)){t=TIME.find(x=>x[0]===+k)[1];l=shuffle(a.filter(e=>todo(e)&&inTime(e,+k)));lid=+k<60?'short':'long'}else return false;
   if(!['heard','loved','off'].includes(h)){l=[...l.filter(todo),...l.filter(heard)];const n=l.filter(heard).length;if(n)s=[s,n===1?'שמעת אחד':'שמעת '+n].filter(Boolean).join(', ')}
   s=[l.length===1?'פרק אחד':l.length?l.length+' פרקים':'אין כאן פרקים כרגע',s].filter(Boolean).join(', ');
   const duel=D.filter(d=>h[0]==='i'&&(d.id===k||({pray:'pray',body:'body',great:'great',truth:'truth',nature:'nature',repair:'repair',evil:'evil',heart:'anger',meaning:'world'})[k]===d.id));
@@ -825,7 +830,7 @@ function drawFind(){
   const has=words(q).length>0,any=has||circ||len||un,pool=all().map(fit).filter(e=>(!circ||e.c===circ)&&okLen(e)&&(!un||!heard(e))&&(has||!off(e)));
   let res=has?pool.map(e=>find(e,q)).filter(Boolean):shuffle(pool).map(e=>({e,sum:0}));if(has&&!res.length)res=pool.map(e=>find(e,q,true)).filter(Boolean);if(has)res.sort((a,b)=>b.sum-a.sum);
   const n=res.length;$('count').textContent=!any?'או לבחור רעיון':!n?'אין עדיין פרק כזה במאגר.':n===1?'פרק אחד':n+' פרקים';
-  $('found').innerHTML=any?res.slice(0,many).map(r=>poster(r.e)).join(''):IK.map(k=>tile(k,IDEA[k][0],'i-'+k)).join('');
+  $('found').innerHTML=any?res.slice(0,many).map(r=>poster(r.e)).join(''):ideasNow().map(k=>tile(k,IDEA[k][0],'i-'+k)).join('');
   const s=encodeURIComponent(q.trim()),out=(u,t)=>`<a class="btn dim" target="_blank" rel="noopener" href="${u}">${t}</a>`;
   $('end').innerHTML=(any&&n>many?'<button class="btn dim" data-many="1">להראות עוד</button>':'')+(has?out('https://open.spotify.com/search/'+s,'להמשיך ב־Spotify')+out('https://www.youtube.com/results?search_query='+s+encodeURIComponent(' פודקאסט'),'ב־YouTube'):'');
   $('deep').hidden=!sample;$('mean').hidden=!has;const t=topic();$('dsub').textContent=(t?`Claude יחפש עכשיו: ${t}. `:'Claude יחפש פרקים שמתאימים לטעם שלך. ')+'זה משתמש במכסה של המנוי.';
@@ -862,7 +867,7 @@ $('mean').addEventListener('click',()=>ask('mean'));$('web').addEventListener('c
 // mine
 function drawMine(){
   const a=all().map(fit),s=a.filter(e=>marks[e.id]?.saved&&todo(e)),o=a.filter(e=>marks[e.id]?.opened&&todo(e)).sort((x,y)=>marks[y.id].opened-marks[x.id].opened),H=a.filter(heard).sort((x,y)=>marks[y.id].heard-marks[x.id].heard),L=a.filter(e=>marks[e.id]?.feel===2),X=a.filter(off),b=Object.entries(notes).filter(([k,n])=>n?.text?.trim()).sort((a,b)=>b[1].at-a[1].at);
-  const mins=H.reduce((n,e)=>n+(e.min||0),0),hours=Math.round(mins/60),cnt=k=>H.filter(e=>e.m.includes(k)).length;
+  const mins=H.reduce((n,e)=>n+(e.min||0),0),hours=Math.round(mins/60),cnt=k=>H.filter(e=>ideasOf(e).includes(k)).length;
   $('mine').innerHTML=(H.length?`<p class="stat">שמעת ${H.length===1?'פרק אחד':H.length+' פרקים'}${mins?', '+(mins<90?mins+' דקות':hours+' שעות'):''}.</p>`:'')+
   `<div class="rowh" style="padding-top:${H.length?26:8}px"><h2>לשמוע</h2></div>${s.length?`<div class="grid">${s.map(poster).join('')}</div>`:'<p class="soft" style="padding-inline:var(--pad)">פרק שתלחץ בו ״לשמור״ יחכה לך כאן.</p>'}`+
   (o.length?strip('התחלת ולא סימנת ששמעת',o):'')+
@@ -937,10 +942,10 @@ if(hot?.ready)hot.ready(boot);else if(hot?.data)boot(hot.data);
 // the bank grows from episodes.json; what he saves and writes stays on this phone
 // links.json: corrected links, {"id":{"u":"https://...","p":"Spotify"}}, or null to take an episode off the shelf
 const J=f=>fetch(f,{cache:'no-cache'}).then(r=>r.json());
-Promise.all([J('episodes.json'),J('links.json').catch(()=>({}))]).then(([l,fix])=>{
+Promise.all([J('episodes.json'),J('links.json').catch(()=>({})),J('ideas.json').catch(()=>[])]).then(([l,fix,ideas])=>{grow(ideas);
   for(let i=E.length;i--;)if(E[i].id in fix)fix[E[i].id]?Object.assign(E[i],fix[E[i].id]):E.splice(i,1);
   extra=l.filter(e=>fix[e.id]!==null).map(e=>({...e,...fix[e.id]})).map(d=>({w:'',note:'',g:'',min:0,show:'',...d})).filter(e=>e.id&&e.t&&e.x&&e.why&&safe(e.u)!=='#');refresh();
-  const h=location.hash.slice(1);if(h.startsWith('e-')&&(view==='home'||h.slice(2) in fix)){route='';show(h)}}).catch(()=>{}).then(()=>{setTimeout(sweep,6000);setTimeout(stock,4000)});
+  const h=location.hash.slice(1);if((/^[ei]-/.test(h)&&view==='home')||(h.startsWith('e-')&&h.slice(2) in fix)){route='';show(h)}}).catch(()=>{}).then(()=>{setTimeout(sweep,6000);setTimeout(stock,4000)});
 // every link is tested against the service itself: when its page opens, and quietly a few each day.
 // a link that is gone, or that leads to another episode, turns into a search by name
 dead=store('nivheret-dead',{});let tested=store('nivheret-tested',{});
@@ -966,7 +971,7 @@ document.addEventListener('change',async ev=>{if(ev.target.id!=='load-file')retu
   $('file-note').textContent=msg});
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
 // the phone keeps the posters of the bank for offline use, not the whole stock of paintings
-function stock(){const l=[...new Set([...Object.keys(ART).filter(n=>!/^x-p\d/.test(n)),...all().map(art)])].map(pic);navigator.serviceWorker?.ready.then(r=>r.active?.postMessage({posters:l})).catch(()=>{})}
+function stock(){const l=[...new Set([...Object.keys(ART).filter(n=>!/^x-p\d/.test(n)),...all().map(art),...Object.values(LIDS)])].map(pic);navigator.serviceWorker?.ready.then(r=>r.active?.postMessage({posters:l})).catch(()=>{})}
 }
 </script>
 </body>

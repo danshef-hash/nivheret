@@ -10,7 +10,12 @@ for a in A:last[name(a[3])]=max(last.get(name(a[3]),''),a[5])
 print('EPISODES (id | circle | title | show | guest)');[print(' | '.join(a[:5])) for a in A]
 print('\nSHOWS (episodes, last added)');[print(f'{k}: {v} {last[k]}') for k,v in n.most_common()]
 print('\nCIRCLES',dict(collections.Counter(a[1] for a in A)))
-m=collections.Counter(x for e in L for x in e['m']);print('IDEAS of added episodes',dict(m))
+# ideas: the first twenty and those that joined later, with the number of episodes in the whole bank
+K=dict(re.findall(r"(\w+):\['([^']+)','",re.search(r'const IDEA=\{(.*)',page)[1]));NEW=json.load(open(root+'/ideas.json',encoding='utf-8'))
+M={i:v.split() for i,v in re.findall(r"^(?:const LIFE=\{)?'?([a-z0-9-]+)'?:\['.*','(\w+ \w+)'\]",page,re.M)};M.update({e['id']:e['m'] for e in L})
+own={k:{i for i,v in M.items() if k in v} for k in K};own.update({x['k']:set(x['e'])|{i for i,v in M.items() if x['k'] in v} for x in NEW})
+print('\nIDEAS (key word: episodes)',', '.join(f"{k} {t}: {len(own[k])}" for k,t in [*K.items(),*((x['k'],x['t']) for x in NEW)]))
+print(f"{len(K)+len(NEW)} ideas; the last one joined on {max((x['added'] for x in NEW),default='-')}")
 # where to look tonight: the list of podcasts turns a little every night, those with few episodes in the bank come first
 S=[l.rstrip('\n').split(' | ',3) for l in open(root+'/tools/sources.txt',encoding='utf-8') if ' | ' in l and l[0]!='#']
 words=lambda s:' '.join(re.sub(r'[^\u05d0-\u05eaa-zA-Z0-9]+',' ',re.sub(r'["\'״׳]','',s)).split())
@@ -26,7 +31,7 @@ print('\nHIS TASTE. In the database collection marks: opened = time he pressed p
 print(''.join(l for l in open(root+'/tools/taste.txt',encoding='utf-8') if l[0]!='#').strip() or '(nothing yet)')
 # free paintings; words after the command (python3 tools/shows.py sea night) show only those that match
 P=[l.rstrip('\n').split(' | ',1) for l in open(root+'/tools/paintings.txt',encoding='utf-8') if ' | ' in l and l[0]!='#']
-used={e['img']:e['added'] for e in L};same=lambda n:re.sub(r'^(p\d+)[bcd]$',r'\1',n);recent={same(e['img']) for e in L[-60:]}
+used={e['img']:e['added'] for e in L};used.update({x['img']:x['added'] for x in NEW});same=lambda n:re.sub(r'^(p\d+)[bcd]$',r'\1',n);recent={same(e['img']) for e in L[-60:]}
 free=[(n,d) for n,d in P if n not in used and os.path.exists(f'{root}/art/x-{n}.webp')];now=[(n,d) for n,d in free if same(n) not in recent]
 ask=[w.lower() for w in sys.argv[1:]];show=[(n,d) for n,d in now if not ask or any(w in d.lower() for w in ask)]
 print(f'\nFREE PAINTINGS ({len(free)} left, enough for about {len(free)//4} nights)');[print(n,'=',d) for n,d in show]

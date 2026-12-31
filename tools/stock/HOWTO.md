@@ -8,6 +8,7 @@ Around 8 to 20 June and 8 to 20 December, before the paintings run out. It bring
 - After the release at least 750 free posters (4 a night for half a year).
 - 60 prepared episodes in `tools/stock/batch.json`, all links checked.
 - 15 or more new podcasts at the end of `tools/sources.txt`.
+- 3 to 5 new ideas in `ideas.json`.
 
 ## A. Paintings, about 130 covers at a time
 1. If `waiting.txt` is nearly empty or it is the first day: open https://danshef-hash.github.io/nivheret/check.html?books=1 in the cloud browser. It prints the covers that are not in `books.txt`; add those that `waiting.txt` does not have yet (one line for an author: `author: title title`).
@@ -23,15 +24,18 @@ Around 8 to 20 June and 8 to 20 December, before the paintings run out. It bring
 When the covers run out before the goal: take further parts of large paintings from earlier updates. `made.txt` says which cover each poster came from and which part was taken. Put those covers in `waiting.txt` again, and choose another part.
 
 ## B. Episodes, about 10 at a time
-The rules for choosing, checking links and writing an episode are those of the nightly task (its text is given in the task of the large update). Different here:
+The rules for choosing, checking links and writing an episode are those of the nightly task, in `tools/NIGHT.md` (the main ones are also in the text of the task). Different here:
 - Write to `tools/stock/batch.json`, a JSON array with the same fields as `episodes.json`. Check with `python3 tools/check.py tools/stock/batch.json`.
 - A wide spread: at least 25 different podcasts, at least 15 of them new to the bank, no podcast more than 4 times; about 24 of m, 14 of h, 10 of t, 12 of s. Every idea with few episodes gets at least two.
 - Use new paintings from this update. Neighbouring posters should differ.
 - After pushing `next`, open check.html?all=1&ref=<commit>&file=tools/stock/batch.json: every one must say תקין.
 
+## New ideas
+The ideas of the app grow too: section 5 of `tools/NIGHT.md` says what a good idea is and how it is written in `ideas.json`. In a large update 3 to 5 join together, also when the last one is less than 14 days old, up to 60 in all. Choose first the ideas that the 60 new episodes bring with them. The keys that an episode may use in `m` are all those that `tools/shows.py` prints under IDEAS: the twenty keys in the text of the task are only the first ones.
+
 ## C. Release, once all goals are met, or on the 20th with whatever is ready
 1. `git fetch`, merge `origin/main` into `next` (the night task keeps adding to `episodes.json`: keep all of its entries), `stock.py release`, `tools/check.py`, commit.
 2. Open check.html?all=1&ref=<commit>: every new episode must say תקין. Remove one that does not.
 3. Push to `main`. Wait for the site to be rebuilt, open it, see the new episodes and that posters load.
-4. The version inside Claude: `stock.py packs ../packs 123` (the number of the last file that is there now, since it may be half full), then publish_files on the artifact with `paintings.js` and those `pk/<number>.json`, with base_version from get_artifact. Nothing else is changed there. Then write the new episodes to its database.
+4. The version inside Claude: `stock.py packs ../packs 123` (the number of the last file that is there now, since it may be half full), then publish_files on the artifact with `paintings.js` and those `pk/<number>.json`, with base_version from get_artifact. Nothing else is changed there. Then write the new episodes to its database, and each new idea to the collection ideas: ideas/<k>, its data without the field k.
 5. Tell Daniel, see the task.

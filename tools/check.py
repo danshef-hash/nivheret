@@ -3,6 +3,7 @@ import json,os,re,sys
 root=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));bad=[]
 L=json.load(open(root+'/episodes.json',encoding='utf-8'));L+=[e for f in sys.argv[1:] for e in json.load(open(f,encoding='utf-8'))];page=open(root+'/index.html',encoding='utf-8').read()
 IDEAS='evil repair body soul humble great pray truth mind faith self heart virtue meaning machine nature story power free meet'.split()
+NEW=json.load(open(root+'/ideas.json',encoding='utf-8'));IDEAS+=[x.get('k') for x in NEW] # ideas that joined later
 # a link must be the page of one episode, on a service that answers when we ask it (see links.js)
 DIRECT=(r'https://open\.spotify\.com/episode/[A-Za-z0-9]{22}',r'https://www\.youtube\.com/watch\?v=[\w-]{11}',r'https://www\.spreaker\.com/episode/(?:[\w%-]+--)?\d{6,}',r'https://podcasts\.apple\.com/[a-z]{2}/podcast/(?:[^/?]+/)?id\d+\?i=\d+')
 PLAYER={'open.spotify.com':'Spotify','www.youtube.com':'YouTube','www.spreaker.com':'Spreaker','podcasts.apple.com':'Apple Podcasts'}
@@ -41,4 +42,15 @@ for e in L:
     if e.get('img') not in P or ('"x-'+str(e.get('img'))+'"' not in J+page):bad.append(f"{e.get('id')}: painting without a description or colours")
 for l in open(root+'/tools/sources.txt',encoding='utf-8'):
     if l.strip() and l[0]!='#' and not re.fullmatch(r'[mths] \| [^|]+ \| \d+ \| [^|]+',l.rstrip('\n')):bad.append('sources.txt: '+l.strip())
+for x in NEW:
+    say=lambda m:bad.append(f"ideas.json {x.get('k')}: {m}")
+    if set(x)!={'k','t','img','e','added'}:say('needs exactly k, t, img, e, added')
+    if not re.fullmatch('[a-z]{3,14}',str(x.get('k'))) or IDEAS.count(x.get('k'))>1:say('k must be a new English word in small letters')
+    if not 2<=len(str(x.get('t')))<=9 or re.search('[^\u05d0-\u05ea]',str(x.get('t'))) or sum(y.get('t')==x.get('t') for y in NEW)>1:say('t must be one new Hebrew word, up to 9 letters')
+    if x.get('img') not in P or any(e.get('img')==x.get('img') for e in L) or sum(y.get('img')==x.get('img') for y in NEW)>1:say('img must be a painting that nothing else uses')
+    if not re.fullmatch(r'\d{4}-\d\d-\d\d',str(x.get('added'))):say('bad date')
+    miss=[i for i in x.get('e',[]) if i not in ids|built]
+    if miss:say('no such episodes: '+' '.join(miss))
+    if len(set(x.get('e',[])))+sum(x.get('k') in e.get('m',[]) for e in L if e.get('id') not in x.get('e',[]))<4:say('needs at least four episodes')
+    if re.search(r"\['"+str(x.get('t'))+"',",page):say('this word is already one of the first twenty ideas')
 print('\n'.join(bad) or f'ok: {len(L)} added, {len(built)} built in');sys.exit(bool(bad))
