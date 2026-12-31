@@ -8,6 +8,7 @@
 // check.html?all=1      show also the good ones
 // check.html?find=WORDS real episodes by name (Apple's open catalogue), with their direct links
 // check.html?shows=TOPIC,TOPIC   Hebrew podcasts by topic, with their Apple ids; &has=2026-01-01 keeps those with a newer episode
+// check.html?sources=1   the podcasts of tools/sources.txt, only those with a problem are listed
 // check.html?apple=ID or ?spreaker=ID   the episodes of one podcast, newest first; add &has=WORD to filter, &from=N to go on
 const Q=new URLSearchParams(location.search),ref=Q.get('ref'),$=i=>document.getElementById(i);
 const NAMES={ok:'תקין',wrong:'קישור לפרק אחר',gone:'לא קיים',notepisode:'לא קישור לפרק',open:'לפתוח ולבדוק ביד',unsure:'השירות לא ענה'};
@@ -22,6 +23,11 @@ const short=u=>{const m=String(u).match(/id(\d+)\?i=(\d+)/);return m?`https://po
     const l=j.results.filter(x=>x.wrapperType==='podcastEpisode'&&(!has||(x.trackName+' '+(x.description||'')).includes(has))).slice(from,from+40);
     for(const x of l)row(x.trackName,`${x.collectionName} (${x.collectionId}), ${Math.round((x.trackTimeMillis||0)/60000)} דק׳, ${String(x.releaseDate).slice(0,10)}. ${String(x.description||'').replace(/\s+/g,' ').slice(0,Q.get('find')?160:has?400:0)}`,short(x.trackViewUrl));
     return $('sum').textContent='הסתיים. נמצאו '+l.length}
+  if(Q.get('sources')){ // is every podcast of tools/sources.txt still there, under its own name
+    const L=(await txt('tools/sources.txt')).split('\n').filter(l=>l&&l[0]!=='#').map(l=>l.split(' | ')),M=new Map(),ids=L.map(l=>l[2]).filter(i=>i!=='0');
+    for(let i=0;i<ids.length;i+=50)for(const x of (await api('https://itunes.apple.com/lookup?country=il&id='+ids.slice(i,i+50))).results)M.set(String(x.collectionId),x);
+    let n=0;for(const l of L){if(l[2]==='0')continue;const x=M.get(l[2]);if(!x||Links.like(l[1],x.collectionName)<.6)row(l[1],x?'בפועל: '+x.collectionName:'לא נמצא','https://podcasts.apple.com/il/podcast/id'+l[2]);else n++}
+    return $('sum').textContent=`הסתיים. תקין: ${n} מתוך ${ids.length}, בלי מספר: ${L.length-ids.length}`}
   if(Q.get('shows')){ // podcasts by topic, one row each: name | apple id | maker | episodes | last episode
     const T=Q.get('shows').split(',').map(t=>t.trim()).filter(Boolean),S=new Map();let bad=0;
     for(const t of T){$('sum').textContent=`מחפש ${t}, ${S.size} עד עכשיו…`;

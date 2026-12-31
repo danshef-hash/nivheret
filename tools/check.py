@@ -39,4 +39,6 @@ for e in L:
 P={l.split(' | ')[0] for l in open(root+'/tools/paintings.txt',encoding='utf-8')};J=open(root+'/paintings.js',encoding='utf-8').read()
 for e in L:
     if e.get('img') not in P or ('"x-'+str(e.get('img'))+'"' not in J+page):bad.append(f"{e.get('id')}: painting without a description or colours")
+for l in open(root+'/tools/sources.txt',encoding='utf-8'):
+    if l.strip() and l[0]!='#' and not re.fullmatch(r'[mths] \| [^|]+ \| \d+ \| [^|]+',l.rstrip('\n')):bad.append('sources.txt: '+l.strip())
 print('\n'.join(bad) or f'ok: {len(L)} added, {len(built)} built in');sys.exit(bool(bad))

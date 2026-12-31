@@ -1,0 +1,121 @@
+# circle | podcast | Apple id (0 = not in Apple's catalogue, search it on Spotify) | what to look for there
+# check.html?apple=<id> lists its episodes. New podcasts are added at the end. "network" = belongs to רשת עושים היסטוריה
+m | רוח הזמן | 1721814451 | deep talks: ten sefirot, Maharal, Maimonides, religions; skip government talk
+m | על פילוסופיה ויהדות | 1694910843 | Jewish philosophy, thinker by thinker
+m | משמעות החיים | 1823935157 | Tel Aviv University on philosophy and thought
+m | מפלגת המחשבות | 1560225085 | ideas in dispute, Beit Avi Chai; idea episodes only
+m | הסכת ושמע | 1544620182 | Hartman Institute, Jewish thought today
+m | אש זרה | 1460833793 | Kan, Jewish culture and mysticism, talks
+m | באדם תאמין | 1720020296 | faith and man
+m | קשה להאמין | 1818336654 | crises of faith, Beit Avi Chai
+m | אמת מארץ תצמח | 6791914393 | theology for adults
+m | מדעת | 1822762392 | where science and spirit meet
+m | ליבא בעי | 1601119660 | Torah of the heart
+m | הרב ניר מנוסי | 1548733444 | Hasidic thought applied to life
+m | התבוננות | 1607283146 | Yechiel Harari, the soul in Judaism
+m | כתר מלוכה | 1846609383 | modern reading of Kabbalah
+m | הסולם | 1588630330 | study of Kabbalah
+m | הרב שאול יודקביץ | 1102026873 | Zohar and Kabbalah
+m | הנגשמה | 1624843609 | Ramak and Ramchal, study in pairs
+m | אריה רוטנברג | 1747322776 | Kabbalah
+m | מהר"ל הרב יצחק דעי | 6804975218 | Maharal, lesson by lesson
+m | מהר"ל נתיב הלשון | 1864726775 | Maharal, the path of speech
+m | רמב"ן בחברותא | 6819841591 | Ramban, two readers in dialogue
+m | רמב"ן על התורה | 6830365574 | Ramban, yeshiva lessons
+m | רמב"ן לשולחן השבת | 6819270260 | Ramban, short
+m | נושאים מרכזיים בתורת הרב קוק | 6830366070 | Rav Kook by topic
+m | לימוד בכתבי הרב קוק | 1635963441 | Rav Kook, reading
+m | עין איה | 1696284240 | Rav Kook on the aggadot
+m | ספר הכוזרי הרב יצחק דעי | 1861456864 | Kuzari
+m | ספר הכוזרי עם הרב הלל אודם | 1632604472 | Kuzari
+m | ספר הכוזרי הרב בן ציון אוריאל | 6824282561 | Kuzari
+m | ספר הכוזרי הרב שלומי שפירא | 1850988962 | Kuzari
+m | מסילת ישרים הרב בן ציון אוריאל | 6824283823 | Ramchal, character
+m | מסילת ישרים הרב חיים סבתו | 1722857442 | Ramchal, character
+m | עבודת המידות | 1672844305 | Rav Yitzhak Sabato on character
+m | מוסר הרב יהושע ויצמן | 1716260692 | character
+m | מוסר אביך | 1866342486 | Rav Kook on character
+m | תפילה הרב אורי שרקי | 1896875226 | meaning of prayer
+m | עיון תפילה | 1863095412 | Rav Shilat on prayer
+m | חמש דקות על תפילה ותורה | 1672844195 | Rav Haim Sabato, short
+m | שיעור יום שישי הרב אורי שרקי | 1624389591 | ideas; skip current affairs
+m | מורה נבוכים לרמבם | 1639073608 | Guide of the Perplexed, chapter by chapter
+m | העולם של יוזביץ | 1629302584 | ideas, science and faith
+m | מדרש רבה | 1716382050 | midrash, Rav Yehoshua Weitzman
+m | מלאה הארץ דעה | 1780196065 | Rav Reuven Sasson, inner Torah
+m | שיחות הרן | 1621924316 | Rabbi Nachman
+m | נקודה טובה | 1584675680 | Rabbi Nachman
+m | יהדות עכשווית | 1608362374 | Rav Yoni Don-Yechiya
+m | פרות קדושות | 1446168497 | questions assumptions of religion and history
+m | יארצייט | 1648044434 | key figures of Judaism
+m | גושפוד | 1771493815 | Har Etzion yeshiva talks
+m | ארץ ושמיים | 1656269318 | talks on Torah and society; idea episodes only
+m | הנשמה שבתורה | 1742069356 | the soul in the Torah
+m | מסע בין רעיונות | 1547445094 | ideas
+m | נעשה אדם | 1614481323 | Jewish meditation
+m | הטוב האפשרי | 1741231284 | ideas; skip party politics
+m | על המשמעות | 1459051711 | philosophy talks; skip politics, which is most of it
+m | הפודקאסט של דניאל דושי | 1662251607 | history of beliefs, long talks; he liked episode 316
+m | אומנות החיים | 1645755053 | Stoic philosophy for daily life
+m | פילוסופיה בדרכים | 1896790239 | philosophy
+m | טבורו של עולם | 1887385229 | psychology, mysticism, culture
+m | עין איה היומי | 0 | Rav Kook, short daily
+h | היסטוריה עם יובל מלחי | 923608490 | history as a story
+h | היסטוריה אינטלקטואלית גסה | 1691741429 | history of ideas
+h | היסטוריה גדולה בקטנה | 1402508798 | history, many fields
+h | חור בהשכלה | 1506563573 | what we never learned
+h | סודות הארץ הקדומה | 1865453023 | archaeology, Tel Aviv University
+h | דברי הימים | 1257638934 | the Bible and the ancient East
+h | הסכת של יד בן צבי | 1841213950 | history of the land and its communities
+h | מסביב לעולם ב-40 דקות | 1610111370 | cultures and countries
+h | להבין את סין | 1603406149 | China
+h | יפן ב15 דקות | 1863971048 | Japan
+h | מילים ביפנית שאין בעברית | 1875673133 | network; Japanese ideas in one word
+h | מיתולוגיה יוונית לפני השינה | 1857889798 | Greek myths
+h | כאן מורשת | 1804034661 | Jewish heritage, Kan
+h | כיפת תרבות | 1329424446 | Jewish culture
+h | שני צידי המטבע | 1641015670 | history through coins
+h | מה שכרוך | 1230871434 | books and ideas, Kan
+h | מקום אחר | 1797368422 | Hebrew creation around the world
+h | ספרות זה הקול | 1532061589 | literature, Ben-Gurion University
+h | קולולושה | 1376046747 | the Hebrew language
+h | עכשיו תרבות | 1861792396 | culture, Tel Aviv University
+h | עושים היסטוריה | 900613182 | network
+t | המצב הפוסט אנושי | 1517111406 | man after technology
+t | מי אמר AI | 1788802413 | AI and us
+t | קם על יוצרו | 1816656956 | AI and creativity
+t | עתיד מתמשך | 1709395521 | better futures
+t | רואים עתיד | 1880030808 | the future, Tel Aviv University
+t | גיקונומי | 1019124387 | long talks, technology and people
+t | טכנולוגיה מחברת | 1813217554 | technology and consciousness
+t | נפלאות התבונה | 1653471912 | brain and mind
+t | עושים טכנולוגיה | 1296645393 | network
+s | המעבדה | 1237157073 | science, Kan
+s | שלושה שיודעים | 1245658140 | science and research, Kan
+s | בר-דעת | 1526063780 | researchers of Bar-Ilan
+s | תל אביב 360 | 1657996197 | all podcasts of Tel Aviv University
+s | חוקי היקום | 1825655470 | physics and the sky
+s | מדברימדע | 1485891559 | science
+s | אבולוציה זו לא מילה גסה | 1735669407 | evolution, also with faith
+s | ביולוגיה ללא-ביולוגים | 1537419814 | biology
+s | Made in BGU | 1486285669 | researchers of Ben-Gurion University
+s | הביולוגיה של הרגשות | 1819301389 | emotions
+s | מחלקה פתוחה | 1799054945 | psychology, Hebrew University
+s | הכל פסיכולוגיה | 1867768131 | psychology
+s | פסיכולוגיה ומדעי המוח | 1876794144 | Tel Aviv University
+s | מוחיטו | 1790246266 | brain, Open University
+s | מדברים.ות פסיכולוגיה | 1638983106 | psychology
+s | חושבים טוב | 1189744258 | critical thinking
+s | חיות כיס | 1198989209 | economy as human stories, Kan
+s | אדרבא | 1454164531 | sociology, Galatz
+s | טבע הסביבה | 1816913218 | nature, Tel Aviv University
+s | מתמטיקה שמתמטיקה | 1503017924 | mathematics
+s | מחוץ לסילבוס | 1873747411 | Tel Aviv University
+s | קפה מדע | 1896534267 | science
+s | מדברים אמנות | 1773635860 | art
+s | שעת יצירה | 1797005871 | how works were made, Kan
+s | יחידים במינם | 1512429433 | unusual people
+s | על-חלל | 1500225711 | space
+s | התשובה | 1441947841 | network; he loves it
+s | סיעור מוחות | 0 | Prof. Liad Mudrik, mind and consciousness
+s | אל האינסוף | 0 | physics and the big questions

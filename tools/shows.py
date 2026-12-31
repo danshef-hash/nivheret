@@ -1,5 +1,5 @@
 # what is already in the bank: python3 tools/shows.py
-import collections,json,os,re,sys
+import collections,datetime,json,os,re,sys
 root=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 page=open(root+'/index.html',encoding='utf-8').read();L=json.load(open(root+'/episodes.json',encoding='utf-8'))
 B=re.findall(r"^\['([a-z0-9-]+)','([mths])','([^']*)','([^']*)','([^']*)'",page,re.M)
@@ -11,6 +11,16 @@ print('EPISODES (id | circle | title | show | guest)');[print(' | '.join(a[:5]))
 print('\nSHOWS (episodes, last added)');[print(f'{k}: {v} {last[k]}') for k,v in n.most_common()]
 print('\nCIRCLES',dict(collections.Counter(a[1] for a in A)))
 m=collections.Counter(x for e in L for x in e['m']);print('IDEAS of added episodes',dict(m))
+# where to look tonight: the list of podcasts turns a little every night, those with few episodes in the bank come first
+S=[l.rstrip('\n').split(' | ',3) for l in open(root+'/tools/sources.txt',encoding='utf-8') if ' | ' in l and l[0]!='#']
+words=lambda s:' '.join(re.sub(r'[^\u05d0-\u05eaa-zA-Z0-9]+',' ',re.sub(r'["\'״׳]','',s)).split())
+have=lambda s:sum(v for k,v in n.items() if words(s) in words(k) or words(k) in words(s))
+day=(datetime.datetime.now(datetime.timezone.utc)+datetime.timedelta(hours=3)).toordinal()
+print(f'\nPODCASTS TO SEARCH TONIGHT, of {len(S)} (circle | name | apple id | what | episodes in the bank)')
+for c,k in (('m',7),('h',4),('t',3),('s',5)):
+    T=[s for s in S if s[0]==c];A=[s for s in T if not have(s[1])];B=[s for s in T if have(s[1])]
+    for G,m in ((A,k-1),(B,1)):
+        for j in range(min(m,len(G))):s=G[(day*m+j)%len(G)];print(' | '.join(s),'|',have(s[1]))
 # free paintings; words after the command (python3 tools/shows.py sea night) show only those that match
 P=[l.rstrip('\n').split(' | ',1) for l in open(root+'/tools/paintings.txt',encoding='utf-8') if ' | ' in l and l[0]!='#']
 used={e['img']:e['added'] for e in L};same=lambda n:re.sub(r'^(p\d+)[bc]$',r'\1',n);recent={same(e['img']) for e in L[-60:]}
