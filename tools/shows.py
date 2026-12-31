@@ -4,7 +4,7 @@ root=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 page=open(root+'/index.html',encoding='utf-8').read();L=json.load(open(root+'/episodes.json',encoding='utf-8'))
 B=re.findall(r"^\['([a-z0-9-]+)','([mths])','([^']*)','([^']*)','([^']*)'",page,re.M)
 A=[(i,c,t,s,g,'') for i,c,t,s,g in B]+[(e['id'],e['c'],e['t'],e['show'],e['g'],e['added']) for e in L]
-name=lambda s:re.split(r',| עם ',s)[0].strip()
+name=lambda s:re.split(r',',s)[0].strip()
 n=collections.Counter(name(a[3]) for a in A);last={}
 for a in A:last[name(a[3])]=max(last.get(name(a[3]),''),a[5])
 print('EPISODES (id | circle | title | show | guest)');[print(' | '.join(a[:5])) for a in A]
