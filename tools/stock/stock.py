@@ -150,7 +150,7 @@ def release(): # the prepared episodes join the bank
     day=(datetime.datetime.now(datetime.timezone.utc)+datetime.timedelta(hours=3)).strftime('%Y-%m-%d');N=[{**e,'added':day} for e in B if e['id'] not in ids and e['u'] not in urls]
     W(at('episodes.json'),'[\n'+',\n'.join(json.dumps(e,ensure_ascii=False) for e in E+N)+'\n]\n');W(f,'[]\n');W(HERE+'/released.txt',R(HERE+'/released.txt').rstrip()+f'\n{day} | {len(N)} episodes\n');print(len(N),'episodes joined;',len(B)-len(N),'were already there')
 def status():
-    B=json.loads(R(HERE+'/batch.json'));used={e['img'] for e in json.loads(R(at('episodes.json')))+B+json.loads(R(at('ideas.json')))};P=[l.split(' | ')[0] for l in R(at('tools','paintings.txt')).splitlines() if ' | ' in l and l[0]!='#'];free=sum(p not in used for p in P)
+    B=json.loads(R(HERE+'/batch.json'));used={e['img'] for e in json.loads(R(at('episodes.json')))+B+json.loads(R(at('ideas.json')))}|{n for x in json.loads(R(at('debates.json'))) for n in [x['img'],*x['pics'].values()]};P=[l.split(' | ')[0] for l in R(at('tools','paintings.txt')).splitlines() if ' | ' in l and l[0]!='#'];free=sum(p not in used for p in P)
     print(f'covers waiting: {len(waiting())}\nfree posters: {free}, enough for {free//4} nights\nepisodes prepared: {len(B)}\nlast large updates: {R(HERE+"/released.txt").strip().splitlines()[-2:]}')
 if __name__=='__main__':
     c=sys.argv[1] if len(sys.argv)>1 else 'status'

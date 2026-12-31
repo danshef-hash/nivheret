@@ -42,6 +42,22 @@ for e in L:
     if e.get('img') not in P or ('"x-'+str(e.get('img'))+'"' not in J+page):bad.append(f"{e.get('id')}: painting without a description or colours")
 for l in open(root+'/tools/sources.txt',encoding='utf-8'):
     if l.strip() and l[0]!='#' and not re.fullmatch(r'[mths] \| [^|]+ \| \d+ \| [^|]+',l.rstrip('\n')):bad.append('sources.txt: '+l.strip())
+T=json.load(open(root+'/debates.json',encoding='utf-8'));first=set(re.findall(r"^\{id:'([a-z]+)',k:",page,re.M));worlds=set(re.findall(r"'([^']+)':'[a-z0-9-]+'",re.search(r'const WORLD=\{(.*?)\};',page)[1])) # debates that joined later
+for i,x in enumerate(T):
+    say=lambda m:bad.append(f"debates.json {x.get('id')}: {m}")
+    if set(x)!={'id','k','q','img','j','w','h','pics','added'}:say('needs exactly id, k, q, img, j, w, h, pics, added');continue
+    if not re.fullmatch('[a-z]{3,14}',x['id']) or x['id'] in first or any(y.get('id')==x['id'] for y in T[:i]):say('id must be a new English word in small letters')
+    if not 2<=len(x['w'])<=4:say('needs two to four worlds beside Judaism')
+    for n,s in [('יהדות',x['j'])]+[(w.get('n'),w) for w in x['w']]:
+        for k,m in (('s',26),('v',150),('l',90),('b',60)):
+            if not 3<=len(str(s.get(k,'')))<=m:say(f'{n}: {k} is missing or longer than {m} letters')
+        if len(str(s.get('src','')))<4:say(f'{n}: src, the book and the place in it, is missing')
+        if s.get('e') and s['e'] not in ids|built:say(f"{n}: no such episode {s['e']}")
+        if n!='יהדות' and n not in worlds and n not in x['pics']:say(f'{n}: a new world needs a painting in pics')
+    if sum(bool(s.get('e')) for s in [x['j'],*x['w']])<2:say('at least two sides need an episode')
+    if not 8<=len(x['q'])<=34 or not x['q'].endswith('?'):say('q must be one short question')
+    for n in [x['img'],*x['pics'].values()]:
+        if n not in P or any(e.get('img')==n for e in L) or any(y.get('img')==n for y in NEW) or sum(n in [y.get('img'),*(y.get('pics') or {}).values()] for y in T)>1:say(f'{n}: must be a painting that nothing else uses')
 for x in NEW:
     say=lambda m:bad.append(f"ideas.json {x.get('k')}: {m}")
     if set(x)!={'k','t','img','e','added'}:say('needs exactly k, t, img, e, added')
