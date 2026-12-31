@@ -122,6 +122,7 @@ nav{position:fixed;z-index:8;inset:auto 0 0;display:grid;grid-template-columns:r
 </main>
 <nav aria-label="מסכים"><a href="#home"><svg viewBox="0 0 24 24"><path d="M12 3 3 10.500V21h6.500v-6h5v6H21V10.500z"/></svg>בית</a><a href="#find"><svg viewBox="0 0 24 24"><path d="M10.500 3a7.500 7.500 0 1 0 4.600 13.400l4.700 4.700 1.700-1.700-4.700-4.700A7.500 7.500 0 0 0 10.500 3Zm0 2.400a5.100 5.100 0 1 1 0 10.200 5.100 5.100 0 0 1 0-10.200Z"/></svg>חיפוש</a><a href="#debates"><svg viewBox="0 0 24 24"><path d="M3 4h9.500l-3 16H3zM14.500 4H21v16h-9.500z"/></svg>מחלוקות</a><a href="#mine"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4.500L6 21z"/></svg>שלי</a></nav>
 <script src="links.js"></script>
+<script src="paintings.js"></script>
 <script>
 {
 const $=i=>document.getElementById(i);
@@ -670,6 +671,7 @@ narrative:["f", "מהי/*פסיכולוגיה/*נרטיבית?"],
 community:["s", "על חשיבותה של/*קהילה"],
 rational:["f", "מהי/*רציונליות?"],
 bighistory:["k", "מהי/*היסטוריה/*גדולה?"]};
+if(typeof PAINT!=='undefined')Object.assign(ART,PAINT); // paintings.js: the large stock for new episodes
 const LIDS={evil:'frankl',repair:'return',body:'x-miners',soul:'x-moonruin',humble:'anava',great:'stoa',pray:'prayer',truth:'x-writer',mind:'socrates',faith:'kuzari',self:'freud',heart:'flow',virtue:'x-oath',meaning:'optimism',machine:'machines',nature:'spinoza',story:'heroes',power:'x-caesar',free:'x-storm',meet:'gandhi',m:'guide',t:'juniors',h:'rambam',s:'marvel',short:'ramban',long:'mesila',new:'x-sower',saved:'x-gallery'};
 const FACE={evil:'x-plough',body:'x-harvest',great:'anava',nature:'ramban',repair:'return',pray:'tfila',anger:'x-river',truth:'kuzari',world:'mesila'};
 const WORLD={'פרס':'zoroaster','נצרות':'christian','יוון':'socrates','פרויד':'freud','בודהיזם':'buddha','יוון ורומא':'x-caesar','סין':'confucius','אסלאם סופי':'sufi','הודו':'india','אסלאם':'sharia','הפיזיקה':'quantum','עמים אנימיסטיים':'prayer','הסטואה':'stoic2','פילוסופים היום':'rational','סין, הדאו':'dao','המדע':'deep'};
@@ -872,7 +874,7 @@ const J=f=>fetch(f,{cache:'no-cache'}).then(r=>r.json());
 Promise.all([J('episodes.json'),J('links.json').catch(()=>({}))]).then(([l,fix])=>{
   for(let i=E.length;i--;)if(E[i].id in fix)fix[E[i].id]?Object.assign(E[i],fix[E[i].id]):E.splice(i,1);
   extra=l.filter(e=>fix[e.id]!==null).map(e=>({...e,...fix[e.id]})).map(d=>({w:'',note:'',g:'',min:0,show:'',...d})).filter(e=>e.id&&e.t&&e.x&&e.why&&safe(e.u)!=='#');refresh();
-  const h=location.hash.slice(1);if(h.startsWith('e-')&&(view==='home'||h.slice(2) in fix)){route='';show(h)}}).catch(()=>{}).then(()=>setTimeout(sweep,6000));
+  const h=location.hash.slice(1);if(h.startsWith('e-')&&(view==='home'||h.slice(2) in fix)){route='';show(h)}}).catch(()=>{}).then(()=>{setTimeout(sweep,6000);setTimeout(stock,4000)});
 // every link is tested against the service itself: when its page opens, and quietly a few each day.
 // a link that is gone, or that leads to another episode, turns into a search by name
 dead=store('nivheret-dead',{});let tested=store('nivheret-tested',{});
@@ -896,7 +898,9 @@ document.addEventListener('change',async ev=>{if(ev.target.id!=='load-file')retu
     for(const [k,v] of Object.entries(d.notes||{}))if(typeof v?.text==='string'&&!(notes[k]?.at>=v.at))notes[k]={text:v.text,at:+v.at||0};
     prefs={...d.prefs,...prefs};keep('nivheret-marks',marks);keep('nivheret-notes',notes);keep('nivheret-prefs',prefs);drawMine();msg='הגיבוי שוחזר. מה שכבר היה כאן נשאר.'}}catch{}
   $('file-note').textContent=msg});
-if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').then(()=>navigator.serviceWorker.ready).then(r=>setTimeout(()=>r.active?.postMessage('posters'),4000)).catch(()=>{});
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+// the phone keeps the posters of the bank for offline use, not the whole stock of paintings
+function stock(){const l=[...new Set([...Object.keys(ART).filter(n=>!/^x-p\d/.test(n)),...all().map(art)])].map(pic);navigator.serviceWorker?.ready.then(r=>r.active?.postMessage({posters:l})).catch(()=>{})}
 }
 </script>
 </body>

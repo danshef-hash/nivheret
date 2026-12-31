@@ -1,0 +1,810 @@
+# name (the value of img) | what the painting shows. p12 and p12c are two parts of the same painting
+ice | shipwreck in slabs of ice
+moonruin | castle ruins under a full moon
+readerman | bearded man in shadow with a book
+rock | sea breaking on rocks
+pine | lone pine bent by wind
+mill | mill hidden in a forest
+phantom | ghost ship in a golden storm
+oath | brothers swear on raised swords
+snowdog | dog alone in snow at night
+wolf | lone wolf on a snowy hill
+sails | boat on a grey sea
+collector | man studying pictures on a wall
+study | young man absorbed in a book
+storm | steamboat in a whirl of snow
+shore | bright stony shore
+fog | towers dissolving in blue fog
+gale | ships near cliffs in a gale
+facets | figure broken into grey planes
+snowstreet | cold village street
+cavalry | cavalry charge
+woods | dark edge of a wood
+quixote | Don Quixote riding alone
+prince | Machiavelli with a knowing smile
+rails | city bridge, smoke, winter
+hobbes | old philosopher coming out of the dark
+dots | calm sea in dots of colour
+plough | ploughman in a wide field
+harvest | villagers working on a hillside
+caesar | Roman ruler in red
+lear | old king raging
+square | grand sunny square
+newyork | grey city street in snow
+gallery | long empty wooden gallery
+strayed | lost dog among carriages
+babbage | the inventor Charles Babbage
+yard | prisoners walking in a circle
+miners | tired miners walking home
+refugee | mother and child on a road at dusk
+station | steam train enters a station
+crowd | dense crowd between tall buildings
+moonroad | empty road under the moon
+peaks | snowy peaks over a lake
+river | golden cliffs above a river
+flowers | girl sitting in the grass
+desk | writer at his desk
+writer | woman with a book looks straight at us
+fox | fox in the grass
+lute | cheerful soldier plays a lute
+violin | musician broken into planes of blue
+umbrellas | wet avenue full of umbrellas
+ulysses | bearded Greek sailor
+poppies | field of red poppies
+bridge | river bridge at blue dusk
+tree | big tree in a tropical village
+walker | soldier walks home against the wind
+flare | white flare over a night battlefield
+lab | chemist alone among bottles
+pasteur | scientist looks into a glass jar
+books | hourglass, skull and old books
+triumph | Roman victory parade
+prophet | biblical prophet with a staff
+scroll | Chinese scroll of mountains
+theatre | Athenian audience
+sower | farm worker at sunrise
+spire | cathedral among trees, only for Christianity
+rainbow | storm and rainbow over a cathedral, only for Christianity
+armour | Joan of Arc in armour, only for Christianity
+candle | woman by a candle and a mirror, only for Christianity
+p0 | old wooden footbridge over a stream
+p0c | cows graze in a wide green field
+p1 | still canal and farm at sunset
+p1c | a quiet canal mirrors the sunset
+p2 | the child Samuel listens in the dark (Bible)
+p3 | lonely farmhouse and a bare tree
+p3c | bare tree against a golden sky
+p4 | hooded beggar sits in meditation on temple steps
+p4c | meditating beggar from close, face hidden by a hood
+p6 | fox and heron by the water (Aesop)
+p6c | grey heron among the reeds
+p7 | frightened couple hold each other in a dark doorway
+p8 | woman reads a letter
+p9 | old men play chess in a dark room
+p9c | old man thinks alone over a chessboard
+p10 | old man alone at the end of a long dark study (Victor Hugo)
+p11 | stern man in a grey suit
+p12 | bread, fruit and a white cloth on a table
+p12c | bunch of grapes on a white cloth
+p13 | empty railway tracks curving away
+p13c | steam engine passes yellow houses
+p14 | elegant old room with clock and chairs
+p15 | man with a red beard looks straight ahead
+p16 | dark overgrown garden with a fountain
+p18 | founding fathers sign a constitution
+p19 | great vase of striped tulips
+p19c | striped tulips from very close
+p20 | captain and his night guard, light and shadow
+p20b | musketeers in the dark, helmets and spears
+p21 | lady ties a sash on a knight before battle
+p22 | shattered blue city street, beams of light, futurist
+p24 | row of penguins
+p25 | Eiffel Tower breaking into pieces, cubist
+p27 | ruins and a mountain at dusk
+p27c | broken arch against a burning sunset
+p28 | woman alone in a prison cell
+p29 | sandy road into dark trees at twilight
+p29c | small hut under tall trees at dusk
+p30 | foggy city square with a tower
+p31 | decanter, pipe and newspaper on a table
+p32 | black horse stands on a plain
+p33 | girl in white against the sky, hands on hips
+p34 | widow and son before an empty easel
+p36 | red bull under a stormy sky
+p37 | bottles and mushrooms in purple shadows
+p38 | calm golden landscape with trees
+p38c | one great tree in the evening
+p40 | grand lady in white satin
+p41 | young man in black, romantic age
+p42 | doctor watches over a sick child at night
+p45 | wounded man asleep under a tree
+p46 | old stone manor among trees
+p47 | river and parliament at dusk
+p48 | pale foggy river with a bridge
+p48c | palace over a pale blue river, boats
+p49 | thoughtful girl with her chin on her hands
+p50 | old teacher with white moustache sits in black
+p51 | couple whispering on a hillside
+p52 | woman lifts a string of pearls
+p54 | crowded glittering ballroom supper
+p55 | girl holds white blossoms
+p56 | old soldiers in red coats fill a hall
+p56c | old soldiers in red coats sit in a row
+p57 | man lies back on a sofa, thinking
+p58 | Anton Chekhov, only for an episode about him or about literature
+p59 | women and a child in a dim Dutch room
+p61 | tired seamstress prays at a window at dawn
+p62 | woman waits in suspense, violet room
+p63 | proud chef in white, arms on hips
+p64 | two women talk in the grass
+p64c | painter's board lies forgotten on the grass
+p65 | cavalry cheers its emperor
+p65c | crowded cavalry before a charge
+p67 | two armoured knights speak before a castle
+p68 | great fire glows red on the horizon at night
+p68c | moon over a black sea
+p69 | green underwater rocks and corals
+p70 | mighty waterfall in a golden gorge
+p70c | golden rocks and fallen trees
+p72 | rough grey river, smoke and a bridge
+p72c | river arches in blue mist
+p75 | August Strindberg, only for an episode about him or about theatre
+p76 | small boy in a white lace collar
+p77 | lady with a big hat and a book
+p78 | lady in blue silk with roses
+p79 | powerful man leans forward, hands on knees
+p80 | laughing cavalier with a big hat
+p81 | prison staircase with a beam of light
+p83 | actor in dark costume on stage
+p84 | lady in white at an open window
+p85 | rabbits alert in the dunes
+p86 | masks and laughter at a carnival feast
+p87 | family rests by the fire in the evening
+p87c | tired mother and child by the fire
+p88 | table with cheese, bread and fruit
+p88c | dark grapes in a china bowl
+p89 | prisoner under a dark stone arch
+p90 | man listens to music from behind a door
+p91 | sunny yellow house in a garden
+p92 | big family gathers in a red parlour
+p92c | thoughtful man alone in a red room
+p93 | red city street with a smoking factory, Chicago
+p94 | monkey comforts a sick friend
+p94c | baboon hugs her young
+p95 | tall sailing ship on a blue sea
+p95c | white sails lean into the wave
+p96 | family quarrel about money and a new hat
+p96c | man lights the fire in a dark kitchen
+p97 | orator lifts a pistol above the revolution crowd
+p97c | raised hands and flags in the crowd
+p98 | girl in a red cloak in a wood
+p99 | old writing master bends over his page
+p100 | man reads by a tall window, long light
+p100c | reader from close, long light on the wall
+p101 | pale young woman in black with flowers
+p102 | young painter looks at himself, 1800
+p103 | factories and smoke over a black land
+p104 | young man with bright eyes, dark coat
+p105 | crowd listens to a speaker in a schoolroom
+p106 | frightened boy in court, first offence
+p107 | foggy river and parliament towers
+p108 | stone gate at the end of a path in winter
+p108c | bare branches over a high wall
+p109 | old jug, books and paper on a dark table
+p110 | cheerful gentleman on his doorstep (Mr Pickwick)
+p111 | philosopher queen in white, ancient Alexandria (Hypatia)
+p113 | ships break on icy cliffs in a storm
+p113c | ship breaking among giant waves
+p114 | mother with sleeping child asks for silence
+p116 | quiet young woman in black, grey wall
+p117 | grand lady in white with a dog
+p118 | serious woman in black
+p121 | scholar deep in his books
+p123 | boy in blue among red roofs, modern
+p125 | woman in a hat before green leaves
+p126 | glowing stage seen from the dark theatre
+p128 | painter listens to Death playing the violin
+p129 | bored rich couple after a long night
+p132 | boy blows a soap bubble
+p132c | boy blows a soap bubble, all his mind on it
+p133 | David Hume, philosopher in a red coat
+p135 | men play chess in the dark
+p137 | young man flirts at a cafe table
+p138 | woman alone in a silent sunny room
+p138c | woman in black sits with her back to us
+p139 | woman plays the piano by candlelight
+p139c | candles, piano and dark mirror
+p140 | woman in a blue room looks at a bird cage
+p141 | blue evening room with flowers
+p141c | man bent over his work in blue light
+p142 | man in black stands thinking, looks down
+p143 | smooth curves and circles, abstract
+p144 | Florence seen from a garden at sunset
+p145 | mill house and dark pond
+p146 | golden farm hills in Italy
+p146c | farmhouse on a warm hill
+p147 | eroded sandy hill
+p148 | white pavilion in a moonlit garden
+p149 | perfect empty ideal city, Renaissance
+p150 | hero flies on a magic carpet over the land
+p151 | steam engines in a glass station
+p152 | the Queen of Sheba visits King Solomon (Bible)
+p152c | golden roof and pillars of Solomon's palace (Bible)
+p153 | poor boys plan something by a fence
+p153c | three boys share a secret
+p154 | two old men argue by a dark table
+p156 | man in a black cap looks sideways, yellow wall
+p157 | young man in black, blue background
+p158 | city lights burning at night, almost abstract
+p159 | parrot, flowers and artichokes on a stone table
+p159c | bowl of red cherries in the dark
+p160 | empty beach and long waves
+p161 | ship leans in a violent gust
+p161c | ship alone in a storm, from close
+p162 | glowing red vision in dark woods
+p164 | high cliffs above the sea
+p164c | steep cliff in the sun
+p167 | golden autumn avenue in evening glow
+p168 | wide calm river and an old city
+p168c | old boats by a grey bridge
+p169 | white houses above a green Spanish garden
+p170 | tense modern man with glasses
+p171 | dark trees over a village
+p172 | autumn forest over a river valley
+p172c | red autumn trees by the water
+p173 | woman reads by a white door
+p174 | woman watches with opera glasses while others watch her
+p174c | balcony of an old theatre
+p175 | lady carves a name on a tree
+p177 | Queen Elizabeth I with an ermine
+p177c | jewels and pearls of a queen's dress
+p178 | two riders on an open plain
+p178c | rider in a pale misty plain
+p179 | worried mother holds her baby tight
+p179c | baby safe in his mother's arms
+p180 | green field and a white factory
+p180c | green slope under white houses
+p182 | little girl with a parasol in bright grass
+p184 | workers face the boss at the factory steps, a strike
+p184c | factory owner on the steps, chimneys behind
+p185 | woman reads in a flower garden
+p188 | woman with long fair hair, profile
+p189 | poet reads Homer to friends in ancient Greece
+p191 | dream China, fishing under a red umbrella
+p193 | bullfight in a divided ring
+p193c | bull alone in the ring
+p194 | village bullfighters rest
+p195 | soldiers and machine gun, sharp cubist angles
+p196 | sunny beach, people and sails
+p196c | white sails on a blue bay
+p198 | woman in black with a wide hat
+p199 | tall gentleman in the dark with a cane
+p201 | soldiers hold a burning trench
+p203 | Tudor lady in black
+p204 | couple in a restaurant, she looks away
+p204c | dinner table with glasses, two people close
+p205 | hay cart crosses a quiet river
+p205c | wide meadow under great clouds
+p206 | boy in blue silk stands proudly
+p207 | swirling blue and green garden
+p208 | serious young man in black
+p213 | Frederick Douglass, only for an episode about slavery or freedom
+p217 | small boat on a pink river
+p218 | stream falls through green woods
+p218c | small waterfall among red stones
+p222 | blue emptiness before creation, faint lights
+p223 | painters and friends stand around an easel
+p223c | empty easel and a white statue
+p224 | family looks at pigeons through a prison train window
+p226 | gamblers around a green table
+p227 | fair young poet
+p228 | glowing cave of light in a dark wood
+p228c | pale flowers in a dark wood
+p229 | rich table with wine and fruit
+p229c | jug, bread and glasses
+p230 | old man in black behind a desk
+p232 | gentleman in a top hat with a cane
+p234 | bare trees, a pool and a far church, not for Judaism
+p234c | two walkers on a path of bare trees, a church far away, not for Judaism
+p236 | pink flowers in deep green
+p237 | opera house, stage seen from the boxes
+p238 | wooden bridge over a dark forest pool
+p239 | old rider goes home alone across the hills
+p239c | horse walks away over the hill
+p240 | soldier sits on a white horse
+p240c | white war horse from close
+p241 | all the animals in the garden of Eden (Bible)
+p241c | white horse in the first garden (Bible, Eden)
+p242 | lady with roses and a turquoise necklace
+p243 | woman in white veil at a table
+p244 | old sailor and daughter over maps
+p245 | poor people crowded in a shelter
+p247 | burning aeroplane falls from the sky
+p248 | gentleman bends to speak in a night club
+p248c | man with a moustache looks sideways
+p249 | elegant lady in a fur coat, art deco
+p253 | man with a dark beard, half in shadow
+p254 | old house on a hill behind trees
+p256 | old watermill and rushing water
+p256c | bent old tree by a broken mill
+p257 | brown city street at dusk
+p258 | red farm houses
+p259 | dark winged night carries a child through the stars
+p259c | stars pour out of a dark wing
+p261 | lovers by a fountain in a sunny wood
+p265 | lady in a huge silk dress
+p266 | woman in blue in a red armchair (Cezanne)
+p268 | lady in white and lilac looks at you
+p269 | priestess with jewels and long dark hair, Carthage
+p270 | grey sky, boats pulled on the beach
+p270c | fishermen push a boat into the sea
+p271 | light at the mouth of a black cave
+p272 | orange fruit in a green jungle
+p272c | monkey with an orange in the jungle
+p273 | red arrow of a crowd pushes through a city, futurist
+p274 | woman in blue moving in waves, futurist
+p275 | white sails and black angles, cubist
+p276 | speed itself: swirling black, yellow and blue
+p277 | couple make peace in a dark forest
+p278 | calm park with a lake
+p278c | cows by a green hill
+p279 | sharp blue shapes and a white moon, abstract
+p281 | confident man with hands on hips
+p282 | houses deep in snow
+p283 | black clock without hands on a white cloth
+p284 | woman stands by her bicycle on the beach
+p287 | dark snake charmer in a moonlit jungle
+p288 | misty tropical river of light
+p289 | old minister visits a poor family
+p290 | colourful city torn into pieces, abstract
+p291 | two old pistols hang on a wooden door
+p292 | gentleman in a silver coat, 18th century
+p293 | girl tells a bedtime story
+p294 | man in black sits by a window, profile
+p295 | grand lady in silver
+p296 | lady alone in a dark curtained room
+p296c | woman in blue waits by the curtain
+p297 | family in a dark Venetian palace
+p298 | girl in white looks at the mirror
+p299 | horsemen in a marsh
+p301 | king and queen leave with horsemen in snow
+p301c | torches and banners in the winter dusk
+p302 | rider with an orange flag charges
+p302c | rider lifts an orange banner
+p303 | rooster and hens
+p304 | windmill on a stormy hill
+p304c | windmill hill under a grey sky
+p306 | purple coal mine works
+p307 | man looks out at the city from a high window
+p307c | man looks at the city from his balcony, from behind
+p308 | crowd in an old cafe with musicians
+p309 | piles of fruit in dark light
+p309c | heap of peaches and grapes
+p310 | green parrot sits in a ring, dark parlour
+p310c | green parrot next to an empty cage
+p311 | white hen cleans her feathers
+p312 | woman alone in a huge room
+p312c | lonely man by the fireplace
+p313 | dark town street with one red light
+p314 | farmers run before a storm
+p314c | man in a red cloak fights the wind
+p315 | couple and the huge shadow behind them
+p316 | poets sit round a table
+p316c | two young poets listen
+p319 | tall trees over a path
+p320 | old inn with horses
+p320c | cottage behind a wooden fence
+p321 | ruined tower under black clouds
+p321c | old ruin covered by plants
+p322 | town square with a statue in sun
+p322c | crooked houses of an old street
+p323 | trains and steam below the city, pink light
+p325 | smiling old gentleman in an armchair
+p326 | woman in red turns away, argument
+p327 | girl in a bright red hood
+p327c | girl in a red hood, profile
+p329 | red empty bedroom with a mirror
+p331 | skull with a laurel wreath on a book
+p333 | small figure on a path of light in tall woods
+p333c | light falls between the trees
+p334 | hidden figure in tall reeds
+p335 | lone man leans on a wall by the river, dots
+p336 | one glowing building in a violet night city
+p337 | lady in a light blue dress
+p338 | lady in white, palace room
+p340 | woman looks out through a small window
+p340c | woman looks out of an open window, from behind
+p341 | couple share an umbrella after the rain
+p342 | girl before a mirror in a sunny room
+p342c | woman lifts a hand to her head at the window
+p343 | Jean-Jacques Rousseau in a fur hat, philosopher
+p344 | one heavy bunch of red grapes
+p345 | proud profile of a woman in black
+p346 | black girl in a pink dress looks away
+p347 | mountain spring, woman leads horses
+p347c | snowy peaks over a green field
+p348 | Ottoman city square and procession
+p348c | oriental palace above dark trees
+p349 | soldiers search a house by night
+p350 | black mountain gorge under snow peaks
+p351 | light and shadow run across bare hills
+p352 | quiet fjord between mountains
+p353 | crusaders and a vision over Jerusalem, only for the Crusades
+p354 | silent quarrel after the ball
+p355 | theatre crowd around a couple in chains
+p355c | judges in white wigs
+p356 | homeless mother and child in the rain
+p357 | wrecked ship under a storm on black rocks
+p360 | shepherd brings the flock home on a long road
+p360c | shepherd and dog alone in an empty field
+p362 | woman sews, soft lilac light
+p362c | hands knit
+p363 | stern family of six in black
+p364 | fox crawls at sunset
+p364c | tall reeds in evening light
+p365 | tiny people tie down a giant
+p366 | old shipyard, masts in yellow fog
+p367 | palms and huts in Java
+p367c | palm tree above a small hut
+p368 | dense dark jungle
+p369 | mother and daughter look at the sea in summer
+p369c | girl holds her hat in the sea wind
+p370 | sailors pump water to save the ship
+p370c | sailor climbs the ropes to the sky
+p371 | lighthouse on a wild coast
+p371c | far white mountain
+p373 | ships at rest in a pink harbour
+p373c | ropes and masts at sunset
+p374 | black man looks aside, deep thought
+p375 | moon breaks through clouds over the sea
+p375c | night clouds over still water
+p376 | black ship and fire reflected in the sea
+p377 | tired woman sinks into a sofa
+p379 | lonely wanderer sits by a small fire
+p380 | dark wave under a heavy sky
+p380c | small boat before a wild wave
+p381 | great Russian crowd before the palace towers
+p381c | prisoners in the carts, the crowd around
+p383 | Bedouin with a piercing look
+p384 | lovers hold hands in dappled light
+p385 | couple walk along a blue evening beach
+p387 | Arab sage in a red turban
+p389 | empty yellow desert
+p389c | lonely rock in an orange desert
+p391 | red roofs and round trees, Gauguin
+p391c | poplars in wild colours
+p392 | flowing golden land, dreamlike
+p392c | tree over striped hills
+p393 | mountains with rainbow, heroic land
+p394 | teacher in an empty country classroom
+p394c | pupils on a bench in an old schoolroom
+p395 | girl stands by a tree, quick brush
+p396 | cabin by a lake in the woods
+p396c | tall pines over a lake
+p397 | widow asks a shy captain to look in her eye
+p398 | woman in black leans on a cushion, steady look
+p399 | Caucasian warrior in black
+p400 | red mushrooms with white spots
+p401 | boy teaches a small child to read
+p401c | child with an open book
+p402 | grey miners walk home
+p404 | snow village with bright houses
+p404c | horse sled in a snowy village
+p405 | bent grey and white shapes, abstract
+p406 | circus parade in violet lamplight, dots
+p408 | palace stairs after the audience with Caesar
+p409 | pale girl in lilac mist
+p410 | woman in blue at the piano
+p411 | two women in a sunny birch wood
+p411c | white birch trunks in the sun
+p412 | young man with a big book
+p413 | flooded field and golden winter light
+p413c | bare trees at sunset
+p414 | lane by an old village
+p415 | pointed mountain over a green valley
+p415c | far blue hills
+p416 | bored couple who no longer talk
+p417 | knights break their lances
+p419 | courtroom of old Missouri
+p419c | stairs in a crowded dark courtroom
+p421 | boy fishes in a brook
+p422 | old bridge with houses across a river
+p423 | dark winding staircase in an old house
+p426 | fair man in black before bookshelves
+p427 | man with a moustache, red background, sharp look
+p427c | sharp face with a moustache, from close
+p428 | young man in white shirt, profile
+p429 | self portrait almost lost in darkness
+p430 | couple with umbrella on a rainy Paris street
+p430b | people cross a wet boulevard under umbrellas
+p430c | umbrellas far away in a rainy square
+p431 | man in a top hat writes in a cafe
+p432 | man in black stands on a hill path
+p433 | man sits in green and brown, broken planes
+p434 | photographer behind his big camera
+p435 | serious man in a suit, red wall
+p436 | three sisters in white in a dark room
+p437 | dancer in green throws back her head
+p438 | merchant and lady in a cloth shop
+p439 | farm people make cider
+p439c | white horse pulls a cart in the harvest
+p440 | lonely grey farmhouse
+p442 | woman in black out of the fog
+p443 | Roman judge condemns his own sons
+p443c | crowd before a Roman temple
+p444 | snowy square before Saint Basil, Russia
+p444c | market in the snow under misty towers, Russia
+p445 | empty railway runs into a canyon of towers
+p445c | skyscrapers in pale light
+p447 | lady leans on a pedestal, drawing tools
+p448 | couple in a park
+p449 | lady with a globe reads news from afar
+p451 | lady with a painted fan
+p452 | woman in yellow robe with small birds
+p453 | pale artist in a grey suit
+p454 | garden party under paper lanterns
+p455 | cowboy throws his rope at a gallop
+p455c | cowboy and horse from close
+p456 | mansion mirrored in a lake
+p456c | autumn trees over a dark lake
+p458 | castle and watermill under huge clouds
+p458c | trees under great white clouds
+p459 | young husband drops the shopping
+p460 | village cricket match
+p461 | golden valley between dark trees
+p461c | two tall trees over a misty valley
+p462 | thin pianist in black
+p464 | schoolboys before a red brick school
+p464c | red brick house with a tall window
+p465 | couple hug by a pond, dots of light
+p466 | castle over a calm river
+p466c | golden trees by a river
+p467 | pale lady in white silk
+p468 | mother with a lively boy on a bed
+p469 | one single dollar bill on black
+p470 | yellow evening at the end of a city street
+p471 | prison gate, a black cart waits
+p473 | dancers broken into orange pieces, cubist
+p474 | Egyptian room with a figure at the window
+p474c | gold and painted columns of Egypt
+p475 | dance hall in burning colours
+p477 | mother India with four arms, only for India or Hinduism
+p478 | people in a Paris cafe at night
+p478c | empty round table in a cafe
+p479 | pirate captain in red on deck
+p479c | pirate captain from close
+p480 | Napoleon, young general
+p481 | great comet over the red horizon
+p482 | three sisters in white sew together
+p482c | young woman bends over her work
+p483 | fishing boat on a still sea
+p483c | fishing boat in green mist
+p484 | one black beetle
+p485 | victor and the begging women, ancient palace
+p486 | dark cedars before a red sky
+p486c | pine tops against a grey sky
+p487 | white fence and red barn
+p489 | captain fights with a sword on board
+p490 | boys play with a boat on a lake shore
+p491 | mountain brook in a dark wood
+p493 | moon over a harbour at night
+p494 | boy with a pistol up the mast, pirate below
+p494c | sailors hang from the mast
+p495 | circles inside a great black circle, abstract
+p496 | woman sits with a cactus
+p498 | moonlit canal and a boat
+p499 | brown room with a samovar
+p499c | old samovar and many frames
+p500 | men in evening dress play cards
+p500c | two men talk over a cigar
+p501 | boy reads alone under shelves of books
+p501c | reader's back under shelves of books
+p502 | double rainbow over waterfalls and jungle
+p502c | palm trees and a rainbow
+p503 | Samuel Pepys, writer of the diary
+p504 | girl with crossed arms, white sleeves
+p505 | storm light on granite mountains
+p505c | rays of light break on a mountain
+p506 | edge of the great pyramid, Egypt
+p506c | giant stones of the pyramid
+p508 | friends around a lamp discuss at night
+p508c | man listens in the dark, hand on chin
+p509 | white house under a huge blue sky
+p509c | long red roof on a green hill
+p510 | ruined arch in overgrown water
+p511 | city street with telegraph poles
+p511c | tram in a rainy street
+p513 | old preacher with white hair
+p514 | chained man in red looks up, slavery
+p515 | white spirit sits on a mountain top
+p517 | two planets pass in golden mist
+p518 | Waterloo, generals on horseback
+p518c | sea of red coats before the battle
+p519 | two soldiers share food in autumn
+p519c | tired soldier hides his face
+p521 | old rebel John Brown walks to his death
+p521c | armed guards with long rifles
+p522 | Roman emperor comes down marble steps, triumph after Jerusalem
+p522c | white marble stairs, a robed figure
+p523 | Chinese imperial guard, only for China
+p524 | yellow flowers in a dark meadow
+p524c | misty meadow and one tree
+p525 | still turquoise lake
+p525c | tiny boat on a turquoise lake
+p526 | New York street in snow, woman and man pass
+p526c | two people walk in the snow
+p527 | businessman at his desk
+p528 | Theodore Roosevelt, strong man in black
+p532 | sad young woman in black by the sea
+p532c | young woman in the wind, from close
+p533 | old university street
+p534 | ten faces of men in the dark
+p535 | milkmaid lost in thought
+p536 | friendly merchant, 1830s
+p537 | pools on an empty heath
+p537c | golden swamp in autumn
+p538 | lane into a cornfield, boy drinks from a brook
+p539 | hand rises from the lake with a sword, King Arthur
+p539c | king in armour reaches out from his boat, King Arthur
+p540 | flags hang over a crowded avenue
+p540c | flags fill a grey street
+p541 | river and a castle in the Himalaya
+p541c | castle on a lonely rock
+p542 | two stone gates and cypresses at dusk
+p543 | general stands before the smoke of war
+p544 | tired miner with a lamp, green dark
+p545 | burning oil well tears the night
+p546 | a city defends itself, battle and allegory
+p547 | river bridge and Paris behind it
+p547c | people warm themselves by a frozen river
+p548 | hero with a torch goes down to the underworld
+p549 | woman with dark curls, quick brush
+p550 | queen in blue satin with a monkey
+p551 | calm profile in the dark
+p552 | Voltaire dictates while he dresses
+p554 | gypsies rest on a hillside
+p555 | two women in a cotton field
+p556 | pigs rest by a rock and a stream
+p556c | riders rest under a great tree
+p557 | row of street lamps in blue haze
+p557c | street lamps in a snowy fog
+p558 | woman in blue silk glows in the dark
+p559 | singer leans back with a smile
+p561 | passengers on an old bus, rich beside poor
+p561b | mother with a baby and a child on the bus
+p561c | mother and child in the corner of a bus
+p562 | confession by red firelight
+p563 | woman looks back in thought, grey light
+p564 | forest edge at silent evening
+p565 | blue Venetian palace in water
+p566 | dark lady melts into the wall
+p567 | man in turban and orange coat
+p568 | girl in white before a white curtain
+p570 | farmer stops to hear a lark
+p571 | haystacks in wide red dusk
+p571c | evening over a lonely river
+p572 | orange desert village, almost abstract
+p572c | orange rocks like an unknown planet
+p573 | shepherd girl carries a sack under the evening star
+p573c | worker carries a heavy sack on his head
+p574 | columns of an Eastern palace, trophies of war
+p574c | men bow under golden columns
+p575 | light between old forest trees
+p576 | lady with a love letter turns to you
+p576c | white dog sleeps on a chair
+p577 | big red brick station and horses
+p577c | horse tram in an old city
+p578 | white bridge fading in light
+p579 | autumn street in Boston
+p580 | white country house in a field
+p581 | faint moon over a misty village
+p583 | blind giant walks to the rising sun, a man on his shoulders
+p585 | gentleman with his dog
+p586 | lady in red puts a medal on a kneeling man
+p587 | island of tall trees and swans
+p587c | palm trees under heavy clouds
+p588 | king on an armoured horse
+p588c | king and horse in armour, from close
+p590 | girl looks at her ring in soft light
+p591 | Cleopatra waits on her barge
+p592 | couple rest on moss in a deep forest
+p593 | tragic actor in a black cloak
+p596 | king and advisers in a council hall
+p597 | ragged men line up as soldiers
+p598 | army waits in the grey morning
+p598c | burning fields after a battle
+p600 | knight leads an army with red banners
+p602 | king whispers to a lady, the court watches
+p603 | sad king on a golden throne
+p605 | woman in blue stretches at a stained window
+p605c | stained window opens on a garden
+p606 | King Ahasuerus on his throne, book of Esther
+p606b | Esther comes before the king (Bible)
+p607 | black actor as Othello in armour
+p608 | William Shakespeare
+p609 | king gives up his crown
+p610 | secret kiss by the stairs
+p611 | two proud brothers in silk
+p612 | girl invites a shy man to dinner
+p613 | man carries off his bride
+p614 | old magician and his daughter on the island
+p615 | friends forgive in a bright forest
+p616 | pedlar sells songs to villagers
+p616c | two women and a tree against the sky
+p617 | the Parthenon in golden ruins
+p617c | one broken pillar in the desert
+p619 | hero mourns his dead friend by torchlight
+p620 | lady laughs at a vain servant
+p621 | smoke over a burning city square
+p621c | riders in the smoke, a fallen order
+p622 | Native American warrior with feathers
+p623 | lit cliffs under a black storm, wild West
+p623c | rain far over an empty plain
+p624 | moonlight breaks on black waves
+p624c | waves on black rocks at night
+p625 | speeding car cuts through red, futurist
+p626 | cyclist dissolves into motion, futurist
+p627 | faces rushing away in blue wind, futurist
+p628 | burning steamer under a storm moon
+p628c | moonlight breaks through heavy clouds
+p629 | lines, circles and signs, Kandinsky
+p629c | circles, squares and stairs, Kandinsky
+p630 | animals and trees shattered by disaster, Franz Marc
+p631 | seated mother becomes light and machine, futurist
+p632 | straight road through a small American town
+p632c | village houses seen from above
+p633 | rider chases a runaway flock in dust
+p633c | riders vanish in dust
+p634 | barefoot girl watches the geese
+p635 | birds of every kind sing together on a tree
+p635c | magpies sing on a branch
+p637 | empty harbour with an anchor, dots
+p638 | dark lake under heavy clouds
+p638c | small lake under a dark mountain
+p639 | woman in a rose dress sits in thought
+p640 | man with long hair, lace collar, 17th century
+p642 | woman puts a yellow rose in her hair
+p643 | people on a cliff above a green sea
+p643c | open green sea, light everywhere
+p646 | crowded dance hall, tired faces
+p649 | old lion rests in his cage
+p653 | man in black with a cigarette, profile
+p654 | sunny avenue of towers, crowds below
+p654c | sunny corner of a big city
+p655 | wet park at night, a carriage waits
+p656 | intense young man, quick lines
+p656c | intense face from close, quick lines
+p657 | serious man with folded arms, a clockmaker
+p658 | closed black door in an empty grey room, a line of light
+p659 | crowded old London street with a railway bridge
+p659c | dome of the city behind a bridge
+p660 | man with bright eyes in the dark
+p662 | blue rainy avenue at night, blurred lights
+p667 | boys lean over the balcony of a music hall
+p669 | woman painter and her pupil in the studio
+p669c | pupil mixes the colours for her teacher
+p670 | last bard stands on a cliff above an army
+p672 | monk in white looks out into the sunlight, not for Judaism
+p673 | single war plane dives through clouds
+p678 | the feast of Belshazzar, writing on the wall (Bible, Daniel)
+p679 | lone soldier lost before a giant dark forest
+p680 | balloon caught in blue sky
+p683 | queen knights a kneeling warrior
+p683c | sword rests on a shoulder, the moment of knighthood
+p684 | elegant night crowd under trees
+p687 | ships at anchor in yellow evening light
+p687c | bare masts in a yellow evening
+p688 | old man reads by lamp, freethinker
+p690 | figures with crutches cross a grey foggy square
+p691 | melancholy: woman bends over a skull and books
+p691c | head on a hand, heavy thought over a book
+p692 | pilgrims walk to church through snow, not for Judaism
+p693 | purple crocuses under snowy mountains
+p693c | blue mountains and white clouds
+p694 | Greek and Turkish horsemen fight
+p695 | mountain lake under glaciers
+p695c | two lone fir trees before the snow
+p696 | huge festival of the French revolution
+p696c | endless rows of soldiers, the French revolution
+p699 | stone arches over a green night river
+p700 | cotton pickers in a wide field

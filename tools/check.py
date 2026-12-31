@@ -36,4 +36,7 @@ for e in L:
     if e.get('f') not in ('k','b','f','s'):say('bad f')
     if not re.fullmatch(r'\d{4}-\d\d-\d\d',str(e.get('added'))):say('bad date')
     if '*' not in str(e.get('k')):say('poster title needs a big line')
+P={l.split(' | ')[0] for l in open(root+'/tools/paintings.txt',encoding='utf-8')};J=open(root+'/paintings.js',encoding='utf-8').read()
+for e in L:
+    if e.get('img') not in P or ('"x-'+str(e.get('img'))+'"' not in J+page):bad.append(f"{e.get('id')}: painting without a description or colours")
 print('\n'.join(bad) or f'ok: {len(L)} added, {len(built)} built in');sys.exit(bool(bad))

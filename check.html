@@ -7,6 +7,7 @@
 // check.html?ref=NAME   episodes.json from another branch or commit, before it goes live
 // check.html?all=1      show also the good ones
 // check.html?find=WORDS real episodes by name (Apple's open catalogue), with their direct links
+// check.html?shows=TOPIC,TOPIC   Hebrew podcasts by topic, with their Apple ids; &has=2026-01-01 keeps those with a newer episode
 // check.html?apple=ID or ?spreaker=ID   the episodes of one podcast, newest first; add &has=WORD to filter, &from=N to go on
 const Q=new URLSearchParams(location.search),ref=Q.get('ref'),$=i=>document.getElementById(i);
 const NAMES={ok:'תקין',wrong:'קישור לפרק אחר',gone:'לא קיים',notepisode:'לא קישור לפרק',open:'לפתוח ולבדוק ביד',unsure:'השירות לא ענה'};
@@ -21,6 +22,13 @@ const short=u=>{const m=String(u).match(/id(\d+)\?i=(\d+)/);return m?`https://po
     const l=j.results.filter(x=>x.wrapperType==='podcastEpisode'&&(!has||(x.trackName+' '+(x.description||'')).includes(has))).slice(from,from+40);
     for(const x of l)row(x.trackName,`${x.collectionName} (${x.collectionId}), ${Math.round((x.trackTimeMillis||0)/60000)} דק׳, ${String(x.releaseDate).slice(0,10)}. ${String(x.description||'').replace(/\s+/g,' ').slice(0,Q.get('find')?160:has?400:0)}`,short(x.trackViewUrl));
     return $('sum').textContent='הסתיים. נמצאו '+l.length}
+  if(Q.get('shows')){ // podcasts by topic, one row each: name | apple id | maker | episodes | last episode
+    const T=Q.get('shows').split(',').map(t=>t.trim()).filter(Boolean),S=new Map();let bad=0;
+    for(const t of T){$('sum').textContent=`מחפש ${t}, ${S.size} עד עכשיו…`;
+      try{const j=await api('https://itunes.apple.com/search?media=podcast&entity=podcast&country=il&limit=60&term='+encodeURIComponent(t));for(const x of j.results)if(/[\u05d0-\u05ea]/.test(x.collectionName+x.artistName)&&!S.has(x.collectionId))S.set(x.collectionId,[x.collectionName,x.collectionId,x.artistName,x.trackCount,String(x.releaseDate).slice(0,10),t])}catch{bad++}
+      if(T.length>1)await new Promise(r=>setTimeout(r,3200))}
+    const pre=document.createElement('pre');pre.style='white-space:pre-wrap;font:14px/1.5 system-ui';pre.textContent=[...S.values()].filter(x=>!has||x[4]>=has).map(x=>x.map(v=>String(v).replace(/[|\n]/g,' ')).join(' | ')).join('\n');$('out').replaceWith(pre);
+    return $('sum').textContent=`הסתיים. נמצאו ${S.size}, חיפושים שנכשלו: ${bad}`}
   if(/^\d+$/.test(Q.get('spreaker')||'')){
     let u=`https://api.spreaker.com/v2/shows/${Q.get('spreaker')}/episodes?limit=100`,l=[];for(let i=0;u&&i<6;i++){const j=await api(u);l.push(...j.response.items);u=has?j.response.next_url:l.length<from+40?j.response.next_url:null}
     l=l.filter(x=>!has||x.title.includes(has)).slice(from,from+40);for(const x of l)row(x.title,`${Math.round((x.duration||0)/60000)} דק׳, ${String(x.published_at).slice(0,10)}`,'https://www.spreaker.com/episode/'+x.episode_id);
