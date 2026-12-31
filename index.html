@@ -700,6 +700,13 @@ if(typeof PAINT!=='undefined')Object.assign(ART,PAINT); // paintings.js: the lar
 const LIDS={evil:'frankl',repair:'return',body:'x-miners',soul:'x-moonruin',humble:'anava',great:'stoa',pray:'prayer',truth:'x-writer',mind:'socrates',faith:'kuzari',self:'freud',heart:'flow',virtue:'x-oath',meaning:'optimism',machine:'machines',nature:'spinoza',story:'heroes',power:'x-caesar',free:'x-storm',meet:'gandhi',m:'guide',t:'juniors',h:'rambam',s:'marvel',short:'ramban',long:'mesila',new:'x-sower',saved:'x-gallery',heard:'x-walker',loved:'x-moonroad',off:'x-strayed'};
 const FACE={evil:'x-plough',body:'x-harvest',great:'anava',nature:'ramban',repair:'return',pray:'tfila',anger:'x-river',truth:'kuzari',world:'mesila'};
 const WORLD={'פרס':'zoroaster','נצרות':'christian','יוון':'socrates','פרויד':'freud','בודהיזם':'buddha','יוון ורומא':'x-caesar','סין':'confucius','אסלאם סופי':'sufi','הודו':'india','אסלאם':'sharia','הפיזיקה':'quantum','עמים אנימיסטיים':'prayer','הסטואה':'stoic2','פילוסופים היום':'rational','סין, הדאו':'dao','המדע':'deep'};
+// debates that joined later (debates.json): the same fields as in D, and img for the Jewish side, pics for worlds that were not here before, added
+const D0=D.length,duels=()=>[...D.slice(D0).reverse(),...D.slice(0,D0)],lately=t=>t>new Date(Date.now()-30*864e5).toISOString().slice(0,10);
+function argue(l){for(const x of Array.isArray(l)?l:[]){if(!x||!/^[a-z]{3,14}$/.test(x.id)||!x.q||!x.j||!Array.isArray(x.w)||!x.w.length||D.slice(0,D0).some(d=>d.id===x.id))continue;
+  const side=s=>({n:esc(s.n),s:esc(s.s),v:esc(s.v),l:esc(s.l),b:esc(s.b),src:esc(s.src),e:String(s.e||''),r:Array.isArray(s.r)&&safe(s.r[1])!=='#'?s.r:0}),paint=(n,f)=>ART['x-'+n]?'x-'+n:f;
+  for(const [n,i] of Object.entries(x.pics||{}))WORLD[esc(n)]=paint(i,'x-gallery');
+  const d={id:x.id,k:esc(x.k),q:esc(x.q),h:esc(x.h),j:side(x.j),w:x.w.map(side).filter(w=>WORLD[w.n]),added:String(x.added||'')};if(!d.w.length)continue;FACE[x.id]=paint(x.img,'x-gallery');
+  const i=D.findIndex(y=>y.id===x.id);if(i<0)D.push(d);else D[i]=d}}
 const pic=n=>`art/${n}.webp`,tone=n=>`--d:#${ART[n][0]};--l:#${ART[n][1]}`,img=(n,lazy=1)=>`<img src="${pic(n)}" alt=""${lazy?' loading="lazy"':''} decoding="async">`;
 const given=new Map();
 function art(e){ // an episode that joined later gets the spare painting that fits its ideas best
@@ -758,10 +765,10 @@ function echo(){ // something he wrote more than a week ago comes back, another 
   return `<a class="echo" href="#${d?k:'e-'+esc(k)}"><span class="soft">כתבת לפני ${g} ימים. זה עדיין נכון לך?</span><p>${esc(x.length>170?x.slice(0,165).replace(/\s+\S*$/,'')+'…':x)}</p><span class="soft">${esc(d?d.q:get(k).t)}</span></a>`}
 const strip=(t,l,to,big)=>l.length?`<div class="rowh"><h2>${t}</h2>${to?`<a href="#${to}">הכול</a>`:''}</div><div class="strip${big?' big':''}">${l.slice(0,16).map(poster).join('')}</div>`:'';
 const tile=(k,t,to)=>`<a class="tile" href="#${to}" style="${tone(LIDS[k])}">${img(LIDS[k])}${young(k)?'<span class="new">חדש</span>':''}<b>${t}</b></a>`;
-const duo=(d,w=0)=>`<a class="duo" href="#d-${d.id}">${halves(d,d.w[w])}<b>${d.q}</b></a>`;
+const duo=(d,w=0)=>`<a class="duo" href="#d-${d.id}">${halves(d,d.w[w])}${lately(d.added||'')?'<span class="new">חדש</span>':''}<b>${d.q}</b></a>`;
 const halves=(d,w)=>`<span class="half r">${img(FACE[d.id])}</span><span class="half l">${img(WORLD[w.n])}</span>`;
 function drawHome(){
-  const a=all().map(fit),key=a.length+'/'+IK.length+'/'+JSON.stringify(Object.entries(marks).map(([k,m])=>[k,!!m.opened,m.saved,m.heard,m.feel,m.at]))+(prefs.app||'')+document.body.className;
+  const a=all().map(fit),key=a.length+'/'+IK.length+'/'+D.length+'/'+JSON.stringify(Object.entries(marks).map(([k,m])=>[k,!!m.opened,m.saved,m.heard,m.feel,m.at]))+(prefs.app||'')+document.body.className;
   if(key===homeKey)return;homeKey=key;
   const gone=[...$('bill').querySelectorAll('[data-e]')].some(x=>{const e=get(x.dataset.e);return !e||!todo(e)});
   if(!$('bill').children.length||gone||$('bill').dataset.t!==document.body.className){$('bill').dataset.t=document.body.className;if(gone)bi=0;
@@ -776,7 +783,7 @@ function drawHome(){
     strip('מחכים לך',l.filter(e=>marks[e.id]?.saved),'saved')+strip('חדשים במאגר',fresh().filter(todo),'new')+(near2.length>2?strip(`כי ״${esc(love.t.split(/[:|?]/)[0].trim())}״ שינה לך משהו`,near2):'')+strip('הצד השני של מה ששמעת',other)+strip('אולי זה',shuffle(l).slice(0,10),'',1)+echo()+
     `<div class="rowh"><h2>לפי רעיון</h2></div><div class="strip">${ideasNow().map(k=>tile(k,IDEA[k][0],'i-'+k)).join('')}</div>`+
     strip('קצרים, עד 45 דקות',shuffle(l.filter(e=>e.min>0&&e.min<=45)),'short')+strip('היהדות והשאלות הגדולות',by('m'),'c-m')+
-    `<div class="rowh"><h2>זה מול זה</h2><a href="#debates">הכול</a></div><div class="strip">${D.map((d,i)=>duo(d,i%d.w.length)).join('')}</div>`+
+    `<div class="rowh"><h2>זה מול זה</h2><a href="#debates">הכול</a></div><div class="strip">${duels().map((d,i)=>duo(d,i%d.w.length)).join('')}</div>`+
     strip('מכונות ובני אדם',by('t'),'c-t')+strip('מלכים, מסעות ותרבויות',by('h'),'c-h')+strip('לא ציפית לזה',by('s'),'c-s')+strip('ארוכים, לנסיעה טובה',shuffle(l.filter(e=>e.min>75)),'long');
 }
 const bill=$('bill'),turn=i=>bill.scrollTo({left:-i*bill.clientWidth,behavior:'smooth'});
@@ -811,7 +818,7 @@ function drawList(h){
   $('v-list').innerHTML=`<div class="lid" style="${tone(LIDS[lid])}">${img(LIDS[lid],0)}<h1 class="${t.length>7?'long':''}">${t}</h1></div><p class="sum">${s}</p><div class="grid">${l.map(poster).join('')}</div>${duel.length?`<div class="rowh"><h2>המחלוקת</h2></div><div class="strip">${duel.map(d=>duo(d)).join('')}</div>`:''}`;return true}
 
 // debates
-function drawDebates(){$('dall').innerHTML=D.map((d,i)=>duo(d,i%d.w.length).replace('class="duo"','class="duo" style="width:100%"')).join('')}
+function drawDebates(){$('dall').innerHTML=duels().map((d,i)=>duo(d,i%d.w.length).replace('class="duo"','class="duo" style="width:100%"')).join('')}
 function drawDuel(id){
   const i=D.findIndex(d=>d.id===id);if(i<0)return false;if(i!==di){di=i;wi=0}const d=D[di],w=d.w[wi]||d.w[0];
   const src=s=>{const e=s.e&&get(s.e);return (e?`<b>לשמוע</b>${poster(e)}`:'<b>לשמוע</b><span class="soft">עוד לא מצאתי פרק טוב.</span>')+(s.r?`<a target="_blank" rel="noopener" href="${esc(s.r[1])}">${esc(s.r[0])}</a>`:'')};
@@ -821,7 +828,7 @@ function drawDuel(id){
   <div class="two">${row(s=>`<h3>${s.s}</h3>`)}${row(s=>s.v+(s.src?` <span class="soft">(${s.src})</span>`:''))}${row(s=>`<b>בחיים</b>${s.l}`)}${row(s=>`<b>כך המאמין היה אומר</b>${s.b}`)}${row(src)}</div>
   <div class="box"><h2>קושיה</h2><p style="font-size:19px">${d.h}</p></div>
   <div class="wide" style="margin-top:14px"><h2>התשובה שלי, בינתיים</h2><textarea id="n-duel" data-n="d-${d.id}" aria-label="התשובה שלי" placeholder="זה נשמר רק אצלך." style="margin-top:12px">${esc(notes['d-'+d.id]?.text)}</textarea><p class="soft small" style="margin-top:16px">התקצירים ומשפטי המאמין נוסחו על ידי Claude. הם פרשנות, לא ציטוט.</p></div>
-  <div class="rowh"><h2>עוד מחלוקות</h2></div><div class="strip">${D.filter(x=>x!==d).map(x=>duo(x)).join('')}</div>`;return true}
+  <div class="rowh"><h2>עוד מחלוקות</h2></div><div class="strip">${duels().filter(x=>x!==d).map(x=>duo(x)).join('')}</div>`;return true}
 
 // find
 const topic=()=>[q.trim(),circ&&CIRC[circ]].filter(Boolean).join(', ');let many=24,un=false;
@@ -942,10 +949,10 @@ if(hot?.ready)hot.ready(boot);else if(hot?.data)boot(hot.data);
 // the bank grows from episodes.json; what he saves and writes stays on this phone
 // links.json: corrected links, {"id":{"u":"https://...","p":"Spotify"}}, or null to take an episode off the shelf
 const J=f=>fetch(f,{cache:'no-cache'}).then(r=>r.json());
-Promise.all([J('episodes.json'),J('links.json').catch(()=>({})),J('ideas.json').catch(()=>[])]).then(([l,fix,ideas])=>{grow(ideas);
+Promise.all([J('episodes.json'),J('links.json').catch(()=>({})),J('ideas.json').catch(()=>[]),J('debates.json').catch(()=>[])]).then(([l,fix,ideas,talks])=>{grow(ideas);argue(talks);if(view==='debates')drawDebates();
   for(let i=E.length;i--;)if(E[i].id in fix)fix[E[i].id]?Object.assign(E[i],fix[E[i].id]):E.splice(i,1);
   extra=l.filter(e=>fix[e.id]!==null).map(e=>({...e,...fix[e.id]})).map(d=>({w:'',note:'',g:'',min:0,show:'',...d})).filter(e=>e.id&&e.t&&e.x&&e.why&&safe(e.u)!=='#');refresh();
-  const h=location.hash.slice(1);if((/^[ei]-/.test(h)&&view==='home')||(h.startsWith('e-')&&h.slice(2) in fix)){route='';show(h)}}).catch(()=>{}).then(()=>{setTimeout(sweep,6000);setTimeout(stock,4000)});
+  const h=location.hash.slice(1);if((/^[eid]-/.test(h)&&view==='home')||(h.startsWith('e-')&&h.slice(2) in fix)){route='';show(h)}}).catch(()=>{}).then(()=>{setTimeout(sweep,6000);setTimeout(stock,4000)});
 // every link is tested against the service itself: when its page opens, and quietly a few each day.
 // a link that is gone, or that leads to another episode, turns into a search by name
 dead=store('nivheret-dead',{});let tested=store('nivheret-tested',{});
@@ -971,7 +978,7 @@ document.addEventListener('change',async ev=>{if(ev.target.id!=='load-file')retu
   $('file-note').textContent=msg});
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
 // the phone keeps the posters of the bank for offline use, not the whole stock of paintings
-function stock(){const l=[...new Set([...Object.keys(ART).filter(n=>!/^x-p\d/.test(n)),...all().map(art),...Object.values(LIDS)])].map(pic);navigator.serviceWorker?.ready.then(r=>r.active?.postMessage({posters:l})).catch(()=>{})}
+function stock(){const l=[...new Set([...Object.keys(ART).filter(n=>!/^x-p\d/.test(n)),...all().map(art),...Object.values(LIDS),...Object.values(FACE),...Object.values(WORLD)])].map(pic);navigator.serviceWorker?.ready.then(r=>r.active?.postMessage({posters:l})).catch(()=>{})}
 }
 </script>
 </body>

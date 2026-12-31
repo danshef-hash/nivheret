@@ -9,6 +9,7 @@ Around 8 to 20 June and 8 to 20 December, before the paintings run out. It bring
 - 60 prepared episodes in `tools/stock/batch.json`, all links checked.
 - 15 or more new podcasts at the end of `tools/sources.txt`.
 - 3 to 5 new ideas in `ideas.json`.
+- 1 or 2 new debates in `debates.json`.
 
 ## A. Paintings, about 130 covers at a time
 1. If `waiting.txt` is nearly empty or it is the first day: open https://danshef-hash.github.io/nivheret/check.html?books=1 in the cloud browser. It prints the covers that are not in `books.txt`; add those that `waiting.txt` does not have yet (one line for an author: `author: title title`).
@@ -33,9 +34,19 @@ The rules for choosing, checking links and writing an episode are those of the n
 ## New ideas
 The ideas of the app grow too: section 5 of `tools/NIGHT.md` says what a good idea is and how it is written in `ideas.json`. In a large update 3 to 5 join together, also when the last one is less than 14 days old, up to 60 in all. Choose first the ideas that the 60 new episodes bring with them. The keys that an episode may use in `m` are all those that `tools/shows.py` prints under IDEAS: the twenty keys in the text of the task are only the first ones.
 
+## New debates
+The screen מחלוקות sets one question between Judaism and other worlds, side by side. Daniel is glad that it grows, slowly and with sources: 1 or 2 in a large update, never more, and none if the sources are not good. Look at `debates.json` and at `const D` in index.html to see the tone.
+- The question is one that touches a person's life, like מאיפה באה שמחה, and the sides truly disagree. Ripe thoughts: is it all decided beforehand (הכול צפוי והרשות נתונה, the Stoics, Islam, karma); what is a rich person; what does a person owe a stranger; what remains after death; is silence better than speech.
+- One line in `debates.json`: {"id":"english word","k":"subject in Hebrew","q":"one short question?","img":"a free painting for the Jewish side, never a Christian or pagan picture","j":{the Jewish side},"w":[two to four other worlds],"h":"קושיה: a hard question that is left open, also against the Jewish side","pics":{},"added":"YYYY-MM-DD"}. When it fits an idea of the app, id is the key of that idea, and the debate shows on the idea's page.
+- A side: "n" the name of the world (not for j), "s" its answer in a few words, "v" what it says, "l" what that means in daily life, "b" what a believer would say, "src" the book and the place in it, "e" the id of an episode in the bank that lets one hear this side, or empty. At least two sides have an episode; three is better.
+- Worlds that already have a picture are those in `const WORLD`. Another one needs a free painting in "pics": {"שם העולם":"p123"}.
+- Every "v" stands on a source that you opened in this run, in a primary text or a serious work about it: the exact place goes into "src". If you did not see it, leave the side out. "b" is written by you and is never a quotation: the page says so.
+- Write each side as its own people would be glad to say it. No side is a straw man, no side wins, no mocking of a faith. For a dispute inside Judaism say that there is one.
+- Plain short Hebrew. `tools/check.py` checks lengths, sources, episodes and pictures. Then open the site after the release at #d-<id>, and look at every pair.
+
 ## C. Release, once all goals are met, or on the 20th with whatever is ready
 1. `git fetch`, merge `origin/main` into `next` (the night task keeps adding to `episodes.json`: keep all of its entries), `stock.py release`, `tools/check.py`, commit.
 2. Open check.html?all=1&ref=<commit>: every new episode must say תקין. Remove one that does not.
 3. Push to `main`. Wait for the site to be rebuilt, open it, see the new episodes and that posters load.
-4. The version inside Claude: `stock.py packs ../packs 123` (the number of the last file that is there now, since it may be half full), then publish_files on the artifact with `paintings.js` and those `pk/<number>.json`, with base_version from get_artifact. Nothing else is changed there. Then write the new episodes to its database, and each new idea to the collection ideas: ideas/<k>, its data without the field k.
+4. The version inside Claude: `stock.py packs ../packs 123` (the number of the last file that is there now, since it may be half full), then publish_files on the artifact with `paintings.js` and those `pk/<number>.json`, with base_version from get_artifact. Nothing else is changed there. Then write the new episodes to its database, and each new idea to the collection ideas: ideas/<k>, its data without the field k, and each new debate to the collection debates: debates/<id>, its data without the field id.
 5. Tell Daniel, see the task.
