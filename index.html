@@ -121,6 +121,7 @@ nav{position:fixed;z-index:8;inset:auto 0 0;display:grid;grid-template-columns:r
 <section id="v-mine" hidden><div class="topz"><h1>שלי</h1></div><div id="mine"></div></section>
 </main>
 <nav aria-label="מסכים"><a href="#home"><svg viewBox="0 0 24 24"><path d="M12 3 3 10.500V21h6.500v-6h5v6H21V10.500z"/></svg>בית</a><a href="#find"><svg viewBox="0 0 24 24"><path d="M10.500 3a7.500 7.500 0 1 0 4.600 13.400l4.700 4.700 1.700-1.700-4.700-4.700A7.500 7.500 0 0 0 10.500 3Zm0 2.400a5.100 5.100 0 1 1 0 10.200 5.100 5.100 0 0 1 0-10.200Z"/></svg>חיפוש</a><a href="#debates"><svg viewBox="0 0 24 24"><path d="M3 4h9.500l-3 16H3zM14.500 4H21v16h-9.500z"/></svg>מחלוקות</a><a href="#mine"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4.500L6 21z"/></svg>שלי</a></nav>
+<script src="links.js"></script>
 <script>
 {
 const $=i=>document.getElementById(i);
@@ -130,22 +131,22 @@ const CIRC={m:'יהדות ומחלוקות',t:'טכנולוגיה ו־AI',h:'ה�
 const E=[
 ['goodman','t','הקרב על תשומת הלב בעידן הבינה המלאכותית','עושים פילוסופיה','ד״ר מיכה גודמן',65,'Spreaker','https://www.spreaker.com/episode/hqrb-l-tswmt-hlb-b-ydn-hbynh-hml-kwtyt-d-r-mykh-gwdmn-wsym-pylwswpyh-think-drink-different--76528116','תשומת לב × שליטה','אם הטלפון נלחם על תשומת הלב שלך, מי בעצם מחליט על מה תחשוב?','תודעה טלפון מסך הרגל קשב'],
 ['tzezana','t','האם הבינה המלאכותית תהרוג את כולנו?','עושים פילוסופיה','ד״ר רועי צזנה',76,'Spreaker','https://www.spreaker.com/episode/h-m-hbynh-hml-kwtyt-thrwg-t-kwlnw-d-r-rw-y-zznh-wsym-pylwswpyh-think-drink-different--76884924','כוח × אחריות','מה באמת מסוכן ב־AI, ומה עוד אפשר לעשות לפני שמאוחר.','סכנה עתיד אנושות'],
-['kaminitz','t','האם ניתן למדל את הנפש?','עושים תוכנה','שחר קמיניץ',0,'Apple Podcasts','https://podcasts.apple.com/il/podcast/%D7%94%D7%90%D7%9D-%D7%A0%D7%99%D7%AA%D7%9F-%D7%9C%D7%9E%D7%93%D7%9C-%D7%90%D7%AA-%D7%94%D7%A0%D7%A4%D7%A9-%D7%A2%D7%95%D7%A9%D7%99%D7%9D-%D7%AA%D7%95%D7%9B%D7%A0%D7%94/id1383642459?i=1000631418941','נפש × קוד','יזם תוכנה שהפך לסופר שואל אם מכונה יכולה להבין אדם עד הסוף.','ספרות רומן אדם מכונה AI'],
-['erlichson','t','האם המתמטיקה נפלה לידי ה־AI?','עושים תוכנה','ד״ר מייק ארליכסון',0,'אתר הפודקאסט','https://osimhistoria.com/podcast/%d7%94%d7%90%d7%9d-%d7%94%d7%9e%d7%aa%d7%9e%d7%98%d7%99%d7%a7%d7%94-%d7%a0%d7%a4%d7%9c%d7%94-%d7%9c%d7%99%d7%93%d7%99-%d7%94-ai-%d7%93%d7%a8-%d7%9e%d7%99%d7%99%d7%a7-%d7%90%d7%a8%d7%9c%d7%99/','הוכחה × מכונה','מכונה מפריכה השערות ותיקות. איך בודקים הוכחה ארוכה שאף אדם לא כתב?','אמת מדע ידיעה בינה מלאכותית'],
-['juniors','t','ג׳וניורים, תעסוקה ואפוקליפסות ה־AI','עושים תוכנה','דנה ממן ושלי נוי',0,'אתר הפודקאסט','https://osimhistoria.com/podcast/%d7%a4%d7%a8%d7%a7-%d7%a1%d7%a4%d7%99%d7%99%d7%a9%d7%9c-%d7%92%d7%95%d7%a0%d7%99%d7%95%d7%a8%d7%99%d7%9d-%d7%aa%d7%a2%d7%a1%d7%95%d7%a7%d7%94-%d7%95%d7%90%d7%a4%d7%95%d7%a7%d7%9c%d7%99%d7%a4%d7%a1/','עבודה × התחלה','מה קורה למי שרק מתחיל מקצוע, כשהמכונה כבר עושה את העבודה של מתחילים?','קריירה בינה מלאכותית כלכלה'],
-['hebrewai','t','מכונות דוברות עברית','עושים תוכנה','על מיזם Ivrit.AI',0,'אתר הפודקאסט','https://osimhistoria.com/podcast/%D7%9E%D7%9B%D7%95%D7%A0%D7%95%D7%AA-%D7%93%D7%95%D7%91%D7%A8%D7%95%D7%AA-%D7%A2%D7%91%D7%A8%D7%99%D7%AA-%D7%A2%D7%95%D7%A9%D7%99%D7%9D-%D7%AA%D7%95%D7%9B%D7%A0%D7%94-2/','שפה × מכונה','למה כל כך קשה ללמד מכונה עברית, ולמה אלפי מתנדבים מתעקשים לעשות את זה.','בינה מלאכותית התנדבות'],
+['kaminitz','t','האם ניתן למדל את הנפש?','עושים תוכנה','שחר קמיניץ',51,'Apple Podcasts','https://podcasts.apple.com/il/podcast/%D7%94%D7%90%D7%9D-%D7%A0%D7%99%D7%AA%D7%9F-%D7%9C%D7%9E%D7%93%D7%9C-%D7%90%D7%AA-%D7%94%D7%A0%D7%A4%D7%A9-%D7%A2%D7%95%D7%A9%D7%99%D7%9D-%D7%AA%D7%95%D7%9B%D7%A0%D7%94/id1383642459?i=1000631418941','נפש × קוד','יזם תוכנה שהפך לסופר שואל אם מכונה יכולה להבין אדם עד הסוף.','ספרות רומן אדם מכונה AI'],
+['erlichson','t','האם המתמטיקה נפלה לידי ה־AI?','עושים תוכנה','ד״ר מייק ארליכסון',0,'Spreaker','https://www.spreaker.com/episode/74755735','הוכחה × מכונה','מכונה מפריכה השערות ותיקות. איך בודקים הוכחה ארוכה שאף אדם לא כתב?','אמת מדע ידיעה בינה מלאכותית'],
+['juniors','t','ג׳וניורים, תעסוקה ואפוקליפסות ה־AI','עושים תוכנה','דנה ממן ושלי נוי',0,'Spreaker','https://www.spreaker.com/episode/75594918','עבודה × התחלה','מה קורה למי שרק מתחיל מקצוע, כשהמכונה כבר עושה את העבודה של מתחילים?','קריירה בינה מלאכותית כלכלה'],
+['hebrewai','t','מכונות דוברות עברית','עושים תוכנה','על מיזם Ivrit.AI',0,'Spreaker','https://www.spreaker.com/episode/60184896','שפה × מכונה','למה כל כך קשה ללמד מכונה עברית, ולמה אלפי מתנדבים מתעקשים לעשות את זה.','בינה מלאכותית התנדבות'],
 ['deep','t','למידה עמוקה, חלק א׳','עושים היסטוריה','',44,'Spreaker','https://www.spreaker.com/episode/460-lmydh-mwqh-deep-learning-hlq-s-h-wsym-hystwryh--69745123','כישלון × פריצת דרך','רעיון משנות החמישים שנחשב מבוי סתום, עד שניסוי אחד הפך הכול.','בינה מלאכותית AI מדע רשתות'],
-['zoroaster','m','יוצר אור ובורא חושך: דת זרתוסטרא','דברי הימים, פרק 55','אילן אבקסיס',0,'אתר הפודקאסט','https://ilanabc.co.il/%d7%96%d7%a8%d7%aa%d7%95%d7%a1%d7%98%d7%a8%d7%90/','רע × בריאה','שני אלים נאבקים, או אל אחד שברא גם את הטוב וגם את הרע? כולל השוואה ליהדות.','זורואסטריות פרס טוב מלחמה חושך אור'],
-['christian','m','מה אתם יודעים על הנצרות? חלק 1','היסטוריה עם יובל מלחי, פרק 446','',0,'אתר הפודקאסט','https://historia.co.il/2021/01/18/%D7%A4%D7%A8%D7%A7-446-%D7%9E%D7%94-%D7%90%D7%AA%D7%9D-%D7%99%D7%95%D7%93%D7%A2%D7%99%D7%9D-%D7%A2%D7%9C-%D7%94%D7%A0%D7%A6%D7%A8%D7%95%D7%AA-%D7%97%D7%9C%D7%A7-1-%D7%A0%D7%A9%D7%9C%D7%97%D7%A0/','חטא × כפרה','על מה בדיוק מכפרים, ולמה זה דורש שאלוהים ייעשה אדם? בסיס להבנת המחלוקת.','ישו גאולה רע אדם'],
+['zoroaster','m','יוצר אור ובורא חושך: דת זרתוסטרא','דברי הימים, פרק 55','אילן אבקסיס',0,'YouTube','https://www.youtube.com/watch?v=qolWECtErtY','רע × בריאה','שני אלים נאבקים, או אל אחד שברא גם את הטוב וגם את הרע? כולל השוואה ליהדות.','זורואסטריות פרס טוב מלחמה חושך אור'],
+['christian','m','מה אתם יודעים על הנצרות? חלק 1','היסטוריה עם יובל מלחי, פרק 446','',0,'Spreaker','https://www.spreaker.com/episode/44923775','חטא × כפרה','על מה בדיוק מכפרים, ולמה זה דורש שאלוהים ייעשה אדם? בסיס להבנת המחלוקת.','ישו גאולה רע אדם'],
 ['teshuva','m','התשובה ביהדות ובאסלאם','מוואל, פרק 72','זאב סולומון',38,'Apple Podcasts','https://podcasts.apple.com/us/podcast/%D7%A4%D7%A8%D7%A7-72-%D7%94%D7%AA%D7%A9%D7%95%D7%91%D7%94-%D8%A7%D9%84%D8%AA%D9%88%D8%A8%D8%A9-%D7%91%D7%99%D7%94%D7%93%D7%95%D7%AA-%D7%95%D7%91%D7%90%D7%A1%D7%9C%D7%90%D7%9D/id1700849906?i=1000788052673','חטא × תיקון','האם חרטה מספיקה? שתי דתות עונות על אותן שאלות, זו מול זו.','סליחה חרטה יום כיפור קוראן יצר'],
-['sufi','m','אהבה, דת וחכמת הלב של מיסטיקנים סופים','יהדות ואסלאם: מסע משותף','פרופ׳ שרה סבירי',0,'אתר הפודקאסט','https://telaviv360.sites.tau.ac.il/byvgrpyvt-vsprvt-1/%D7%90%D7%94%D7%91%D7%94%2C-%D7%93%D7%AA-%D7%95%D7%97%D7%9B%D7%9E%D7%AA-%D7%94%D7%9C%D7%91-%D7%A9%D7%9C-%D7%9E%D7%99%D7%A1%D7%98%D7%99%D7%A7%D7%A0%D7%99%D7%9D-%D7%A1%D7%95%D7%A4%D7%99%D7%9D-','לב × אלוהות','הזרם המיסטי באסלאם, שבו העבודה הרוחנית מתחילה בפתיחת הלב.','ענווה ביטול תפילה מיסטיקה קבלה אסלאם'],
+['sufi','m','אהבה, דת וחכמת הלב של מיסטיקנים סופים','יהדות ואסלאם: מסע משותף','פרופ׳ שרה סבירי',0,'YouTube','https://www.youtube.com/watch?v=vEUBmaAJmYg','לב × אלוהות','הזרם המיסטי באסלאם, שבו העבודה הרוחנית מתחילה בפתיחת הלב.','ענווה ביטול תפילה מיסטיקה קבלה אסלאם'],
 ['buddha','m','יהדות ובודהיזם: חיבור או פיצוץ?','שיעור שני על דתות הדהרמה','הרב גיא אלאלוף',0,'YouTube','https://www.youtube.com/watch?v=3xusBpkKboY','סבל × השתחררות','רב בוחן את הבודהיזם: האם זו בכלל דת, ואיפה היא מתנגשת עם היהדות.','גוף אני הודו מזרח מדיטציה'],
 ['phaedo','m','אפלטון: פיידון','עושים פילוסופיה','פרופ׳ מאיר בוזגלו',47,'Spreaker','https://www.spreaker.com/episode/pltwn-pyydwn-wrh-prwp-m-yr-bwzglw--75335245','גוף × נשמה','הדיאלוג על שעותיו האחרונות של סוקרטס, ועל השאלה מה בנו לא מת.','יוון מוות סוקרטס פילוסופיה'],
-['anatomy','m','האנטומיה של הנשמה','סדרה, כדאי להתחיל בפרק הראשון','הרב דרור שאול',0,'Spotify','https://open.spotify.com/show/1FMF0c7j7nsccIkBOGJXed','גוף × נשמה','האדם הוא חומר ורוח יחד. מה הנשמה צריכה, ומה פוגע בה? דרך סיפורים מהודו.','חומר חסידות נפש'],
-['kuzari','m','הכוזרי 26: למה השכל לא מספיק','על פילוסופיה ויהדות','איתן בן דוד',34,'אתר הפודקאסט','https://www.rlive.co.il/podcast/philosophy-and-judaism/47f87e086949a7317b3fa74d33e490c2','שכל × התגלות','החבר מבקר את הפילוסופים בשם אמת שהשכל לבדו לא מגיע אליה.','אריסטו רבי יהודה הלוי אמונה נבואה'],
-['stoa','m','על גדלות הרוח','אומנות החיים, פרק 192','ברק קידר',0,'אתר הפודקאסט','https://www.stoaisrael.com/post/%D7%A4%D7%A8%D7%A7-192-%D7%A2%D7%9C-%D7%92%D7%93%D7%9C%D7%95%D7%AA-%D7%94%D7%A8%D7%95%D7%97','גדלות × כעס','הסטואים מתאמנים לא להתכווץ מול דברים קטנים. ומה יגיד על זה העניו?','מידות ענווה סטואה יוון רומא','בדף יש טקסט. להאזנה, חפש את פרק 192 ב־Spotify.'],
+['anatomy','m','האנטומיה של הנשמה: מתחילים מבראשית','האנטומיה של הנשמה, פרק 1 מתוך 6','הרב דרור שאול',57,'Spotify','https://open.spotify.com/episode/6BEqIcisu2cRJRqp3PiIR9','גוף × נשמה','האדם הוא חומר ורוח יחד. מה הנשמה צריכה, ומה פוגע בה? דרך סיפורים מהודו.','חומר חסידות נפש'],
+['kuzari','m','הכוזרי 26: למה השכל לא מספיק','על פילוסופיה ויהדות','איתן בן דוד',34,'Apple Podcasts','https://podcasts.apple.com/il/podcast/id1694910843?i=1000771157881','שכל × התגלות','החבר מבקר את הפילוסופים בשם אמת שהשכל לבדו לא מגיע אליה.','אריסטו רבי יהודה הלוי אמונה נבואה'],
+['stoa','m','על גדלות הרוח','אומנות החיים, פרק 192','ברק קידר',37,'Apple Podcasts','https://podcasts.apple.com/il/podcast/id1645755053?i=1000724020910','גדלות × כעס','הסטואים מתאמנים לא להתכווץ מול דברים קטנים. ומה יגיד על זה העניו?','מידות ענווה סטואה יוון רומא'],
 ['confucius','m','מיהו קונפוציוס?','עושים פילוסופיה','פרופ׳ גליה פת שמיר',60,'Spreaker','https://www.spreaker.com/episode/myhw-qwnpwzyws-wrht-prwp-glyh-pt-smyr--75335203','מידות × יחסים','מהו אדם ראוי, לפי המורה שעיצב את סין.','סין מזרח אדם גדול מוסר'],
-['prayer','m','הדיפלומטיה של התפילה','רדיו תפילות','אלירן ארזי',0,'אתר הפודקאסט','https://awe-radio.schechter-gallery.com/','תפילה × טבע','איך מתפללים בתרבויות שבהן גם לטבע יש נפש, ומי שם החזק יותר.','אנימיזם אנתרופולוגיה','בדף יש רשימה ארוכה. חפש בה את שם הפרק.'],
+['prayer','m','הדיפלומטיה של התפילה','אברא קדברא, רדיו מהות החיים','אלירן ארזי',0,'אתר הפודקאסט','https://radio.eol.co.il/allseries/abra-kadabra-2/eliran-arazi/','תפילה × טבע','איך מתפללים בתרבויות שבהן גם לטבע יש נפש, ומי שם החזק יותר.','אנימיזם אנתרופולוגיה'],
 ['socrates','m','סוקרטס ואפלטון: מן המיתוס אל הפילוסופיה, פרק 2','פילוסופיה ויהדות, תל אביב 360','פרופ׳ ארנה הררי',28,'Apple Podcasts','https://podcasts.apple.com/il/podcast/%D7%94%D7%9E%D7%A1%D7%A2-%D7%9E%D7%9F-%D7%94%D7%9E%D7%99%D7%AA%D7%95%D7%A1-%D7%90%D7%9C-%D7%94%D7%A4%D7%99%D7%9C%D7%95%D7%A1%D7%95%D7%A4%D7%99%D7%94-%D7%A4%D7%A8%D7%A7-2-%D7%A1%D7%95%D7%A7%D7%A8%D7%98%D7%A1-%D7%95%D7%90%D7%A4%D7%9C%D7%98%D7%95%D7%9F/id1823935157?i=1000810071635','ידיעה × טוב','סוקרטס מפרק מילים שכולם בטוחים שהם מבינים.','יוון רע שכל אמת'],
 ['buber','m','מרטין בובר והחשיבה הדיאלוגית','עושים פילוסופיה','פרופ׳ רון מרגולין',77,'Spreaker','https://www.spreaker.com/episode/mrtyn-bwbr-whhsybh-hdy-lwgyt-wrh-prwp-rwn-mrgwlyn--75335231','אני × אתה','מה משתנה בחיים כשפוגשים אדם כ״אתה״ ולא כאובייקט.','יחסים חסידות זולת'],
 ['macintyre','m','מקינטאייר: מעבר למידה הטובה','עושים פילוסופיה','ד״ר עמיחי עמית',63,'Spreaker','https://www.spreaker.com/episode/mqynt-yyr-m-br-lmydh-htwbh-bsytwp-m-hsprym-hgdwlym-wrh-d-r-myhy-myt--75335205','מידות × מוסר מודרני','למה ויכוחי מוסר לא נגמרים, והאם חזרה למידות היא התשובה.','אריסטו אופי אתיקה'],
@@ -153,21 +154,21 @@ const E=[
 ['rambam','h','הרמב״ם בין יהדות לאסלאם','יהדות ואסלאם: מסע משותף','פרופ׳ שרה סטרומזה ופרופ׳ עומר מיכאליס',0,'Spotify','https://open.spotify.com/episode/0oOXphAF0HAW1R33RXpttX','יהדות × אסלאם','כמה מהרמב״ם צמח בתוך שיחה עם הוגים מוסלמים?','פילוסופיה שכל הלכה'],
 ['spinoza','h','ברוך שפינוזה','עושים היסטוריה, פרק 465','',45,'Spreaker','https://www.spreaker.com/episode/465-brwk-spynwzh-wsym-hystwryh--71649688','חרם × השפעה','הוא עיצב את הפילוסופיה המודרנית. למה בישראל כמעט לא מכירים אותו?','אמונה טבע אלוהים'],
 ['selassie','h','היילה סלאסי: הקיסר העצוב','עושים היסטוריה','',35,'Spreaker','https://www.spreaker.com/episode/hyyly-sl-sy-hqysr-h-zwb-wsym-hystwryh--76394124','מלך × משיח','קיסר אתיופיה האחרון, שיש מי שמאמינים עד היום באלוהותו.','אפריקה גאולה אתיופיה'],
-['heroes','h','המיתולוגיה היוונית, חלק 3','היסטוריה עם יובל מלחי, פרק 30','',0,'אתר הפודקאסט','https://historia.co.il/2011/06/09/%D7%94%D7%9E%D7%99%D7%AA%D7%95%D7%9C%D7%95%D7%92%D7%99%D7%94-%D7%94%D7%99%D7%95%D7%95%D7%A0%D7%99%D7%AA-%D7%97%D7%9C%D7%A7-%D7%92-2/','גבורה × כבוד','אכילס, אודיסאוס והסוס הטרויאני. מיהו גיבור בעיני היוונים?','יוון אדם גדול מלחמה'],
+['heroes','h','המיתולוגיה היוונית, חלק 3','היסטוריה עם יובל מלחי, פרק 30','',0,'Spreaker','https://www.spreaker.com/episode/44924121','גבורה × כבוד','אכילס, אודיסאוס והסוס הטרויאני. מיהו גיבור בעיני היוונים?','יוון אדם גדול מלחמה'],
 ['josephus','h','מי היה יוספוס פלביוס?','עושים פילוסופיה','ד״ר סטפני בינדר',71,'Spreaker','https://www.spreaker.com/episode/my-hyh-ywspws-plbyws-wrht-d-r-stpny-byndr--75335206','נאמנות × הישרדות','מפקד יהודי שעבר לרומאים, וכתב את הסיפור שאנחנו מכירים.','רומא מרד בית שני'],
 ['mendel','h','משה מנדלסון וההרפתקן מטהיטי','עושים פילוסופיה','ד״ר ג׳רמי פוגל',125,'Spreaker','https://www.spreaker.com/episode/msh-mndlswn-whhrptqn-mthyty-l-hyhdwt-hn-wrh-sskhnw-bdrk-wsym-pylwswpyh-think-drink-different--77163941','יהדות × נאורות','שני אנשים שנעו בין עולמות, והיהדות הנאורה שנשכחה בדרך.','דת סובלנות'],
 ['san','h','סאן: כינויי הכבוד של יפן','מילים ביפנית שאין בעברית','ד״ר הלנה גרינשפון',51,'Apple Podcasts','https://podcasts.apple.com/il/podcast/%D7%A1%D7%90%D7%9F-%D7%90%D7%99%D7%9A-%D7%9E%D7%A9%D7%AA%D7%9E%D7%A9%D7%99%D7%9D-%D7%A0%D7%9B%D7%95%D7%9F-%D7%91%D7%9B%D7%99%D7%A0%D7%95%D7%99%D7%99-%D7%9B%D7%91%D7%95%D7%93-%D7%9E%D7%99%D7%9C%D7%99%D7%9D-%D7%91%D7%99%D7%A4%D7%A0%D7%99%D7%AA-%D7%A9%D7%90%D7%99%D7%9F-%D7%91%D7%A2%D7%91%D7%A8%D7%99%D7%AA/id1875673133?i=1000774163426','אני × כבוד','תרבות שבה לא נותנים לעצמך תואר, וה״אני״ משתנה לפי מי שמולך.','ענווה יפן מזרח שפה'],
-['iran','h','ציר הזמן של איראן: מהשבטים הארים','זרש, פרק 14','ד״ר תמר עילם גינדין',0,'אתר הפודקאסט','https://podcast.zeresh.co.il/2018/05/14/iran-timeline-part-1/','נביא × היפוך','איך נביא אחד הפך את האלים הישנים לשדים, ואת החומר לזירת קרב.','פרס זרתוסטרא רע טוב זורואסטריות'],
+['iran','h','ציר הזמן של איראן: מהשבטים הארים','איראניום מועשר, פרק 14','ד״ר תמר עילם גינדין',60,'Apple Podcasts','https://podcasts.apple.com/il/podcast/id1330992851?i=1000411524004','נביא × היפוך','איך נביא אחד הפך את האלים הישנים לשדים, ואת החומר לזירת קרב.','פרס זרתוסטרא רע טוב זורואסטריות'],
 ['luca','s','לוקה, האב הקדמון המשותף לכל החיים','עושים היסטוריה, פרק 462','',35,'Spreaker','https://www.spreaker.com/episode/462-lwqh-h-b-hqdmwn-hmswtp-lkl-hhyym-wsym-hystwryh--70525340','אחד × הכול','כל מה שחי הגיע מיצור אחד. מה אפשר לדעת עליו היום?','ביולוגיה מדע בריאה חיים'],
 ['happy','s','כלכלת אושר','עושים פילוסופיה','ד״ר אריק שרמן',55,'Spreaker','https://www.spreaker.com/episode/klklt-wsr-l-hqsr-byn-ksp-l-wsr-wrh-d-r-ryq-srmn--75335200','כסף × אושר','כמה באמת אחד תלוי בשני, ומה זה אומר על איך כדאי לחיות.','חיים עושר סיפוק'],
 ['anava','m','נתיב הענווה, מתוך נתיבות עולם למהר״ל','קול שידורי תורה, שיעור 6','הרב איתמר אלדר',0,'אתר הפודקאסט','https://torah.libsyn.com/-6-8','ענווה × פשיטות','המהר״ל על הענווה: האם היא מידה בין המידות, או משהו שעומד מתחת לכולן?','מהרל מידות עניו שפלות נתיבות עולם'],
 ['shagar','m','הרב שג״ר לומד מהר״ל','נתיבות עולם ותפארת ישראל, סדרה','הרב שג״ר',0,'Spotify','https://open.spotify.com/show/2X9dLB9vXYCQinXGaPnfr7','מהר״ל × נפש','הקלטות מישיבת הר עציון: הוגה בן זמננו קורא את המהר״ל מבפנים.','מהרל תורה מידות פילוסופיה יהודית'],
 ['rozin','m','נתיבות עולם למהר״ל','ישיבת ברכת משה, סדרה','הרב יונתן רוזין',0,'Spotify','https://open.spotify.com/show/07QeoKzugTNR0MFN6hqeMB','מידות × שורש','ספר המידות של המהר״ל, נתיב אחר נתיב, כתמונה שלמה של אדם.','מהרל תורה ענווה צדקה אמת'],
 ['return','m','מהותה של התשובה','נתיבות עולם, נתיב התשובה','',0,'YouTube','https://www.youtube.com/watch?v=duFRbOcFkyE','תשובה × שורש','לפי המהר״ל, חזרה בתשובה היא תיקון של מעשה או חזרה למקום שממנו באת?','מהרל תיקון חטא חרטה'],
-['ramban','m','אין בהם טבע: הרמב״ן על הנס הנסתר','עשרה מאמרות, פרק 3','אלי דן ויעקב מתן',0,'אתר הפודקאסט','https://www.kikar.co.il/ten-utterances/smfeek','טבע × נס','אם הכול נס, מה נשאר מסיבה ותוצאה?','רמבן קבלה עילה עלול סיבה בריאה השגחה','אם הנגן לא נפתח בדף, חפש ״עשרה מאמרות״ ב־Spotify.'],
-['musar','m','תנועת המוסר: גדלות האדם מול שפלותו','עשרה מאמרות, פרק 6','אלי דן ויעקב מתן',0,'אתר הפודקאסט','https://www.kikar.co.il/Ten-articles/snkg4y','גדלות × שפלות','סלבודקה חינכה לגדלות, נובהרדוק לשפלות. שתיהן רצו אותו אדם?','מידות ענווה קלם סלנטר תיקון','אם הנגן לא נפתח בדף, חפש ״עשרה מאמרות״ ב־Spotify.'],
-['mesila','m','מה חובתו בעולמו: מסילת ישרים','עשרה מאמרות, פרק 4','אלי דן ויעקב מתן',0,'אתר הפודקאסט','https://www.kikar.co.il/ten-utterances/smvp6j','חובה × עונג','ההקדמה של הרמח״ל שואלת שאלה פשוטה: בשביל מה אתה כאן?','רמחל משמעות תכלית מידות','אם הנגן לא נפתח בדף, חפש ״עשרה מאמרות״ ב־Spotify.'],
-['hagat','m','חסד, גבורה, תפארת','המכללה התורנית','הרב מנחם מיידנצ׳יק',13,'אתר הפודקאסט','https://thetorahpodcast.net/rav-paz-shavit.html','ספירות × נפש','שלוש הספירות כשלושה כוחות שפועלים בתוך האדם. שיעור קצר.','קבלה חסידות חגת מידות תניא','בדף יש רשימה ארוכה. חפש בה את שם השיעור.'],
+['ramban','m','נס וטבע: בימים ההם בזמן הזה','עין איה היומי','הרב נתנאל אלישיב',8,'Spotify','https://open.spotify.com/episode/4PnQJ8JO0PZd9vibMdCe8Q','טבע × נס','שיעור קצר בדברי הרב קוק: הנס והטבע נפרדים, או שיש ביניהם אחדות?','רמבן קבלה הרב קוק חנוכה עילה עלול סיבה בריאה השגחה'],
+['musar','m','אחדות הפכים כתפיסת עולם','רוח הזמן','הרב אלישע ינון',48,'Spotify','https://open.spotify.com/episode/6BURmTQuKOi0nvP9NrUXFy','ניגוד × אחדות','איך מחזיקים שתי תנועות הפוכות יחד: בלימוד, במידות ובזוגיות?','מידות ענווה גדלות שפלות תורה זוגיות תיקון'],
+['mesila','m','כלל חובת האדם בעולמו','מסילת ישרים, שיעור 3','הרב חיים סבתו',12,'Apple Podcasts','https://podcasts.apple.com/il/podcast/id1722857442?i=1000639592561','חובה × עונג','לפני שמתקנים מידות, הרמח״ל שואל שאלה פשוטה: בשביל מה אתה כאן?','רמחל מסילת ישרים משמעות תכלית מידות'],
+['hagat','m','חסד, גבורה, תפארת','המכללה התורנית','הרב מנחם מיידנצ׳יק',13,'Apple Podcasts','https://podcasts.apple.com/il/podcast/id1895941384?i=1000787191808','ספירות × נפש','שלוש הספירות כשלושה כוחות שפועלים בתוך האדם. שיעור קצר.','קבלה חסידות חגת מידות תניא'],
 ['tfila','m','על התפילה','עושים פילוסופיה','פרופ׳ דליה מרקס',68,'Spreaker','https://www.spreaker.com/episode/l-htpylh-wrht-prwp-dlyh-mrqs--75335233','מילים × כוונה','למי מדברים כשמתפללים, ומה קורה למי שמדבר?','סידור כוונה לב'],
 ['genesis','m','ספר בראשית','עושים פילוסופיה','ד״ר אורית אבנרי',87,'Spreaker','https://www.spreaker.com/episode/l-spr-br-syt-wrht-d-r-wryt-bnry-mtwk-hsprym-hgdwlym--75335318','ראשית × אדם','הסיפור שכולם מכירים, בקריאה איטית ומחודשת.','תנך בריאה אדם חוה מדרש'],
 ['song','m','שיר השירים','עושים פילוסופיה','ד״ר אורית אבנרי',61,'Spreaker','https://www.spreaker.com/episode/syr-hsyrym-wrht-d-r-wryt-bnry--75335202','אהבה × קדושה','איך שיר אהבה גופני נכנס לכתבי הקודש?','תנך גוף לב תשוקה'],
@@ -629,9 +630,9 @@ anava:["b", "*נתיב הענווה/מתוך נתיבות עולם למהר״ל"
 shagar:["b", "הרב שג״ר/*לומד/*מהר״ל"],
 rozin:["b", "*נתיבות/*עולם/למהר״ל"],
 return:["f", "מהותה של/*התשובה"],
-ramban:["f", "*אין בהם/*טבע/הרמב״ן על הנס הנסתר"],
-musar:["f", "תנועת המוסר/*גדלות האדם/*מול שפלותו"],
-mesila:["b", "*מסילת/*ישרים/מה חובתו בעולמו"],
+ramban:["f", "*נס וטבע/בימים ההם בזמן הזה"],
+musar:["f", "*אחדות/*הפכים/כתפיסת עולם"],
+mesila:["b", "כלל/*חובת האדם/בעולמו"],
 hagat:["b", "*חסד/*גבורה/*תפארת"],
 tfila:["b", "על/*התפילה"],
 genesis:["s", "ספר/*בראשית"],
@@ -699,7 +700,9 @@ const okLen=e=>!len||(e.min>0&&(len==='s'?e.min<=45:len==='m'?e.min<=75:e.min>75
 const luck=e=>seed(e.id+salt)()+(marks[e.id]?.opened?1:0),shuffle=l=>l.map(e=>[luck(e),e]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]);
 const fresh=()=>{const d=new Date(Date.now()-7*864e5),k=`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;return extra.filter(e=>e.added>k).sort((a,b)=>a.added<b.added?1:-1)};
 const link=(e,u,t,c='')=>`<a class="${c}" data-open="${esc(e.id)}" target="_blank" rel="noopener" href="${esc(u)}">${t}</a>`;
-const main=(e,c='btn play',short)=>{const app=prefs.app,flip=app&&app!==e.p;return flip?link(e,seek(e,app),PLAY+(short?'לשמוע':'ב־'+app),c):link(e,safe(e.u),PLAY+(short?'לשמוע':e.p==='אתר הפודקאסט'?'לדף הפרק':'לשמוע ב־'+esc(e.p)),c)};
+const series=e=>/\/show\//.test(e.u);
+let dead={};
+const main=(e,c='btn play',short)=>{const app=prefs.app||(dead[e.id]?'Spotify':''),flip=app&&(app!==e.p||dead[e.id]);return flip?link(e,seek(e,app),PLAY+(short?'לשמוע':'ב־'+app),c):link(e,safe(e.u),PLAY+(short?'לשמוע':series(e)?'לסדרה ב־'+esc(e.p):e.p==='אתר הפודקאסט'?'לדף הפרק':'לשמוע ב־'+esc(e.p)),c)};
 const saveB=e=>`<button class="btn dim icon" data-save="${esc(e.id)}" aria-pressed="${!!marks[e.id]?.saved}">${marks[e.id]?.saved?'נשמר':'לשמור'}</button>`;
 
 // home
@@ -738,7 +741,7 @@ function drawOne(id){
   const e=get(id);if(!e)return false;fit(e);const n=art(e),sim=shuffle(all().map(fit).filter(x=>x.id!==id&&x.m.some(k=>e.m.includes(k)))).sort((a,b)=>b.m.filter(k=>e.m.includes(k)).length-a.m.filter(k=>e.m.includes(k)).length);
   $('v-one').innerHTML=`<div class="hero on" style="${tone(n)}"><div class="pic" id="pic">${img(n,0)}</div><div class="grain"></div><div class="cap">${title(e,86)}</div></div>
   <div class="body"><h1 style="position:absolute;clip-path:inset(50%)">${esc(e.t)}</h1><p class="facts"><b>${esc(e.show)}</b>${e.g?`<span>${esc(e.g)}</span>`:''}${e.min?`<span>${time(e.min)}</span>`:''}</p>
-  <div class="acts">${main(e)}${saveB(e)}</div><p class="lead">${esc(e.why)}</p>${e.life?`<div class="can"><b>מה זה יכול לשנות</b><p>${esc(e.life)}</p></div>`:''}${e.note?`<p class="soft small" style="margin-top:14px">${esc(e.note)}</p>`:''}
+  <div class="acts">${main(e)}${saveB(e)}</div>${dead[e.id]?'<p class="soft small" style="margin-top:12px">הקישור הישיר הפסיק לעבוד. הכפתור מחפש את הפרק בשמו.</p>':''}<p class="lead">${esc(e.why)}</p>${e.life?`<div class="can"><b>מה זה יכול לשנות</b><p>${esc(e.life)}</p></div>`:''}${e.note?`<p class="soft small" style="margin-top:14px">${esc(e.note)}</p>`:''}
   <div class="also">${e.m.map(k=>`<a class="pill" href="#i-${k}">עוד על ${IDEA[k][0]}</a>`).join('')}${['Spotify','YouTube'].filter(a=>a!==e.p||(prefs.app&&prefs.app!==e.p)).map(a=>a===e.p?link(e,safe(e.u),a,'pill'):link(e,seek(e,a),'לחפש ב־'+a,'pill')).join('')}</div>
   <textarea id="n-one" data-n="${esc(e.id)}" aria-label="מה נשאר איתי מהפרק" placeholder="מה נשאר איתי מהפרק? זה נשמר רק אצלך." style="margin-top:22px;min-height:64px">${esc(notes[e.id]?.text)}</textarea>
   <p class="art">בפוסטר: ${esc(ART[n][2])}</p></div>${strip('עוד בכיוון הזה',sim.slice(0,12),'i-'+e.m[0])}`;return true}
@@ -864,9 +867,25 @@ const hot=window.claude?.hot;hot?.snapshot?.(()=>({route,di,wi,circ,len,q}));
 if(hot?.ready)hot.ready(boot);else if(hot?.data)boot(hot.data);
 
 // the bank grows from episodes.json; what he saves and writes stays on this phone
-fetch('episodes.json',{cache:'no-cache'}).then(r=>r.json()).then(l=>{
-  extra=l.map(d=>({w:'',note:'',g:'',min:0,show:'',...d})).filter(e=>e.id&&e.t&&e.x&&e.why&&safe(e.u)!=='#');refresh();
-  const h=location.hash.slice(1);if(h.startsWith('e-')&&view==='home')show(h)}).catch(()=>{});
+// links.json: corrected links, {"id":{"u":"https://...","p":"Spotify"}}, or null to take an episode off the shelf
+const J=f=>fetch(f,{cache:'no-cache'}).then(r=>r.json());
+Promise.all([J('episodes.json'),J('links.json').catch(()=>({}))]).then(([l,fix])=>{
+  for(let i=E.length;i--;)if(E[i].id in fix)fix[E[i].id]?Object.assign(E[i],fix[E[i].id]):E.splice(i,1);
+  extra=l.filter(e=>fix[e.id]!==null).map(e=>({...e,...fix[e.id]})).map(d=>({w:'',note:'',g:'',min:0,show:'',...d})).filter(e=>e.id&&e.t&&e.x&&e.why&&safe(e.u)!=='#');refresh();
+  const h=location.hash.slice(1);if(h.startsWith('e-')&&(view==='home'||h.slice(2) in fix)){route='';show(h)}}).catch(()=>{}).then(()=>setTimeout(sweep,6000));
+// every link is tested against the service itself: when its page opens, and quietly a few each day.
+// a link that is gone, or that leads to another episode, turns into a search by name
+dead=store('nivheret-dead',{});let tested=store('nivheret-tested',{});
+async function probe(e){
+  if(!window.Links||!e||!navigator.onLine)return;const r=await Links.look(safe(e.u)),bad=r.state==='gone'||(r.state==='ok'&&Links.like(e.t,r.t)<.4),was=dead[e.id];
+  if(r.state==='unsure')return;tested[e.id]=Date.now();if(bad)dead[e.id]=e.u;else delete dead[e.id];
+  keep('nivheret-dead',dead);keep('nivheret-tested',tested);
+  if(!!was!==!!dead[e.id]&&location.hash==='#e-'+e.id){drawOne(e.id);scrollTo(0,0)}}
+async function sweep(){const d=new Date().toDateString();if(!window.Links||!navigator.onLine||store('nivheret-sweep','')===d)return;keep('nivheret-sweep',d);
+  for(const id in dead){const e=get(id);if(!e||e.u!==dead[id])delete dead[id]}
+  for(const e of all().sort((a,b)=>(tested[a.id]||0)-(tested[b.id]||0)).slice(0,15)){await probe(e);await new Promise(r=>setTimeout(r,700))}}
+const onEp=()=>{const h=location.hash;if(h.startsWith('#e-')){const e=get(h.slice(3));if(e&&!(tested[e.id]>Date.now()-864e5))probe(e)}};
+addEventListener('hashchange',onEp);setTimeout(onEp,2500);
 navigator.storage?.persist?.().catch(()=>{});
 document.addEventListener('click',ev=>{if(ev.target.id!=='save-file')return;
   const n=new Date(),a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({app:'nivheret',at:n.getTime(),marks,notes,prefs})],{type:'application/json'}));

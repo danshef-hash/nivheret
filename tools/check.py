@@ -3,6 +3,15 @@ import json,os,re,sys
 root=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));bad=[]
 L=json.load(open(root+'/episodes.json',encoding='utf-8'));page=open(root+'/index.html',encoding='utf-8').read()
 IDEAS='evil repair body soul humble great pray truth mind faith self heart virtue meaning machine nature story power free meet'.split()
+# a link must be the page of one episode, on a service that answers when we ask it (see links.js)
+DIRECT=(r'https://open\.spotify\.com/episode/[A-Za-z0-9]{22}',r'https://www\.youtube\.com/watch\?v=[\w-]{11}',r'https://www\.spreaker\.com/episode/(?:[\w%-]+--)?\d{6,}',r'https://podcasts\.apple\.com/[a-z]{2}/podcast/(?:[^/?]+/)?id\d+\?i=\d+')
+PLAYER={'open.spotify.com':'Spotify','www.youtube.com':'YouTube','www.spreaker.com':'Spreaker','podcasts.apple.com':'Apple Podcasts'}
+FIRST=set('autonomous-cars bacteria-rule cicero-old-age coffee-story encryption-secrets galvani-volta machiavelli-devil nature-nurture pidyon-shvuyim rabbi-nachman secular-religiosity'.split()) # before the field seen
+OLD={'demons-judaism'} # one page of its own site, opened and checked by hand on 2026-12-31
+words=lambda t:re.sub(r'[^\u05d0-\u05eaa-z0-9]+',' ',re.sub(r'[\u0591-\u05c7"\'״׳`’”“]','',str(t).lower())).split()
+def like(a,b):
+    A,B=words(a),words(b);part=lambda x,y:sum(any(w==v or(len(w)>3<len(v) and(w in v or v in w)) for v in y) for w in x)/len(x)
+    return max(part(A,B),part(B,A)) if A and B else 0
 built=set(re.findall(r"^\['([a-z0-9-]+)','[mths]'",page,re.M));urls=set(re.findall(r"'(https://[^']+)'",page));ids=set()
 for e in L:
     n=e.get('id','?');say=lambda m:bad.append(f'{n}: {m}')
@@ -13,6 +22,11 @@ for e in L:
         if k not in e:say('missing '+k)
     if e.get('c') not in ('m','t','h','s'):say('bad c')
     if not str(e.get('u','')).startswith('https://'):say('link must be https')
+    if n not in OLD:
+        u=str(e.get('u',''))
+        if not any(re.fullmatch(d,u) for d in DIRECT):say('not the direct link of one episode (Spotify, YouTube, Apple Podcasts, Spreaker): '+u)
+        elif PLAYER[u.split('/')[2]]!=e.get('p'):say('p does not match the link')
+        if str(e.get('added'))>='2026-12-31' and n not in FIRST and like(e.get('t'),e.get('seen'))<.5:say('seen: put here the exact title that the service itself shows for this link; it must be the same episode as t')
     if e.get('u') in urls:say('link already in the bank')
     urls.add(e.get('u'))
     if not isinstance(e.get('min'),int):say('min must be a whole number')
