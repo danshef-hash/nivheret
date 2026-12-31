@@ -8,6 +8,7 @@
 // check.html?all=1      show also the good ones
 // check.html?find=WORDS real episodes by name (Apple's open catalogue), with their direct links
 // check.html?shows=TOPIC,TOPIC   Hebrew podcasts by topic, with their Apple ids; &has=2026-01-01 keeps those with a newer episode
+// check.html?books=1     covers whose paintings were not looked at yet (tools/stock)
 // check.html?sources=1   the podcasts of tools/sources.txt, only those with a problem are listed
 // check.html?apple=ID or ?spreaker=ID   the episodes of one podcast, newest first; add &has=WORD to filter, &from=N to go on
 const Q=new URLSearchParams(location.search),ref=Q.get('ref'),$=i=>document.getElementById(i);
@@ -23,6 +24,12 @@ const short=u=>{const m=String(u).match(/id(\d+)\?i=(\d+)/);return m?`https://po
     const l=j.results.filter(x=>x.wrapperType==='podcastEpisode'&&(!has||(x.trackName+' '+(x.description||'')).includes(has))).slice(from,from+40);
     for(const x of l)row(x.trackName,`${x.collectionName} (${x.collectionId}), ${Math.round((x.trackTimeMillis||0)/60000)} דק׳, ${String(x.releaseDate).slice(0,10)}. ${String(x.description||'').replace(/\s+/g,' ').slice(0,Q.get('find')?160:has?400:0)}`,short(x.trackViewUrl));
     return $('sum').textContent='הסתיים. נמצאו '+l.length}
+  if(Q.get('books')){ // book covers (Standard Ebooks) whose paintings were not looked at yet, for the half-yearly update
+    const seen=new Set((await txt('tools/stock/books.txt')).split('\n')),A=new Map();let n=0,all=0;
+    for(let p=1;p<40;p++){const l=await api('https://api.github.com/orgs/standardebooks/repos?per_page=100&sort=created&direction=desc&page='+p);if(!l.length)break;
+      for(const r of l){all++;if(seen.has(r.name)||!r.name.includes('_'))continue;const i=r.name.indexOf('_'),k=r.name.slice(0,i);n++;if(!A.has(k))A.set(k,[]);A.get(k).push(r.name.slice(i+1))}}
+    const pre=document.createElement('pre');pre.style='white-space:pre-wrap;direction:ltr;text-align:left;font:13px/1.4 system-ui';pre.textContent=[...A].map(([k,v])=>k+': '+v.join(' ')).join('\n');$('out').replaceWith(pre);
+    return $('sum').textContent=`הסתיים. ${n} חדשים מתוך ${all}`}
   if(Q.get('sources')){ // is every podcast of tools/sources.txt still there, under its own name
     const L=(await txt('tools/sources.txt')).split('\n').filter(l=>l&&l[0]!=='#').map(l=>l.split(' | ')),M=new Map(),ids=L.map(l=>l[2]).filter(i=>i!=='0');
     for(let i=0;i<ids.length;i+=50)for(const x of (await api('https://itunes.apple.com/lookup?country=il&id='+ids.slice(i,i+50))).results)M.set(String(x.collectionId),x);
