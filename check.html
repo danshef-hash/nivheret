@@ -10,7 +10,7 @@ const Q=new URLSearchParams(location.search),ref=Q.get('ref'),$=i=>document.getE
 const NAMES={ok:'תקין',wrong:'קישור לפרק אחר',gone:'לא קיים',notepisode:'לא קישור לפרק',open:'לפתוח ולבדוק ביד',unsure:'השירות לא ענה'};
 const txt=async u=>{const r=await fetch(u,{cache:'no-store'});if(!r.ok)throw Error(u+' '+r.status);return r.text()};
 (async()=>{
-  const page=await txt('index.html'),i=page.indexOf('const E=['),built=new Function('return '+page.slice(i+8,page.indexOf('\n];',i)+2))().map(r=>({id:r[0],t:r[2],show:r[3],min:r[5],u:r[7]}));
+  const page=await txt('index.html'),i=page.indexOf('const E=['),built=new Function('return '+page.slice(i+8,page.indexOf('\n];',i)+2))();
   const safe=/^[\w./-]{1,80}$/.test(ref||'')&&!ref.includes('..');
   const live=JSON.parse(await txt('episodes.json')),fix=JSON.parse(await txt('links.json').catch(()=>'{}'));
   const more=safe?JSON.parse(await txt(`https://raw.githubusercontent.com/danshef-hash/nivheret/${ref}/episodes.json`)):live;
