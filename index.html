@@ -73,7 +73,7 @@ input,textarea{display:block;width:100%;border:0;border-radius:10px;background:v
 .duo::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,#000e 4%,#0006 48%,#0001)}.duo b{position:absolute;z-index:1;inset:auto 14px 14px;text-align:center;font:900 clamp(25px,7vw,34px)/1 "Frank Ruhl Libre",David,serif;letter-spacing:-.02em;text-wrap:balance}
 
 /* one episode */
-.hero{position:relative;height:min(74svh,760px);min-height:460px;overflow:hidden;container-type:inline-size;background:var(--d)}.hero .pic{position:absolute;inset:0}.hero .pic img{width:100%;aspect-ratio:2/3;object-fit:cover;will-change:transform}
+.hero{position:relative;height:min(63svh,700px);min-height:420px;overflow:hidden;container-type:inline-size;background:var(--d)}.hero .pic{position:absolute;inset:0}.hero .pic img{width:100%;aspect-ratio:2/3;object-fit:cover;will-change:transform}
 .cap{position:absolute;z-index:2;inset:auto 0 18px;container-type:inline-size}
 .body{position:relative;z-index:2;padding-inline:var(--pad);max-width:760px;margin-inline:auto}
 .facts{display:flex;flex-wrap:wrap;gap:2px 14px;justify-content:center;text-align:center;color:var(--soft);margin-bottom:18px}.facts b{color:#fff;font-weight:600}
@@ -94,6 +94,18 @@ input,textarea{display:block;width:100%;border:0;border-radius:10px;background:v
 .stage h1{position:absolute;z-index:2;inset:auto var(--pad) 16px;text-align:center;font:900 clamp(38px,11vw,84px)/.96 "Frank Ruhl Libre",David,serif;letter-spacing:-.03em;text-wrap:balance}
 .stage .n{position:absolute;z-index:2;top:calc(70px + env(safe-area-inset-top,0px));width:46%;text-align:center;font:400 clamp(27px,7.500vw,52px)/1 Bellefair,"Frank Ruhl Libre",serif;text-shadow:0 1px 16px #000,0 0 3px #0008}.stage .n:nth-of-type(3){right:2%}.stage .n:nth-of-type(4){left:2%}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:0 22px;padding-inline:var(--pad);max-width:900px;margin:10px auto 0}.two>div{padding-block:9px}.two h3{font:900 clamp(25px,7.200vw,44px)/1 "Frank Ruhl Libre",David,serif}.two .poster{width:100%;margin-top:6px}.two a:not(.poster){display:inline-flex;min-height:44px;align-items:center;text-underline-offset:4px}
+
+/* what he heard, saved and thinks */
+.icons{display:flex;margin-top:16px}.icons button{flex:1;display:grid;justify-items:center;align-content:start;gap:7px;min-height:76px;padding-top:4px;font-size:14px;font-weight:500;color:#d6d6db;text-align:center}.icons i{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;border:1.500px solid #ffffff55;transition:background .2s}.icons svg,.tick svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:2.200;stroke-linecap:round;stroke-linejoin:round}.icons [aria-pressed=true]{color:#fff;font-weight:700}.icons [aria-pressed=true] i{background:#fff;color:#0d0d0f;border-color:#fff}
+.after{margin-top:18px;background:var(--panel);border-radius:14px;padding:18px 16px}.after .feel{margin-top:12px}.after textarea{background:#29292f;margin-top:14px;min-height:78px}.after h2{margin-top:24px}
+.feel{display:grid;grid-template-columns:1.22fr 1fr 1.06fr;gap:8px}.feel .pill{background:#ffffff1f;padding:0 4px;font-size:15px;text-align:center}.feel .pill[aria-pressed=true]{background:#fff}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}.pair .soft{display:block;font-size:15px;line-height:1.300;min-height:2.600em;margin-bottom:8px}
+input[type=range]{-webkit-appearance:none;appearance:none;height:44px;padding:0;background:none;cursor:pointer}input[type=range]::-webkit-slider-runnable-track{height:5px;border-radius:3px;background:#ffffff4d}input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:26px;height:26px;margin-top:-10.500px;border-radius:50%;background:#fff}input[type=range]::-moz-range-track{height:5px;border-radius:3px;background:#ffffff4d}input[type=range]::-moz-range-thumb{width:26px;height:26px;border:0;border-radius:50%;background:#fff}
+.poster.done img{filter:brightness(.5) saturate(.7)}.tick{position:absolute;z-index:2;top:8px;inset-inline-start:8px;width:28px;height:28px;border-radius:50%;background:#fff;color:#0d0d0f;display:grid;place-items:center}.tick svg{width:18px;height:18px;stroke-width:3}.bar{position:absolute;z-index:2;inset:auto 0 0;height:5px;background:#ffffff45}.bar::after{content:"";display:block;height:100%;width:var(--p);background:#fff}
+.card{flex:0 0 clamp(134px,39vw,196px)}.card .pill{width:100%;margin-top:8px;text-align:center}
+.echo{display:block;margin:30px var(--pad) 0;padding:20px 18px;background:var(--panel);border-radius:14px;text-decoration:none}.echo p{font:900 24px/1.250 "Frank Ruhl Libre",David,serif;margin:6px 0 12px;text-wrap:pretty;overflow-wrap:anywhere}
+.stat{padding:2px var(--pad) 0;font-size:20px;font-weight:500}.ideas{display:grid;grid-template-columns:repeat(auto-fill,minmax(82px,1fr));gap:8px;padding-inline:var(--pad);margin-top:12px}.ideas a{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:62px;border-radius:10px;border:1.500px solid #ffffff30;text-decoration:none;font-weight:500;line-height:1.200;color:var(--soft)}.ideas a[data-v="1"]{background:#33333a;border-color:#33333a;color:#fff}.ideas a[data-v="2"]{background:#6b6b76;border-color:#6b6b76;color:#fff}.ideas a[data-v="3"]{background:#fff;border-color:#fff;color:#0d0d0f}.ideas small{font-size:14px;font-weight:400}
+#toast{position:fixed;z-index:12;inset:auto 12px calc(74px + env(safe-area-inset-bottom,0px));max-width:560px;margin-inline:auto;background:#303037;border-radius:14px;padding:14px 16px;box-shadow:0 10px 40px #000a}#toast .feel{margin-top:10px}#toast .undo{min-height:44px;text-decoration:underline;text-underline-offset:4px;font-weight:500}#toast .top{display:flex;justify-content:space-between;align-items:center;gap:12px}
 
 nav{position:fixed;z-index:8;inset:auto 0 0;display:grid;grid-template-columns:repeat(4,1fr);background:#0d0d0ff2;border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom,0px)}nav a{display:grid;justify-items:center;align-content:center;gap:3px;min-height:62px;font-size:13px;text-decoration:none;color:#a5a5ad}nav svg{width:25px;height:25px;fill:currentColor}nav a[aria-current]{color:#fff;font-weight:600}
 #intro{position:fixed;inset:0;z-index:20;background:#000;display:grid;place-items:center;animation:out .5s 1.500s both}#intro b{font:700 clamp(68px,20vw,170px)/.84 Karantina,Heebo,sans-serif;text-align:center;color:transparent;background:linear-gradient(100deg,#5a5a60 38%,#fff 50%,#5a5a60 62%) 130% 0/260% 100% no-repeat;-webkit-background-clip:text;background-clip:text;animation:sweep 1.700s cubic-bezier(.4,0,.2,1) both,grow 2.200s linear both}@keyframes sweep{to{background-position:-10% 0}}@keyframes grow{from{scale:.94}to{scale:1.05}}@keyframes out{to{opacity:0;visibility:hidden}}
@@ -120,6 +132,7 @@ nav{position:fixed;z-index:8;inset:auto 0 0;display:grid;grid-template-columns:r
 <section id="v-duel" hidden></section>
 <section id="v-mine" hidden><div class="topz"><h1>שלי</h1></div><div id="mine"></div></section>
 </main>
+<div id="toast" role="status" hidden></div>
 <nav aria-label="מסכים"><a href="#home"><svg viewBox="0 0 24 24"><path d="M12 3 3 10.500V21h6.500v-6h5v6H21V10.500z"/></svg>בית</a><a href="#find"><svg viewBox="0 0 24 24"><path d="M10.500 3a7.500 7.500 0 1 0 4.600 13.400l4.700 4.700 1.700-1.700-4.700-4.700A7.500 7.500 0 0 0 10.500 3Zm0 2.400a5.100 5.100 0 1 1 0 10.200 5.100 5.100 0 0 1 0-10.200Z"/></svg>חיפוש</a><a href="#debates"><svg viewBox="0 0 24 24"><path d="M3 4h9.500l-3 16H3zM14.500 4H21v16h-9.500z"/></svg>מחלוקות</a><a href="#mine"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4.500L6 21z"/></svg>שלי</a></nav>
 <script src="links.js"></script>
 <script src="paintings.js"></script>
@@ -369,7 +382,14 @@ const fit=e=>{if(Array.isArray(e.m)&&e.m.length===2&&e.m.every(k=>IDEA[k])&&e.m[
 const all=()=>{const m=new Map(E.map(e=>[e.id,e]));for(const e of extra)m.set(e.id,e);return [...m.values()]};
 const get=id=>all().find(e=>e.id===id);
 const queue={},put=(path,row)=>{if(!db)return;queue[path]=(queue[path]||Promise.resolve()).then(()=>db.doc(path).set(row)).catch(()=>{})};
-function mark(id,ch){marks[id]={...marks[id],...ch};keep('nivheret-marks',marks);put('marks/'+id,{...marks[id]})}
+function mark(id,ch){taste0=null;marks[id]={...marks[id],...ch};keep('nivheret-marks',marks);put('marks/'+id,{...marks[id]})}
+// marks: opened (time he pressed play), saved, heard (time), feel (2 changed something, 1 good, -1 not for me), at (minute where he stopped)
+let taste0=null;
+const heard=e=>!!marks[e.id]?.heard,off=e=>marks[e.id]?.feel===-1,todo=e=>!heard(e)&&!off(e);
+const base=e=>String(e.show).split(/[,|]/)[0].trim();
+const taste=()=>{if(taste0)return taste0;const w={};let n=0;for(const e of all()){const m=marks[e.id],g=!m?0:m.feel===2?3:m.feel===1?1:m.feel===-1?-2.5:m.heard?.6:m.saved?.5:0;if(!g)continue;n++;
+  const add=(k,v)=>w[k]=(w[k]||0)+v;for(const k of fit(e).m)add('i'+k,g);add('s'+base(e),g*.7);add('c'+e.c,g*.4)}return taste0={w,n}};
+const like=e=>{const {w,n}=taste();if(!n)return 0;fit(e);return Math.max(-.8,Math.min(.55,((w['i'+e.m[0]]||0)+(w['i'+e.m[1]]||0)+(w['s'+base(e)]||0)+(w['c'+e.c]||0))/(6+n)))};
 const wait={};
 function jot(id,text){notes[id]={text,at:Date.now()};keep('nivheret-notes',notes);clearTimeout(wait[id]);wait[id]=setTimeout(()=>put('notes/'+id,{...notes[id]}),700)}
 const seed=s=>{let h=2166136261;for(const c of s)h=Math.imul(h^c.charCodeAt(0),16777619);return ()=>{h=Math.imul(h^(h>>>15),2246822507);h^=h>>>13;return (h>>>0)/4294967296}};
@@ -672,7 +692,7 @@ community:["s", "על חשיבותה של/*קהילה"],
 rational:["f", "מהי/*רציונליות?"],
 bighistory:["k", "מהי/*היסטוריה/*גדולה?"]};
 if(typeof PAINT!=='undefined')Object.assign(ART,PAINT); // paintings.js: the large stock for new episodes
-const LIDS={evil:'frankl',repair:'return',body:'x-miners',soul:'x-moonruin',humble:'anava',great:'stoa',pray:'prayer',truth:'x-writer',mind:'socrates',faith:'kuzari',self:'freud',heart:'flow',virtue:'x-oath',meaning:'optimism',machine:'machines',nature:'spinoza',story:'heroes',power:'x-caesar',free:'x-storm',meet:'gandhi',m:'guide',t:'juniors',h:'rambam',s:'marvel',short:'ramban',long:'mesila',new:'x-sower',saved:'x-gallery'};
+const LIDS={evil:'frankl',repair:'return',body:'x-miners',soul:'x-moonruin',humble:'anava',great:'stoa',pray:'prayer',truth:'x-writer',mind:'socrates',faith:'kuzari',self:'freud',heart:'flow',virtue:'x-oath',meaning:'optimism',machine:'machines',nature:'spinoza',story:'heroes',power:'x-caesar',free:'x-storm',meet:'gandhi',m:'guide',t:'juniors',h:'rambam',s:'marvel',short:'ramban',long:'mesila',new:'x-sower',saved:'x-gallery',heard:'x-walker',loved:'x-moonroad',off:'x-strayed'};
 const FACE={evil:'x-plough',body:'x-harvest',great:'anava',nature:'ramban',repair:'return',pray:'tfila',anger:'x-river',truth:'kuzari',world:'mesila'};
 const WORLD={'פרס':'zoroaster','נצרות':'christian','יוון':'socrates','פרויד':'freud','בודהיזם':'buddha','יוון ורומא':'x-caesar','סין':'confucius','אסלאם סופי':'sufi','הודו':'india','אסלאם':'sharia','הפיזיקה':'quantum','עמים אנימיסטיים':'prayer','הסטואה':'stoic2','פילוסופים היום':'rational','סין, הדאו':'dao','המדע':'deep'};
 const pic=n=>`art/${n}.webp`,tone=n=>`--d:#${ART[n][0]};--l:#${ART[n][1]}`,img=(n,lazy=1)=>`<img src="${pic(n)}" alt=""${lazy?' loading="lazy"':''} decoding="async">`;
@@ -696,37 +716,63 @@ function title(e,w=88){ // every line is cut to the poster's width, as on a real
   const big=L.filter(l=>l[0]).map(l=>w/wide(f,l[1])),low=Math.min(...big,MAX[f]),top=Math.min(low*1.3,MAX[f]*(big.length>2?.8:1));
   return `<span class="tt ${f}" aria-hidden="true">${L.map(([b,x])=>{const s=w/wide(f,x);return `<span class="${b?'hi':'lo'}" style="font-size:${(b?Math.min(s,top):Math.min(s,Math.max(f==='k'?8.500:6.200,low*.36),f==='k'?12:9)).toFixed(2)}cqw">${esc(x)}</span>`}).join('')}</span>`}
 const isNew=e=>e.added&&fresh().some(x=>x.id===e.id);
-const poster=e=>{const n=art(e);return `<a class="poster" href="#e-${esc(e.id)}" data-e="${esc(e.id)}" aria-label="${esc(e.t)}. ${esc(e.show)}" style="${tone(n)}">${img(n)}${isNew(e)?'<span class="new">חדש</span>':''}${title(e)}</a>`};
+const poster=e=>{const n=art(e);const h=heard(e),at=!h&&e.min?marks[e.id]?.at||0:0;return `<a class="poster${h?' done':''}" href="#e-${esc(e.id)}" data-e="${esc(e.id)}" aria-label="${esc(e.t)}. ${esc(e.show)}${h?'. שמעת':''}" style="${tone(n)}">${img(n)}${h?`<span class="tick">${svg('heard')}</span>`:isNew(e)?'<span class="new">חדש</span>':''}${at?`<i class="bar" style="--p:${Math.min(100,Math.round(at/e.min*100))}%"></i>`:''}${title(e)}</a>`};
 const PLAY='<svg viewBox="0 0 24 24"><path d="M7 4v16l13-8z"/></svg>';
 const okLen=e=>!len||(e.min>0&&(len==='s'?e.min<=45:len==='m'?e.min<=75:e.min>75)),LEN=[['s','עד 45 דק׳'],['m','עד שעה ורבע'],['l','ארוך']];
-const luck=e=>seed(e.id+salt)()+(marks[e.id]?.opened?1:0),shuffle=l=>l.map(e=>[luck(e),e]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]);
+const luck=e=>seed(e.id+salt)()+(marks[e.id]?.opened?.5:0)-like(e),shuffle=l=>l.map(e=>[luck(e),e]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]);
 const fresh=()=>{const d=new Date(Date.now()-7*864e5),k=`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;return extra.filter(e=>e.added>k).sort((a,b)=>a.added<b.added?1:-1)};
 const link=(e,u,t,c='')=>`<a class="${c}" data-open="${esc(e.id)}" target="_blank" rel="noopener" href="${esc(u)}">${t}</a>`;
 const series=e=>/\/show\//.test(e.u);
 let dead={};
-const main=(e,c='btn play',short)=>{const app=prefs.app||(dead[e.id]?'Spotify':''),flip=app&&(app!==e.p||dead[e.id]);return flip?link(e,seek(e,app),PLAY+(short?'לשמוע':'ב־'+app),c):link(e,safe(e.u),PLAY+(short?'לשמוע':series(e)?'לסדרה ב־'+esc(e.p):e.p==='אתר הפודקאסט'?'לדף הפרק':'לשמוע ב־'+esc(e.p)),c)};
-const saveB=e=>`<button class="btn dim icon" data-save="${esc(e.id)}" aria-pressed="${!!marks[e.id]?.saved}">${marks[e.id]?.saved?'נשמר':'לשמור'}</button>`;
+const jump=(e,u)=>{const t=todo(e)&&marks[e.id]?.at;return t&&/^https:\/\/(open\.spotify\.com\/episode|www\.youtube\.com\/watch)/.test(u)?u+(u.includes('?')?'&':'?')+'t='+t*60:u};
+const main=(e,c='btn play',short)=>{const app=prefs.app||(dead[e.id]?'Spotify':''),flip=app&&(app!==e.p||dead[e.id]);return flip?link(e,seek(e,app),PLAY+(short?'לשמוע':'ב־'+app),c):link(e,jump(e,safe(e.u)),PLAY+(jump(e,safe(e.u))!==safe(e.u)?'להמשיך מדקה '+marks[e.id].at:short?'לשמוע':series(e)?'לסדרה ב־'+esc(e.p):e.p==='אתר הפודקאסט'?'לדף הפרק':'לשמוע ב־'+esc(e.p)),c)};
+const ICON={"save": "<path d=\"M6 3.500h12V21l-6-4.500L6 21z\"/>", "heard": "<path d=\"M4.500 12.500l5 5L19.500 7\"/>", "no": "<circle cx=\"12\" cy=\"12\" r=\"8.500\"/><path d=\"M6 6l12 12\"/>", "send": "<path d=\"M12 15V3.500M7.500 8 12 3.500 16.500 8M5 13v7.500h14V13\"/>"},svg=k=>`<svg viewBox="0 0 24 24" aria-hidden="true">${ICON[k]}</svg>`;
+const FEEL=[[2,'שינה לי משהו'],[1,'היה טוב'],[-1,'לא בשבילי']],feels=id=>`<div class="feel" role="group" aria-label="איך היה?">${FEEL.map(([v,t])=>`<button class="pill" data-feel="${v}" data-id="${esc(id)}" aria-pressed="${marks[id]?.feel===v}">${t}</button>`).join('')}</div>`;
+const dayOf=t=>new Date(t).toDateString()===new Date().toDateString()?'היום':'ב־'+new Date(t).toLocaleDateString('he-IL',{day:'numeric',month:'long'});
+// the other side of an episode: in a debate the voice that disagrees with it, elsewhere the same idea in another field
+const across=e=>{for(const d of D){const S=[d.j,...d.w].map(s=>s.e&&get(s.e)),i=S.findIndex(x=>x?.id===e.id);if(i<0)continue;const o=(i?[S[0],...S.slice(1)]:S.slice(1)).find(x=>x&&x.id!==e.id&&todo(x));if(o)return [o,d.q]}return null};
+function next(e){const a=all().map(fit).filter(x=>x.id!==e.id&&todo(x)),n=x=>x.m.filter(k=>e.m.includes(k)).length,s=across(e),other=s?s[0]:shuffle(a.filter(x=>x.c!==e.c&&n(x)))[0];
+  const same=shuffle(a.filter(x=>x!==other&&x.id!==other?.id&&n(x))).sort((x,y)=>n(y)-n(x))[0];return [same&&['להמשיך באותו כיוון',same],other&&[s?'הצד השני: '+s[1]:'אותו רעיון, מעולם אחר',other]].filter(Boolean)}
+const noteOf=e=>`<textarea id="n-one" data-n="${esc(e.id)}" aria-label="מה נשאר איתי מהפרק" placeholder="מה נשאר איתי מהפרק? זה נשמר רק אצלך." style="${heard(e)?'':'margin-top:22px;min-height:64px'}">${esc(notes[e.id]?.text)}</textarea>`;
+function me(e){ // the part of an episode's page that is his
+  const id=esc(e.id),m=marks[e.id]||{},h=heard(e),b=(k,on,t)=>`<button data-${k}="${id}"${on===null?'':` aria-pressed="${!!on}"`}><i>${svg(k)}</i>${t}</button>`;
+  return `<div class="icons">${b('save',m.saved,m.saved?'נשמר':'לשמור')}${b('heard',h,'שמעתי')}${b('no',off(e),'לא בשבילי')}${b('send',null,'לשלוח')}</div>`+
+  (h?`<div class="after"><p><b>שמעת ${dayOf(m.heard)}.</b> איך היה?</p>${feels(e.id)}${noteOf(e)}<h2>ומה עכשיו?</h2><div class="pair">${next(e).map(([t,x])=>`<div><span class="soft">${esc(t)}</span>${poster(x)}</div>`).join('')}</div></div>`
+  :off(e)?'<p class="after">הפרק לא יופיע לך יותר בהמלצות. לחיצה נוספת על ״לא בשבילי״ מחזירה אותו.</p>'
+  :m.opened&&e.min>10?`<div class="after"><label for="stop">${m.at?`עצרתי בדקה <b id="stopn">${m.at}</b>`:'עצרת באמצע? אפשר לסמן איפה. <b id="stopn"></b>'}</label><input type="range" id="stop" data-stop="${id}" min="0" max="${e.min}" step="1" value="${m.at||0}"></div>`:'')}
+const drawMe=id=>{const e=get(id);if(!e||view!=='one'||route!=='e-'+id)return;const f=document.activeElement?.closest?.('#me [aria-pressed]'),k=f&&Object.keys(f.dataset).map(x=>`[data-${x}="${CSS.escape(f.dataset[x])}"]`).join('');$('me').innerHTML=me(e);$('mynote').innerHTML=heard(e)?'':noteOf(e);if(k)$('me').querySelector(k)?.focus({preventScroll:true})};
+let tw=0,last=null;const say=(h,ms=9000)=>{const t=$('toast');clearTimeout(tw);t.innerHTML=h;t.hidden=!h;if(h)tw=setTimeout(()=>say(''),ms)};
 
 // home
 const STARS='tzezana kuzari zoroaster guide stoa mendel return hollywood musar alone rambam freud sharia ramban nt animals flow machines spinoza socrates marvel juniors rational narrative genesis'.split(' ');
 let homeKey='',auto=true,bi=0;
+const TIME=[[30,'חצי שעה'],[45,'45 דקות'],[60,'שעה'],[90,'שעה וחצי']],inTime=(e,t)=>e.min>t*.62&&e.min<=t+(t>60?6:2);
+function echo(){ // something he wrote more than a week ago comes back, another one every day
+  const l=Object.entries(notes).filter(([k,n])=>n?.text?.trim().length>11&&n.at<Date.now()-7*864e5&&(k.startsWith('d-')?D.some(d=>d.id===k.slice(2)):get(k)));if(!l.length)return '';
+  const [k,n]=l[Math.floor(seed(new Date().toDateString())()*l.length)],d=k.startsWith('d-')&&D.find(x=>x.id===k.slice(2)),g=Math.floor((Date.now()-n.at)/864e5),x=n.text.trim();
+  return `<a class="echo" href="#${d?k:'e-'+esc(k)}"><span class="soft">כתבת לפני ${g} ימים. זה עדיין נכון לך?</span><p>${esc(x.length>170?x.slice(0,165).replace(/\s+\S*$/,'')+'…':x)}</p><span class="soft">${esc(d?d.q:get(k).t)}</span></a>`}
 const strip=(t,l,to,big)=>l.length?`<div class="rowh"><h2>${t}</h2>${to?`<a href="#${to}">הכול</a>`:''}</div><div class="strip${big?' big':''}">${l.slice(0,16).map(poster).join('')}</div>`:'';
 const tile=(k,t,to)=>`<a class="tile" href="#${to}" style="${tone(LIDS[k])}">${img(LIDS[k])}<b>${t}</b></a>`;
 const duo=(d,w=0)=>`<a class="duo" href="#d-${d.id}">${halves(d,d.w[w])}<b>${d.q}</b></a>`;
 const halves=(d,w)=>`<span class="half r">${img(FACE[d.id])}</span><span class="half l">${img(WORLD[w.n])}</span>`;
 function drawHome(){
-  const a=all().map(fit),key=a.length+'/'+Object.keys(marks).filter(k=>marks[k].saved).join()+(prefs.app||'')+document.body.className;
+  const a=all().map(fit),key=a.length+'/'+JSON.stringify(Object.entries(marks).map(([k,m])=>[k,!!m.opened,m.saved,m.heard,m.feel,m.at]))+(prefs.app||'')+document.body.className;
   if(key===homeKey)return;homeKey=key;
-  if(!$('bill').children.length||$('bill').dataset.t!==document.body.className){$('bill').dataset.t=document.body.className;
-    const s=shuffle(STARS.map(get)).slice(0,5);
+  const gone=[...$('bill').querySelectorAll('[data-e]')].some(x=>{const e=get(x.dataset.e);return !e||!todo(e)});
+  if(!$('bill').children.length||gone||$('bill').dataset.t!==document.body.className){$('bill').dataset.t=document.body.className;if(gone)bi=0;
+    let s=shuffle(STARS.map(get).filter(e=>e&&todo(e))).slice(0,5);if(s.length<5)s=[...s,...shuffle(a.filter(e=>todo(e)&&!s.includes(e))).slice(0,5-s.length)];if(!s.length)s=shuffle(a).slice(0,5);
     $('bill').innerHTML=s.map((e,i)=>`<article class="slide${i===bi?' on':''}" style="${tone(art(e))}" aria-label="${esc(e.t)}"><div class="pic">${img(art(e),i)}</div><div class="grain"></div><div class="copy">${title(e,86)}<p class="line">${esc(e.why)}</p><div class="acts">${main(e,'btn',1)}<a class="btn dim" href="#e-${e.id}" data-e="${e.id}">פרטים</a></div></div></article>`).join('');
     $('bars').innerHTML=s.map((e,i)=>`<button data-b="${i}" aria-label="המלצה ${i+1}"${i===bi?' aria-current="true"':''}><i></i></button>`).join('')}
-  const by=c=>shuffle(a.filter(e=>e.c===c)),saved=a.filter(e=>marks[e.id]?.saved);
-  $('rows').innerHTML=strip('מחכים לך',saved,'saved')+strip('חדשים במאגר',fresh(),'new')+strip('אולי זה',shuffle(a).slice(0,10),'',1)+
+  const l=a.filter(todo),by=c=>shuffle(l.filter(e=>e.c===c)),now=Date.now(),on=l.filter(e=>marks[e.id]?.opened>now-21*864e5).sort((x,y)=>marks[y.id].opened-marks[x.id].opened).slice(0,8);
+  const love=shuffle(a.filter(e=>marks[e.id]?.feel===2))[0],near2=love?shuffle(l.filter(e=>e.m.some(k=>love.m.includes(k)))).sort((x,y)=>y.m.filter(k=>love.m.includes(k)).length-x.m.filter(k=>love.m.includes(k)).length):[];
+  const other=[...new Map(a.filter(heard).map(across).filter(Boolean).map(x=>[x[0].id,x[0]])).values()];
+  $('rows').innerHTML=(on.length?`<div class="rowh"><h2>להמשיך לשמוע</h2></div><div class="strip">${on.map(e=>`<div class="card">${poster(e)}<button class="pill" data-heard="${esc(e.id)}">שמעתי</button></div>`).join('')}</div>`:'')+
+    `<div class="rowh"><h2>כמה זמן יש לך?</h2></div><div class="strip">${TIME.map(([k,t])=>`<a class="pill" style="display:inline-flex;align-items:center;text-decoration:none" href="#t-${k}">${t}</a>`).join('')}<button class="pill" data-pick="1">תבחר לי</button></div>`+
+    strip('מחכים לך',l.filter(e=>marks[e.id]?.saved),'saved')+strip('חדשים במאגר',fresh().filter(todo),'new')+(near2.length>2?strip(`כי ״${esc(love.t.split(/[:|?]/)[0].trim())}״ שינה לך משהו`,near2):'')+strip('הצד השני של מה ששמעת',other)+strip('אולי זה',shuffle(l).slice(0,10),'',1)+echo()+
     `<div class="rowh"><h2>לפי רעיון</h2></div><div class="strip">${IK.map(k=>tile(k,IDEA[k][0],'i-'+k)).join('')}</div>`+
-    strip('קצרים, עד 45 דקות',shuffle(a.filter(e=>e.min>0&&e.min<=45)),'short')+strip('היהדות והשאלות הגדולות',by('m'),'c-m')+
+    strip('קצרים, עד 45 דקות',shuffle(l.filter(e=>e.min>0&&e.min<=45)),'short')+strip('היהדות והשאלות הגדולות',by('m'),'c-m')+
     `<div class="rowh"><h2>זה מול זה</h2><a href="#debates">הכול</a></div><div class="strip">${D.map((d,i)=>duo(d,i%d.w.length)).join('')}</div>`+
-    strip('מכונות ובני אדם',by('t'),'c-t')+strip('מלכים, מסעות ותרבויות',by('h'),'c-h')+strip('לא ציפית לזה',by('s'),'c-s')+strip('ארוכים, לנסיעה טובה',shuffle(a.filter(e=>e.min>75)),'long');
+    strip('מכונות ובני אדם',by('t'),'c-t')+strip('מלכים, מסעות ותרבויות',by('h'),'c-h')+strip('לא ציפית לזה',by('s'),'c-s')+strip('ארוכים, לנסיעה טובה',shuffle(l.filter(e=>e.min>75)),'long');
 }
 const bill=$('bill'),turn=i=>bill.scrollTo({left:-i*bill.clientWidth,behavior:'smooth'});
 bill.addEventListener('scroll',()=>{const i=Math.round(Math.abs(bill.scrollLeft)/bill.clientWidth);if(i===bi||!bill.clientWidth)return;bi=i;[...bill.children].forEach((s,j)=>s.classList.toggle('on',j===i));[...$('bars').children].forEach((b,j)=>j===i?b.setAttribute('aria-current','true'):b.removeAttribute('aria-current'))},{passive:true});
@@ -740,20 +786,21 @@ if(!still){const c=$('dust'),x=c.getContext('2d');let P=[],w=0,h=0;const size=()
 
 // one episode
 function drawOne(id){
-  const e=get(id);if(!e)return false;fit(e);const n=art(e),sim=shuffle(all().map(fit).filter(x=>x.id!==id&&x.m.some(k=>e.m.includes(k)))).sort((a,b)=>b.m.filter(k=>e.m.includes(k)).length-a.m.filter(k=>e.m.includes(k)).length);
+  const e=get(id);if(!e)return false;fit(e);const n=art(e),sim=shuffle(all().map(fit).filter(x=>x.id!==id&&todo(x)&&x.m.some(k=>e.m.includes(k)))).sort((a,b)=>b.m.filter(k=>e.m.includes(k)).length-a.m.filter(k=>e.m.includes(k)).length);
   $('v-one').innerHTML=`<div class="hero on" style="${tone(n)}"><div class="pic" id="pic">${img(n,0)}</div><div class="grain"></div><div class="cap">${title(e,86)}</div></div>
   <div class="body"><h1 style="position:absolute;clip-path:inset(50%)">${esc(e.t)}</h1><p class="facts"><b>${esc(e.show)}</b>${e.g?`<span>${esc(e.g)}</span>`:''}${e.min?`<span>${time(e.min)}</span>`:''}</p>
-  <div class="acts">${main(e)}${saveB(e)}</div>${dead[e.id]?'<p class="soft small" style="margin-top:12px">הקישור הישיר הפסיק לעבוד. הכפתור מחפש את הפרק בשמו.</p>':''}<p class="lead">${esc(e.why)}</p>${e.life?`<div class="can"><b>מה זה יכול לשנות</b><p>${esc(e.life)}</p></div>`:''}${e.note?`<p class="soft small" style="margin-top:14px">${esc(e.note)}</p>`:''}
+  <div class="acts" id="play">${main(e)}</div>${dead[e.id]?'<p class="soft small" style="margin-top:12px">הקישור הישיר הפסיק לעבוד. הכפתור מחפש את הפרק בשמו.</p>':''}<div id="me">${me(e)}</div><p class="lead">${esc(e.why)}</p>${e.life?`<div class="can"><b>מה זה יכול לשנות</b><p>${esc(e.life)}</p></div>`:''}${e.note?`<p class="soft small" style="margin-top:14px">${esc(e.note)}</p>`:''}
   <div class="also">${e.m.map(k=>`<a class="pill" href="#i-${k}">עוד על ${IDEA[k][0]}</a>`).join('')}${['Spotify','YouTube'].filter(a=>a!==e.p||(prefs.app&&prefs.app!==e.p)).map(a=>a===e.p?link(e,safe(e.u),a,'pill'):link(e,seek(e,a),'לחפש ב־'+a,'pill')).join('')}</div>
-  <textarea id="n-one" data-n="${esc(e.id)}" aria-label="מה נשאר איתי מהפרק" placeholder="מה נשאר איתי מהפרק? זה נשמר רק אצלך." style="margin-top:22px;min-height:64px">${esc(notes[e.id]?.text)}</textarea>
+  <div id="mynote">${heard(e)?'':noteOf(e)}</div>
   <p class="art">בפוסטר: ${esc(ART[n][2])}</p></div>${strip('עוד בכיוון הזה',sim.slice(0,12),'i-'+e.m[0])}`;return true}
 addEventListener('scroll',()=>{if(view==='one'){const p=$('pic')?.firstChild,y=Math.min(700,scrollY);if(p)p.style.transform=`translateY(${y*.34}px) scale(${1+y*.0003})`}},{passive:true});
 
 // a list: an idea, a circle, a length
 function drawList(h){
-  const k=h.slice(2),a=all().map(fit),T={short:['קצרים','עד 45 דקות',a.filter(e=>e.min>0&&e.min<=45)],long:['ארוכים','מעל שעה ורבע',a.filter(e=>e.min>75)],new:['חדשים','נוספו למאגר השבוע',fresh()],saved:['מחכים לך','',a.filter(e=>marks[e.id]?.saved)]}[h];
+  const k=h.slice(2),every=all().map(fit),a=every.filter(e=>!off(e)),T={short:['קצרים','עד 45 דקות',a.filter(e=>e.min>0&&e.min<=45)],long:['ארוכים','מעל שעה ורבע',a.filter(e=>e.min>75)],new:['חדשים','נוספו למאגר השבוע',fresh()],saved:['מחכים לך','',a.filter(e=>marks[e.id]?.saved&&!heard(e))],heard:['שמעתי','',every.filter(heard).sort((x,y)=>marks[y.id].heard-marks[x.id].heard)],loved:['שינו לי משהו','',a.filter(e=>marks[e.id]?.feel===2)],off:['לא בשבילי','כדי להחזיר פרק, נכנסים אליו ולוחצים שוב על ״לא בשבילי״',every.filter(off)]}[h];
   let t,s,l,lid=h;
-  if(T)[t,s,l]=T;else if(h[0]==='i'&&IDEA[k]){t=IDEA[k][0];l=shuffle(a.filter(e=>e.m.includes(k)||hit(e,t)>3)).sort((x,y)=>y.m.includes(k)-x.m.includes(k));lid=k}else if(h[0]==='c'&&CIRC[k]){t=CIRC[k];l=shuffle(a.filter(e=>e.c===k));lid=k}else return false;
+  if(T)[t,s,l]=T;else if(h[0]==='i'&&IDEA[k]){t=IDEA[k][0];l=shuffle(a.filter(e=>e.m.includes(k)||hit(e,t)>3)).sort((x,y)=>y.m.includes(k)-x.m.includes(k));lid=k}else if(h[0]==='c'&&CIRC[k]){t=CIRC[k];l=shuffle(a.filter(e=>e.c===k));lid=k}else if(h[0]==='t'&&TIME.some(x=>x[0]===+k)){t=TIME.find(x=>x[0]===+k)[1];l=shuffle(a.filter(e=>todo(e)&&inTime(e,+k)));lid=+k<60?'short':'long'}else return false;
+  if(!['heard','loved','off'].includes(h)){l=[...l.filter(todo),...l.filter(heard)];const n=l.filter(heard).length;if(n)s=[s,n===1?'שמעת אחד':'שמעת '+n].filter(Boolean).join(', ')}
   s=[l.length===1?'פרק אחד':l.length?l.length+' פרקים':'אין כאן פרקים כרגע',s].filter(Boolean).join(', ');
   const duel=D.filter(d=>h[0]==='i'&&(d.id===k||({pray:'pray',body:'body',great:'great',truth:'truth',nature:'nature',repair:'repair',evil:'evil',heart:'anger',meaning:'world'})[k]===d.id));
   $('v-list').innerHTML=`<div class="lid" style="${tone(LIDS[lid])}">${img(LIDS[lid],0)}<h1 class="${t.length>7?'long':''}">${t}</h1></div><p class="sum">${s}</p><div class="grid">${l.map(poster).join('')}</div>${duel.length?`<div class="rowh"><h2>המחלוקת</h2></div><div class="strip">${duel.map(d=>duo(d)).join('')}</div>`:''}`;return true}
@@ -772,10 +819,10 @@ function drawDuel(id){
   <div class="rowh"><h2>עוד מחלוקות</h2></div><div class="strip">${D.filter(x=>x!==d).map(x=>duo(x)).join('')}</div>`;return true}
 
 // find
-const topic=()=>[q.trim(),circ&&CIRC[circ]].filter(Boolean).join(', ');let many=24;
+const topic=()=>[q.trim(),circ&&CIRC[circ]].filter(Boolean).join(', ');let many=24,un=false;
 function drawFind(){
-  $('filt').innerHTML=LEN.map(([k,n])=>`<button class="pill" data-l="${k}" aria-pressed="${k===len}">${n}</button>`).join('')+Object.entries(CIRC).map(([k,n])=>`<button class="pill" data-c="${k}" aria-pressed="${k===circ}">${n}</button>`).join('');
-  const has=words(q).length>0,any=has||circ||len,pool=all().map(fit).filter(e=>(!circ||e.c===circ)&&okLen(e));
+  $('filt').innerHTML=`<button class="pill" data-un="1" aria-pressed="${un}">עוד לא שמעתי</button>`+LEN.map(([k,n])=>`<button class="pill" data-l="${k}" aria-pressed="${k===len}">${n}</button>`).join('')+Object.entries(CIRC).map(([k,n])=>`<button class="pill" data-c="${k}" aria-pressed="${k===circ}">${n}</button>`).join('');
+  const has=words(q).length>0,any=has||circ||len||un,pool=all().map(fit).filter(e=>(!circ||e.c===circ)&&okLen(e)&&(!un||!heard(e))&&(has||!off(e)));
   let res=has?pool.map(e=>find(e,q)).filter(Boolean):shuffle(pool).map(e=>({e,sum:0}));if(has&&!res.length)res=pool.map(e=>find(e,q,true)).filter(Boolean);if(has)res.sort((a,b)=>b.sum-a.sum);
   const n=res.length;$('count').textContent=!any?'או לבחור רעיון':!n?'אין עדיין פרק כזה במאגר.':n===1?'פרק אחד':n+' פרקים';
   $('found').innerHTML=any?res.slice(0,many).map(r=>poster(r.e)).join(''):IK.map(k=>tile(k,IDEA[k][0],'i-'+k)).join('');
@@ -814,10 +861,15 @@ $('mean').addEventListener('click',()=>ask('mean'));$('web').addEventListener('c
 
 // mine
 function drawMine(){
-  const s=all().filter(e=>marks[e.id]?.saved),o=all().filter(e=>marks[e.id]?.opened).sort((a,b)=>marks[b.id].opened-marks[a.id].opened).slice(0,20),b=Object.entries(notes).filter(([k,n])=>n?.text?.trim()).sort((a,b)=>b[1].at-a[1].at);
-  $('mine').innerHTML=`<div class="rowh" style="padding-top:8px"><h2>לשמוע</h2></div>${s.length?`<div class="grid">${s.map(poster).join('')}</div>`:'<p class="soft" style="padding-inline:var(--pad)">פרק שתלחץ בו ״לשמור״ יחכה לך כאן.</p>'}
-  <div class="rowh"><h2>המחברת</h2></div><div style="padding-inline:var(--pad)">${b.length?b.map(([k,n])=>{const d=k.startsWith('d-')&&D.find(x=>x.id===k.slice(2)),e=!d&&get(k);return `<div class="said">${d?`<a class="tile" href="#d-${d.id}" style="aspect-ratio:2/3;${tone(FACE[d.id])}">${img(FACE[d.id])}</a>`:e?poster(e):'<span></span>'}<div><b>${esc(d?d.q:e?e.t:'פרק')}</b><p style="white-space:pre-wrap;overflow-wrap:anywhere;margin-top:4px">${esc(n.text)}</p></div></div>`}).join(''):'<p class="soft">מה שתכתוב על פרקים ובמחלוקות ייאסף כאן.</p>'}</div>
-  ${o.length?strip('פתחת לאחרונה',o):''}
+  const a=all().map(fit),s=a.filter(e=>marks[e.id]?.saved&&todo(e)),o=a.filter(e=>marks[e.id]?.opened&&todo(e)).sort((x,y)=>marks[y.id].opened-marks[x.id].opened),H=a.filter(heard).sort((x,y)=>marks[y.id].heard-marks[x.id].heard),L=a.filter(e=>marks[e.id]?.feel===2),X=a.filter(off),b=Object.entries(notes).filter(([k,n])=>n?.text?.trim()).sort((a,b)=>b[1].at-a[1].at);
+  const mins=H.reduce((n,e)=>n+(e.min||0),0),hours=Math.round(mins/60),cnt=k=>H.filter(e=>e.m.includes(k)).length;
+  $('mine').innerHTML=(H.length?`<p class="stat">שמעת ${H.length===1?'פרק אחד':H.length+' פרקים'}${mins?', '+(mins<90?mins+' דקות':hours+' שעות'):''}.</p>`:'')+
+  `<div class="rowh" style="padding-top:${H.length?26:8}px"><h2>לשמוע</h2></div>${s.length?`<div class="grid">${s.map(poster).join('')}</div>`:'<p class="soft" style="padding-inline:var(--pad)">פרק שתלחץ בו ״לשמור״ יחכה לך כאן.</p>'}`+
+  (o.length?strip('התחלת ולא סימנת ששמעת',o):'')+
+  (H.length?strip('שמעתי',H,'heard'):'<div class="rowh"><h2>שמעתי</h2></div><p class="soft" style="padding-inline:var(--pad)">פרק שתסמן בו ״שמעתי״ יעבור לכאן, ולא יופיע יותר בהמלצות.</p>')+strip('שינו לי משהו',L,'loved')+
+  (H.length?`<div class="rowh" style="padding-bottom:0"><h2>המפה שלי</h2></div><p class="soft" style="padding-inline:var(--pad)">כמה פרקים שמעת בכל רעיון.</p><div class="ideas">${IK.map(k=>{const n=cnt(k);return `<a href="#i-${k}" data-v="${n>3?3:n>1?2:n}">${IDEA[k][0]}<small>${n||'עוד לא'}</small></a>`}).join('')}</div>`:'')+
+  `<div class="rowh"><h2>המחברת</h2></div><div style="padding-inline:var(--pad)">${b.length?b.map(([k,n])=>{const d=k.startsWith('d-')&&D.find(x=>x.id===k.slice(2)),e=!d&&get(k);return `<div class="said">${d?`<a class="tile" href="#d-${d.id}" style="aspect-ratio:2/3;${tone(FACE[d.id])}">${img(FACE[d.id])}</a>`:e?poster(e):'<span></span>'}<div><b>${esc(d?d.q:e?e.t:'פרק')}</b><p style="white-space:pre-wrap;overflow-wrap:anywhere;margin-top:4px">${esc(n.text)}</p></div></div>`}).join(''):'<p class="soft">מה שתכתוב על פרקים ובמחלוקות ייאסף כאן.</p>'}</div>
+  ${H.length+X.length?`<div class="rowh"><h2>פרקים חדשים לפי הטעם שלך</h2></div><div style="padding-inline:var(--pad)"><p class="soft">ההמלצות כאן כבר לומדות מהסימונים. כדי שגם הפרקים החדשים ייבחרו לפיהם, אפשר להעתיק סיכום ולהדביק אותו בשיחה עם Claude.</p><div class="acts" style="margin-top:12px"><button class="btn dim" data-tell="1">להעתיק סיכום</button>${X.length?`<a class="btn dim" href="#off">מה שהסתרתי (${X.length})</a>`:''}</div></div>`:''}
   <div class="rowh"><h2>איפה לפתוח פרקים</h2></div><div class="strip" id="app">${[['','הקישור הישיר'],['Spotify','Spotify'],['YouTube','YouTube']].map(([k,n])=>`<button class="pill" data-app="${k}" aria-pressed="${(prefs.app||'')===k}">${n}</button>`).join('')}</div>
   <div class="rowh"><h2>גיבוי</h2></div><div style="padding-inline:var(--pad)"><p class="soft">מה ששמרת וכתבת נמצא רק בטלפון הזה. קובץ גיבוי שומר עליו גם אם הטלפון יימחק.</p><div class="acts" style="margin-top:12px"><button class="btn dim" id="save-file">להוריד גיבוי</button><label class="btn dim" for="load-file" style="cursor:pointer">לשחזר מגיבוי</label><input type="file" id="load-file" accept=".json,application/json" style="position:absolute;opacity:0;width:1px;height:1px;padding:0"></div><p id="file-note" aria-live="polite" style="margin-top:10px"></p></div>`}
 
@@ -827,7 +879,7 @@ let route='',moves=0;const at={},sides={};
 function show(h,back){
   h=({today:'home',map:'find',search:'find',saved0:'mine'})[h]||h||'home';
   if(route){at[route]=scrollY;if(view==='home')sides.home=[...$('rows').querySelectorAll('.strip')].map(s=>s.scrollLeft)}
-  let v=h.startsWith('e-')?drawOne(h.slice(2))&&'one':h.startsWith('d-')?drawDuel(h.slice(2))&&'duel':/^[ic]-/.test(h)||['short','long','new','saved'].includes(h)?drawList(h)&&'list':VIEWS.includes(h)&&!['one','list','duel'].includes(h)?h:'';
+  let v=h.startsWith('e-')?drawOne(h.slice(2))&&'one':h.startsWith('d-')?drawDuel(h.slice(2))&&'duel':/^[ict]-/.test(h)||['short','long','new','saved','heard','loved','off'].includes(h)?drawList(h)&&'list':VIEWS.includes(h)&&!['one','list','duel'].includes(h)?h:'';
   if(!v){v='home';h='home'}view=v;route=h;
   for(const k of VIEWS)$('v-'+k).hidden=k!==v;if({home:1,find:1,debates:1,mine:1}[v])({home:drawHome,find:drawFind,debates:drawDebates,mine:drawMine})[v]();
   $('back').hidden=!TAB[v];for(const a of document.querySelectorAll('nav a'))a.hash==='#'+(TAB[v]||v)?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current');
@@ -839,6 +891,8 @@ function go(h,el){
   if(!document.startViewTransition||still||h==='find')return run();
   if(from)from.style.viewTransitionName='poster';const v=document.startViewTransition(()=>{if(from)from.style.viewTransitionName='';run();if(from&&$('pic'))$('pic').style.viewTransitionName='poster'});
   v.finished.finally(()=>{if($('pic'))$('pic').style.viewTransitionName=''}).catch(()=>{})}
+// redraw without moving what he looks at
+const still0=f=>{const n=s=>s.previousElementSibling?.querySelector('h2')?.textContent,x=new Map([...document.querySelectorAll('#rows .strip')].map(s=>[n(s),s.scrollLeft]));f();for(const s of document.querySelectorAll('#rows .strip'))s.scrollLeft=x.get(n(s))||0};
 const typing=()=>document.activeElement?.tagName==='TEXTAREA';
 const refresh=()=>{if(view==='home'||view==='find'||(view==='mine'&&!typing()))({home:drawHome,find:drawFind,mine:drawMine})[view]()};
 for(const n of ['popstate','hashchange'])addEventListener(n,()=>{const h=location.hash.slice(1)||'home';if(h!==route)show(h,true)});
@@ -846,9 +900,19 @@ $('back').addEventListener('click',()=>{if(moves>0){moves--;history.back()}else 
 const keepAt=(id,f)=>{const x=$(id).scrollLeft,i=[...$(id).children].indexOf(document.activeElement);f();$(id).scrollLeft=x;$(id).children[i]?.focus({preventScroll:true})};
 document.addEventListener('click',ev=>{
   const l=ev.target.closest('a[href^="#"]');if(l&&!ev.metaKey&&!ev.ctrlKey){ev.preventDefault();go(l.hash.slice(1),l);return}
-  const b=ev.target.closest('[data-open],[data-save],[data-w],[data-c],[data-l],[data-b],[data-many],[data-app],[data-add]');if(!b)return;const s=b.dataset;
-  if(s.open)mark(s.open,{opened:Date.now()});
-  else if(s.save){const on=!marks[s.save]?.saved;mark(s.save,{saved:on});b.textContent=on?'נשמר':'לשמור';b.setAttribute('aria-pressed',on)}
+  const b=ev.target.closest('[data-open],[data-save],[data-heard],[data-no],[data-send],[data-feel],[data-undo],[data-pick],[data-tell],[data-un],[data-w],[data-c],[data-l],[data-b],[data-many],[data-app],[data-add]');if(!b)return;const s=b.dataset;
+  if(s.open){mark(s.open,{opened:Date.now()});setTimeout(()=>drawMe(s.open),700)}
+  else if(s.save){mark(s.save,{saved:!marks[s.save]?.saved});drawMe(s.save)}
+  else if(s.heard){const id=s.heard,on=!marks[id]?.heard;last=[id,marks[id]];mark(id,on?{heard:Date.now(),saved:false}:{heard:0,feel:marks[id]?.feel===-1?-1:0});if(view==='one'){drawMe(id);$('play').innerHTML=main(get(id))}else{still0(refresh);say(`<div class="top"><b>סימנתי ששמעת. איך היה?</b><button class="undo" data-undo="1">לבטל</button></div>${feels(id)}`)}}
+  else if(s.no){mark(s.no,{feel:marks[s.no]?.feel===-1?0:-1});drawMe(s.no);$('play').innerHTML=main(get(s.no))}
+  else if(s.feel){const v=+s.feel,id=s.id;mark(id,{feel:marks[id]?.feel===v?0:v});if(b.closest('#toast')){still0(refresh);say(`<b>${v===2?'נשמר. אחפש לך עוד בכיוון הזה.':v===1?'נשמר.':'נשמר. יהיו פחות פרקים כאלה.'}</b>`,3000)}else drawMe(id)}
+  else if(s.undo){const [id,m]=last;taste0=null;mark(id,{heard:0,feel:0,saved:false,...m});still0(refresh);say('')}
+  else if(s.pick){salt=String(Math.random());const e=shuffle(all().filter(x=>todo(x)&&x.id!==s.was))[0];if(e)go('e-'+e.id)}
+  else if(s.un){un=!un;many=24;keepAt('filt',drawFind)}
+  else if(s.send){const e=get(s.send),u=safe(e.u),copy=()=>navigator.clipboard.writeText(e.t+'\n'+e.show+'\n'+u).then(()=>say('<b>הקישור הועתק. אפשר להדביק אותו בהודעה.</b>',4000),()=>say('<b>לא הצלחתי להעתיק את הקישור.</b>',4000));
+    if(navigator.share)navigator.share({title:e.t,text:e.t+', '+e.show,url:u}).catch(x=>{if(x?.name!=='AbortError')copy()});else copy()}
+  else if(s.tell){const g=(t,f)=>{const l=all().filter(f);return l.length?t+':\n'+l.map(e=>`- ${e.t} (${e.show})`).join('\n'):''};
+    navigator.clipboard.writeText(['הטעם שלי בנבחרת הפרקים. תשתמש בזה כדי לבחור לי פרקים חדשים.',g('שינו לי משהו',e=>marks[e.id]?.feel===2),g('היו טובים',e=>marks[e.id]?.feel===1),g('שמעתי, בלי דירוג',e=>heard(e)&&!marks[e.id].feel),g('לא בשבילי',off)].filter(Boolean).join('\n\n')).then(()=>say('<b>הסיכום הועתק. עכשיו להדביק אותו בשיחה עם Claude.</b>',5000),()=>say('<b>לא הצלחתי להעתיק.</b>',4000))}
   else if('w' in s){wi=+s.w;const y=scrollY,x=$('worlds').scrollLeft;drawDuel(D[di].id);$('worlds').scrollLeft=x;$('worlds').children[wi].focus({preventScroll:true});scrollTo(0,y)}
   else if('c' in s){circ=circ===s.c?'':s.c;many=24;keepAt('filt',drawFind)}
   else if('l' in s){len=len===s.l?'':s.l;many=24;keepAt('filt',drawFind)}
@@ -857,7 +921,9 @@ document.addEventListener('click',ev=>{
   else if('app' in s){prefs={...prefs,app:s.app};keep('nivheret-prefs',prefs);put('prefs/me',{...prefs});keepAt('app',drawMine)}
   else if('add' in s){const {id,ok,i,m,...e}=got[+s.add];const n=new Date(),row={...e,added:`${n.getFullYear()}-${String(n.getMonth()+1).padStart(2,'0')}-${String(n.getDate()).padStart(2,'0')}`};extra=[...extra.filter(x=>x.id!==id),{...row,id}];put('episodes/'+id,row);mark(id,{saved:true});b.outerHTML='<b>נוסף ונשמר ב״שלי״</b>'}
 });
-document.addEventListener('input',ev=>{const n=ev.target.dataset?.n;if(n)jot(n,ev.target.value)});
+document.addEventListener('input',ev=>{const n=ev.target.dataset?.n;if(n)jot(n,ev.target.value);if(ev.target.id==='stop')ev.target.previousElementSibling.innerHTML=`עצרתי בדקה <b id="stopn">${+ev.target.value}</b>`});
+document.addEventListener('change',ev=>{const id=ev.target.dataset?.stop;if(id){mark(id,{at:+ev.target.value});$('play').innerHTML=main(get(id))}});
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&view==='home')still0(refresh)});
 $('q').addEventListener('input',()=>{q=$('q').value;many=24;drawFind()});
 const boot=d=>{if(d&&d.route){di=d.di||0;wi=d.wi||0;circ=d.circ||'';len=d.len||'';q=d.q||'';$('q').value=q}show(location.hash.slice(1)||d?.route||'home')};
 {const c=document.createElement('canvas');c.width=c.height=128;const x=c.getContext('2d'),d=x.createImageData(128,128);for(let i=0;i<d.data.length;i+=4){d.data[i]=d.data[i+1]=d.data[i+2]=Math.random()*255;d.data[i+3]=70}x.putImageData(d,0,0);const s=document.createElement('style');s.textContent=`.grain{background-image:url(${c.toDataURL()})}`;document.head.append(s)}

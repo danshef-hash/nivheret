@@ -21,6 +21,9 @@ for c,k in (('m',7),('h',4),('t',3),('s',5)):
     T=[s for s in S if s[0]==c];A=[s for s in T if not have(s[1])];B=[s for s in T if have(s[1])]
     for G,m in ((A,k-1),(B,1)):
         for j in range(min(m,len(G))):s=G[(day*m+j)%len(G)];print(' | '.join(s),'|',have(s[1]))
+# his taste, as far as it is known
+print('\nHIS TASTE. In the database collection marks: opened = time he pressed play, saved = keeps it for later, heard = time he finished it, feel = 2 changed something for him, 1 good, -1 not for him, at = the minute where he stopped. From his own summaries:')
+print(''.join(l for l in open(root+'/tools/taste.txt',encoding='utf-8') if l[0]!='#').strip() or '(nothing yet)')
 # free paintings; words after the command (python3 tools/shows.py sea night) show only those that match
 P=[l.rstrip('\n').split(' | ',1) for l in open(root+'/tools/paintings.txt',encoding='utf-8') if ' | ' in l and l[0]!='#']
 used={e['img']:e['added'] for e in L};same=lambda n:re.sub(r'^(p\d+)[bcd]$',r'\1',n);recent={same(e['img']) for e in L[-60:]}
