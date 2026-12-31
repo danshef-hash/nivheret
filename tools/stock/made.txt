@@ -1,0 +1,742 @@
+# poster | cover it comes from | painting | painter | x,y,zoom of the part that was taken
+p0 | a-a-milne_the-house-at-pooh-corner | The Old Footbridge Over the River Cole at Yardley | Frederick Henry Henshaw | 5
+p1 | a-a-milne_the-red-house-mystery | The Canal at ’s-Graveland | Pieter Gerardus van Os | 6
+p2 | a-a-milne_when-we-were-very-young | The Infant Samuel | James Sant | 5,3
+p3 | a-a-milne_winnie-the-pooh | Long Island Farmhouses | William Sidney Mount | 3
+p4 | a-e-w-mason_the-four-feathers | Arab Mendicant in Meditation | Charles Camino | 5,6
+p6 | aesop_fables_v-s-vernon-jones | The Fox Visiting the Heron | Frans Snyders | 4
+p7 | agatha-christie_partners-in-crime | In Safe Arms | W. H. D. Koerner | 5,3
+p8 | agatha-christie_poirot-investigates | The Letter | Julian Alden Weir | 5,3
+p9 | agatha-christie_the-big-four | Shakinpelaajat (Chess Players) | Peter Alfred Schou | 3
+p10 | agatha-christie_the-man-in-the-brown-suit | Victor Hugo descendant de son cabinet de travail à Hauteville House | Georges-Victor Hugo | 5,5
+p11 | agatha-christie_the-murder-of-roger-ackroyd | Portrait of Alderman Charles Gabriel Beale | Walter William Ouless | 5,3
+p12 | agatha-christie_the-murder-on-the-links | The Brioche | Édouard Manet | 5
+p13 | agatha-christie_the-mystery-of-the-blue-train | Ausfahrender Zug | Hermann Pleuer | 6
+p14 | agatha-christie_the-seven-dials-mystery | An Interior | William Benjamin Chamberlin | 5,4
+p15 | aldous-huxley_antic-hay | James Vibert, Sculptor | Ferdinand Hodler | 5,3
+p16 | aldous-huxley_those-barren-leaves | The Grand Staircase of the Villa d’Este at Tivoli | Jean-Honoré Fragonard | 3
+p18 | alexander-hamilton_john-jay_james-madison_the-federalist-papers | Scene at the Signing of the Constitution of the United States | Howard Chandler Christy | 7
+p19 | alexandre-dumas_the-black-tulip_p-f-collier-and-son | Floral Still Life | Hans Bollongier | 5,4
+p20 | alexandre-dumas_the-three-musketeers_william-robson | The Night Watch | Rembrandt Harmenszoon van Rijn | 5
+p20b | alexandre-dumas_the-three-musketeers_william-robson | The Night Watch | Rembrandt Harmenszoon van Rijn | 3,5,1.4
+p21 | alfred-lord-tennyson_idylls-of-the-king | God-Speed | Edmund Blair Leighton | 6,4
+p22 | algis-budrys_short-fiction | The Strengths of a Street | Umberto Boccioni | 5,5
+p24 | anatole-france_penguin-island_a-w-evans | Dominicans in Feathers | Henry Stacy-Marks | 6
+p25 | andre-gide_the-counterfeiters_dorothy-bussy | Tour Eiffel | Robert Delaunay | 5,5
+p27 | ann-radcliffe_a-sicilian-romance | Evening: Landscape with an Aqueduct | Théodore Géricault | 6
+p28 | ann-radcliffe_the-italian | Marguerite in Prison | Johann Grund | 5,3
+p29 | anna-katharine-green_lost-mans-lane | Twilight After the Rain | Norwood MacGilvary | 5,5
+p30 | anna-katharine-green_that-affair-next-door | Madison Square in the Afternoon | Paul Cornoyer | 3
+p31 | anna-katharine-green_the-leavenworth-case | Still Life of Newspaper, Pipe, Decanter and Jar | Claude Pratt | 4,4
+p32 | anna-sewell_black-beauty | Adriaan van der Hoop’s Trotter “De Vlugge” (The Fast One) in a Meadow | Anthony Oberman | 4
+p33 | anne-bronte_agnes-grey | Against the Sky | Robert Lewis Reid | 5,3
+p34 | anne-bronte_the-tenant-of-wildfell-hall | Widow of a Painter | Kate Bisschop-Swift | 5,4
+p36 | anthony-berkeley_the-layton-court-mystery | Landscape with a Bull , by An Unknown Artist | An Unknown Artist | 5
+p37 | anthony-berkeley_the-poisoned-chocolates-case | Still Life | Meri Genetz | 5,5
+p38 | anthony-hope_the-prisoner-of-zenda | View of La Crescenza | Claude Lorrain | 4
+p40 | anthony-trollope_can-you-forgive-her | Mrs. George Swinton (Elizabeth Ebsworth) | John Singer Sargent | 5,3
+p41 | anthony-trollope_cousin-henry | Toussaint Lemaistre | Jean-Baptiste-Camille Corot | 5,3
+p42 | anthony-trollope_doctor-thorne | The Doctor | Samuel Luke Fildes | 4
+p45 | anthony-trollope_he-knew-he-was-right | L’Homme blessé | Gustave Courbet | 4
+p46 | anthony-trollope_orley-farm | Selly Manor | Henry Baker | 4
+p47 | anthony-trollope_phineas-finn | The Thames at Westminster | Edwin Edwards | 6
+p48 | anthony-trollope_phineas-redux | Charing Cross Bridge, London | Camille Pissarro | 5
+p49 | anthony-trollope_rachel-ray | Mary Cadwalader Rawle | William Oliver Stone | 5,4,1.25
+p50 | anthony-trollope_the-american-senator | Manuel García | John Singer Sargent | 5,3
+p51 | anthony-trollope_the-claverings | The Lovers | William Powell Frith | 5,4
+p52 | anthony-trollope_the-eustace-diamonds | The String of Pearls | William McGregor Paxton | 5,4
+p54 | anthony-trollope_the-prime-minister | Das Ballsouper | Adolph Menzel | 5
+p55 | anthony-trollope_the-small-house-at-allington | Pea Blossoms | Edward Poynter | 5,3
+p56 | anthony-trollope_the-warden | Last Muster | Hubert von Herkomer | 5,5
+p57 | anthony-trollope_the-way-we-live-now | Portrait of a Gentleman | Jan Van Beers | 5
+p58 | anton-chekhov_short-fiction_constance-garnett | Portrait of Anton Pavlovich Chekhov | Osip Braz | 5,3
+p59 | anton-chekhov_three-sisters_julius-west | Curiosity | Gerard ter Borch | 5,5
+p61 | arnold-bennett_anna-of-the-five-towns | The Song of the Shirt | Anna Blunden | 5,4
+p62 | arnold-bennett_riceyman-steps | Suspense | Walter Sickert | 5,4
+p63 | arnold-bennett_the-grand-babylon-hotel | Le Chef de l’Hôtel Chatham, Paris | William Orpen | 5,3
+p64 | arnold-bennett_the-old-wives-tale | Girls Binding Garlands | Albert Edelfelt | 6
+p65 | arthur-conan-doyle_brigadier-gerard-stories | Vive l’Empereur! | Édouard Detaille | 4
+p67 | arthur-conan-doyle_sir-nigel | “I Am Sir Launcelot du Lake, King Ban’s Son of Benwick, and Knight of the Round Table” | N. C. Wyeth | 5,4
+p68 | arthur-conan-doyle_the-casebook-of-sherlock-holmes | Fire in London, Seen from Hampstead | John Constable | 4
+p69 | arthur-conan-doyle_the-maracot-deep | Submarine Rocks with Green Corals | Eugen von Ransonnet-Villez | 5
+p70 | arthur-conan-doyle_the-memoirs-of-sherlock-holmes | The Great Fall of the Reichenbach | J. M. W. Turner | 5,4
+p72 | arthur-conan-doyle_the-sign-of-the-four | Rough Weather | Emile Claus | 5
+p75 | august-strindberg_the-red-room_ellie-schleussner | Portrait of August Strindberg | Richard Bergh | 5,3
+p76 | baroness-orczy_el-dorado | Portrait de Louis XVII , à la prison du temple | Joseph-Marie Vien | 5,4,1.25
+p77 | baroness-orczy_i-will-repay | Comtesse de la Châtre | Élisabeth Vigée Le Brun | 5,3
+p78 | baroness-orczy_lord-tonys-wife | Portrait of a Woman | Jean-Marc Nattier | 5,3
+p79 | baroness-orczy_the-elusive-pimpernel | Portrait of Monsieur Bertin | Jean-Auguste-Dominique Ingres | 5,3
+p80 | baroness-orczy_the-laughing-cavalier | The Laughing Cavalier | Frans Hals | 5,3
+p81 | baroness-orczy_the-league-of-the-scarlet-pimpernel | Le Ravitaillement des prisonniers à la prison de Saint-Lazare | Hubert Robert | 5,5
+p83 | baroness-orczy_the-scarlet-pimpernel | Sir Lewis as the Marquis in The Midnight Hour | Martin Archer Shee | 5,3
+p84 | baroness-orczy_the-triumph-of-the-scarlet-pimpernel | Portrait de Theresia Cabarrus | François Gérard | 5,4
+p85 | beatrix-potter_short-fiction | Rabbits | Alexandre-François Desportes | 5,5
+p86 | ben-jonson_the-alchemist | Merrymakers at Shrovetide | Frans Hals | 5,4
+p87 | benjamin-disraeli_sybil | When the Day Is Done | Thomas Faed | 5
+p88 | bertrand-russell_the-problems-of-philosophy | Still Life with Cheese | Floris Claesz. van Dijck | 6
+p89 | boethius_the-consolation-of-philosophy_h-r-james | The Prisoner | Joseph Wright of Derby | 4
+p90 | booker-t-washington_up-from-slavery | The Power of Music | William Sidney Mount | 3
+p91 | booth-tarkington_alice-adams | House at Rueil | Édouard Manet | 4
+p92 | booth-tarkington_the-magnificent-ambersons | The Hatch Family | Eastman Johnson | 5
+p93 | booth-tarkington_the-turmoil | Randolph Street, Chicago | Colin Campbell Cooper | 5,5
+p94 | charles-darwin_the-origin-of-species | The Sick Monkey | Edwin Landseer | 5,4
+p95 | charles-darwin_the-voyage-of-the-beagle | The Nitrate Ship | Thomas Somerscales | 5
+p96 | charles-dickens_a-christmas-carol | The New Bonnet | Eastman Johnson | 6
+p97 | charles-dickens_a-tale-of-two-cities | Camille Desmoulins au Palais-Royal | Félix-Joseph Barrias | 5,4
+p98 | charles-dickens_barnaby-rudge | Dolly Varden | William Powell Frith | 5,4
+p99 | charles-dickens_bleak-house | The Writing Master | Thomas Eakins | 4
+p100 | charles-dickens_david-copperfield | The Writer | Carl Spitzweg | 5,6
+p101 | charles-dickens_dombey-and-son | Lady Marjorie Manners, Aged 17 | James Jebusa Shannon | 5,3
+p102 | charles-dickens_great-expectations | Self-Portrait | Joseph Paelinck | 5,3
+p103 | charles-dickens_hard-times | Black Country | Constantin Meunier | 6
+p104 | charles-dickens_martin-chuzzlewit | Portrait of James Tibbetts Willmore ( 1800 ⁠–⁠ 63 ) | An Unknown Artist | 5,3
+p105 | charles-dickens_nicholas-nickleby | The Last In | William Mulready | 5
+p106 | charles-dickens_oliver-twist | His First Offence | Dorothy Stanley | 5,3
+p107 | charles-dickens_our-mutual-friend | Vue de la Tamise | Claude Monet | 6
+p108 | charles-dickens_the-mystery-of-edwin-drood | Kirchhofpforte | Caspar David Friedrich | 5,5
+p109 | charles-dickens_the-old-curiosity-shop | My Gems | William Harnett | 5,4
+p110 | charles-dickens_the-pickwick-papers | Mr. Pickwick | Frank Reynolds | 5,3
+p111 | charles-kingsley_hypatia | Hypatia | Julius Kronberg | 5,3
+p113 | charles-robert-maturin_melmoth-the-wanderer | Shipwreck Off a Rocky Coast | Thomas Buttersworth | 3
+p114 | charles-w-chesnutt_the-conjure-woman | Woman and Child (Silence) | Jean-François Millet | 5,3
+p116 | charlotte-bronte_jane-eyre | Portrait of a Young Girl | Vilhelm Hammershøi | 5,3
+p117 | charlotte-bronte_shirley | The Countess Blessington | Thomas Lawrence | 5,3
+p118 | charlotte-bronte_villette | Madame Frederic Breyer (Fanny Hélène van Bruyssel, 1830⁠–⁠1894) | Gustave Courbet | 5,3
+p121 | christopher-marlowe_the-tragical-history-of-doctor-faustus | Absorbed in His Studies | Eilif Peterssen | 3
+p123 | compton-mackenzie_sinister-street | Portrait of the Artist’s Son | Boris Grigoriev | 5,3
+p125 | d-h-lawrence_sons-and-lovers | Madame Manet at Bellevue | Édouard Manet | 5,4
+p126 | d-h-lawrence_the-lost-girl | The Variety Theatre in Paris | Magnus Enckell | 5,4
+p128 | daniel-defoe_a-journal-of-the-plague-year | Self-Portrait with Death | Arnold Böcklin | 4,4
+p129 | daniel-defoe_moll-flanders | The Tête à Tête | William Hogarth | 7
+p132 | david-hume_a-treatise-of-human-nature | Soap Bubbles | Jean Baptiste Siméon Chardin | 5,4
+p133 | david-hume_an-enquiry-concerning-human-understanding | David Hume | Allan Ramsay | 5,3
+p135 | dorothy-l-sayers_the-unpleasantness-at-the-bellona-club | The Chess Players | Thomas Eakins | 5
+p137 | dorothy-m-richardson_deadlock | Chez le père Lathuille | Édouard Manet | 5
+p138 | dorothy-m-richardson_honeycomb | Interior in Strandgade, Sunlight on the Floor | Vilhelm Hammershøi | 5
+p139 | dorothy-m-richardson_interim | Anna ved klaveret | Michael Ancher | 4,4
+p140 | dorothy-m-richardson_pointed-roofs | Woman with a Birdcage | József Rippl-Rónai | 5,3
+p141 | dorothy-m-richardson_the-tunnel | Sylvia Darning | Harold Gilman | 5
+p142 | e-c-bentley_trents-last-case | The Thinker: Portrait of Louis N. Kenton | Thomas Eakins | 5,3
+p143 | e-e-smith_triplanetary | Composition No. 61 | Stuart Walker | 5,4
+p144 | e-m-forster_a-room-with-a-view | Florence, the Boboli Gardens | Jean-Baptiste-Camille Corot | 4
+p145 | e-m-forster_howards-end | Willy Lott’s House | John Constable | 5,5
+p146 | e-m-forster_where-angels-fear-to-tread | A Tuscan Farm | Edward Bruce | 5
+p147 | e-nesbit_five-children-and-it | Zandafgraving | Johannes Tavenraat | 5
+p148 | e-nesbit_the-enchanted-castle | May Night | Willard Metcalf | 5,4
+p149 | e-nesbit_the-magic-city | The Ideal City | An Unknown Artist | 5
+p150 | e-nesbit_the-phoenix-and-the-carpet | Flying Carpet | Viktor Vasnetsov | 5
+p151 | e-nesbit_the-railway-children | La Gare de Saint-Lazare | Claude Monet | 6
+p152 | e-nesbit_the-story-of-the-amulet | The Visit of the Queen of Sheba to King Solomon | Edward Poynter | 5,5,1.35
+p153 | e-nesbit_the-story-of-the-treasure-seekers | The Meeting | Marie Bashkirtseff | 5,4
+p154 | e-phillips-oppenheim_the-great-impersonation | The Funding Bill | Eastman Johnson | 7
+p156 | e-w-hornung_a-thief-in-the-night | The Man in Black | Glyn Philpot | 5,3
+p157 | e-w-hornung_the-amateur-cracksman | Portrait of a Young Man | Ambrose McEvoy | 5,3
+p158 | earl-derr-biggers_behind-that-curtain | City at Night | Arthur Beecher Carles | 5,5
+p159 | earl-derr-biggers_the-chinese-parrot | Still Life with Artichokes and a Parrot | An Unknown Artist | 5
+p160 | earl-derr-biggers_the-house-without-a-key | Sandy Beach with Breakers | Winslow Homer | 5
+p161 | edgar-allan-poe_the-narrative-of-arthur-gordon-pym-of-nantucket | De Windstoot | Willem van de Velde the Younger | 5,5
+p162 | edgar-lee-masters_spoon-river-anthology | Ghost Dance (The Vision of Life) | Ralph Albert Blakelock | 5
+p164 | edgar-rice-burroughs_the-land-that-time-forgot | Lundy Island | Charles Thomas Burt | 5,5
+p167 | edgar-wallace_the-council-of-justice | Evening Glow | John Atkinson Grimshaw | 5
+p168 | edgar-wallace_the-four-just-men | St. Paul’s and Blackfriars Bridge | William Marlow | 5
+p169 | edgar-wallace_the-just-men-of-cordova | A Spanish Garden | Martín Rico y Ortega | 5,5
+p170 | edgar-wallace_the-man-who-knew | Portrait of a Man in Glasses | Sasza Blonder | 5,3
+p171 | edgar-wallace_the-secret-house | Stoke-by-Nayland | John Constable | 5
+p172 | edith-wharton_hudson-river-bracketed | Autumn⁠—On the Hudson River | Jasper Francis Cropsey | 5
+p173 | edith-wharton_summer | Interiør med et rødt sjal | Peter Ilsted | 5,5,1.5
+p174 | edith-wharton_the-age-of-innocence | In the Loge | Mary Cassatt | 4,3
+p175 | edith-wharton_the-house-of-mirth | Mrs. Lloyd | Joshua Reynolds | 5,4
+p177 | edmund-spenser_the-faerie-queene | The Ermine Portrait of Elizabeth I of England | William Segar | 5,3
+p178 | edna-ferber_cimarron | The Open Range | W. Herbert Dunton | 5
+p179 | edna-ferber_so-big | Mother and Child | Gari Melchers | 6,3
+p180 | edward-bellamy_looking-backward | The Willimantic Thread Factory | Julian Alden Weir | 6
+p182 | eleanor-h-porter_pollyanna | Young Girl with a Parasol (Aline Nunès) | Pierre-Auguste Renoir | 5,3
+p184 | elizabeth-gaskell_north-and-south | Der Streik | Robert Koehler | 6
+p185 | elizabeth-von-arnim_elizabeth-and-her-german-garden | Garden in June | Frederick Carl Frieseke | 5
+p188 | emily-bronte_wuthering-heights | Edith Villiers | George Frederic Watts | 5,3
+p189 | epictetus_short-works_george-long | A Reading from Homer | Lawrence Alma-Tadema | 6
+p191 | ernest-bramah_kai-lungs-golden-hours | Chinese Fishing | François Boucher | 5
+p193 | ernest-hemingway_short-fiction | Bullfight in a Divided Ring , | Francisco Goya | 5
+p194 | ernest-hemingway_the-sun-also-rises | Torerillos de Pueblo | Ignacio Zuloaga | 5,4
+p195 | ernst-junger_the-storm-of-steel_basil-creighton | La Mitrailleuse | C. R. W. Nevinson | 6,4
+p196 | erskine-childers_the-riddle-of-the-sands | Regatta at Sainte-Adresse | Claude Monet | 4
+p198 | f-scott-fitzgerald_short-fiction | My Daughter Gladys | Irving Ramsey Wiles | 5,3
+p199 | f-scott-fitzgerald_this-side-of-paradise | F. Ambrose Clark | Robert Henri | 5,3
+p201 | ford-madox-ford_no-more-parades | The Second Battle of Ypres | Richard Jack | 6
+p203 | ford-madox-ford_the-fifth-queen | Portrait of a Young Woman | Hans Holbein the Younger | 5,3
+p204 | ford-madox-ford_the-good-soldier | At Mouquin’s | William Glackens | 5,4
+p205 | ford-madox-ford_the-last-post | The Hay-Wain | John Constable | 4
+p206 | frances-hodgson-burnett_little-lord-fauntleroy | The Blue Boy | Thomas Gainsborough | 5,3
+p207 | frances-hodgson-burnett_the-secret-garden | Daubigny’s Garden | Vincent van Gogh | 5
+p208 | frank-norris_mcteague | Portrait of a Young Man | Ferdinand von Wright | 5,4
+p213 | frederick-douglass_narrative-of-the-life-of-frederick-douglass | Frederick Douglass | An Unknown Artist | 5,3
+p217 | freeman-wills-crofts_the-pit-prop-syndicate | View of the Seine | Georges Seurat | 6
+p218 | freeman-wills-crofts_the-ponson-case | View in Gidley Park, Devon | William Widgery | 5,6
+p222 | fritz-leiber_the-big-time | Creation of the World⁠— V | Mikalojus Konstantinas Čiurlionis | 5,5
+p223 | fyodor-dostoevsky_demons_constance-garnett | A Studio in Batignolles | Henri Fantin-Latour | 5
+p224 | fyodor-dostoevsky_poor-folk_c-j-hogarth | Life Is Everywhere | Nikolai Yaroshenko | 5,3
+p226 | fyodor-dostoevsky_the-gambler_c-j-hogarth | Gamblers in Monte Carlo | Edvard Munch | 6
+p227 | fyodor-dostoevsky_the-idiot_eva-m-martin | Portrait of Jacques Fabrice Herman Perk | Johan Heinrich Neuman | 5,4,1.2
+p228 | fyodor-sologub_the-created-legend_john-cournos | Wonderland | August Strindberg | 5,5
+p229 | g-k-chesterton_heretics | Wine, Cheese, and Fruit | John F. Francis | 5
+p230 | g-k-chesterton_manalive | Portrait of Isaac Bradley | John Bernard Munns | 5,3
+p232 | g-k-chesterton_the-club-of-queer-trades | Édouard Manet | Henri Fantin-Latour | 5,3
+p234 | g-k-chesterton_the-incredulity-of-father-brown | L’église de Marissel, près de Beauvais | Jean-Baptiste-Camille Corot | 5,5
+p236 | g-k-chesterton_the-wisdom-of-father-brown | Windflowers | Gaines Ruger Donoho | 5
+p237 | gaston-leroux_the-phantom-of-the-opera_alexander-teixeira-de-mattos | Sisäkuva Suomalaisesta Oopperasta | Magnus Enckell | 6
+p238 | gene-stratton-porter_freckles | By the Pool | Isaac Levitan | 6
+p239 | geoffrey-chaucer_the-canterbury-tales | Lonely Ride | Hans Thoma | 5,5
+p240 | george-bernard-shaw_arms-and-the-man | A Cavalryman | Alphonse-Marie-Adolphe de Neuville | 5,4
+p241 | george-bernard-shaw_back-to-methuselah | The Garden of Eden | Roelant Savery | 5
+p242 | george-bernard-shaw_candida | Grace Charlotte Rose (Née Snow), Lady Rose | Frederick Sandys | 5,3
+p243 | george-bernard-shaw_getting-married | Girl with a Veil | Frank Weston Benson | 5,3
+p244 | george-bernard-shaw_heartbreak-house | The North-West Passage | John Everett Millais | 6
+p245 | george-bernard-shaw_major-barbara | A Salvation Army Shelter | E. Borough Johnson | 5
+p247 | george-bernard-shaw_misalliance | The Enemy Crashed to the Earth in a Column of Flame and Smoke | Cyrus Cuneo | 5,5
+p248 | george-bernard-shaw_mrs-warrens-profession | The Englishman at the Moulin Rouge | Henri de Toulouse-Lautrec | 6,4
+p249 | george-bernard-shaw_pygmalion | Mrs. Ethel Cushing | Howard Cushing | 5,4
+p253 | george-eliot_daniel-deronda | David Walker | Stephen Pearce | 5,3
+p254 | george-eliot_middlemarch | The Grove, Hampstead | John Constable | 5,5
+p256 | george-eliot_the-mill-on-the-floss | Watermill at Gillingham | John Constable | 5,5
+p257 | george-gissing_new-grub-street | Bessborough Street, Pimlico | Ambrose McEvoy | 5,5
+p258 | george-gissing_the-private-papers-of-henry-ryecroft | Old Cottages at Lewisham | John Gilbert | 5
+p259 | george-macdonald_at-the-back-of-the-north-wind | Night with Her Train of Stars | Edward Robert Hughes | 5
+p261 | george-macdonald_phantastes | Pelleas and Melisande | Edmund Blair Leighton | 5,5
+p265 | georgette-heyer_these-old-shades | Madame Bergeret | François Boucher | 5,3
+p266 | gertrude-stein_three-lives | The Artist’s Wife with a Fan | Paul Cézanne | 5,3
+p268 | gustave-flaubert_madame-bovary_eleanor-marx-aveling | Portrait of Lady Agnew of Lochnaw | John Singer Sargent | 5,3
+p269 | gustave-flaubert_salammbo_j-s-chartres | Mme. Rose Caron Dans Salammbô | Léon Bonnat | 5,3
+p270 | guy-de-maupassant_pierre-and-jean_clara-bell | The Beach at Sainte-Adresse | Claude Monet | 6
+p271 | h-beam-piper_four-day-planet | Cave Scene | John O’Brien Inman | 5
+p272 | h-beam-piper_little-fuzzy | Exotic Landscape | Henri Rousseau | 5
+p273 | h-beam-piper_short-fiction | La Rivolta | Luigi Russolo | 5,5
+p274 | h-beam-piper_space-viking | Sintesi plastica dei movimenti di una donna | Luigi Russolo | 5,4
+p275 | h-beam-piper_the-cosmic-computer | a Bild 100 (Segelboote) | Jacoba van Heemskerck | 5
+p276 | h-beam-piper_uller-uprising | Speed | Jules Schmalzigaug | 5
+p277 | h-g-wells_kipps | Reconciliation | Tom Roberts | 5,5
+p278 | h-g-wells_mr-britling-sees-it-through | Wivenhoe Park | John Constable | 5
+p279 | h-g-wells_the-first-men-in-the-moon | Composition 1 | Ole Kandelin | 5,4
+p281 | h-g-wells_the-history-of-mr-polly | Henry Payne, Esq. J.P. | Arthur Hacker | 5,3
+p282 | h-g-wells_the-invisible-man | Village in the Snow | Paul Gauguin | 5,5
+p283 | h-g-wells_the-time-machine | The Black Marble Clock | Paul Cézanne | 6
+p284 | h-g-wells_the-wheels-of-chance | Miss Bicycle | Frederik Hendrik Kaemmerer | 5,5,1.1
+p287 | h-rider-haggard_king-solomons-mines | The Snake Charmer | Henri Rousseau | 5
+p288 | h-rider-haggard_when-the-world-shook | El Rio de Luz | Frederic Edwin Church | 6
+p289 | harriet-beecher-stowe_uncle-toms-cabin | A Pastoral Visit | Richard Norris Brooke | 5
+p290 | harry-harrison_short-fiction | The City | Leon Chwistek | 5,4
+p291 | henrik-ibsen_hedda-gabler_edmund-gosse_william-archer | Trompe l’Oeil with Pistols | Cornelius Gijsbrechts | 5,4
+p292 | henry-fielding_the-history-of-tom-jones-a-foundling | William Axtell | John Wollaston | 5,3
+p293 | henry-handel-richardson_the-getting-of-wisdom | Story of Golden Locks | Seymour Joseph Guy | 3,4
+p294 | henry-james_the-ambassadors | Portrait of a Man | Gustave Caillebotte | 5,3
+p295 | henry-james_the-golden-bowl | Portrait of Lisa Colt Curtis | John Singer Sargent | 5,3
+p296 | henry-james_the-portrait-of-a-lady | Madame Paul Escudier (Louise Lefevre) | John Singer Sargent | 5,4
+p297 | henry-james_the-wings-of-the-dove | An Interior in Venice | John Singer Sargent | 7
+p298 | henry-james_washington-square | Symphony in White, No. 2: The Little White Girl | James McNeill Whistler | 5,3
+p299 | henryk-sienkiewicz_pan-michael_jeremiah-curtin | Przewodnik | Józef Brandt | 5
+p301 | henryk-sienkiewicz_the-deluge_jeremiah-curtin | Departure of John III Sobieski and Marysieńka Sobieska from Wilanów | Józef Brandt | 6
+p302 | henryk-sienkiewicz_with-fire-and-sword_jeremiah-curtin | Standard-Bearer on the Battlefield | Józef Brandt | 5,4
+p303 | herman-melville_short-fiction | A Rooster with Hens and Chicks | Albertus Verhoesen | 6
+p304 | hilaire-belloc_the-four-men | A Windmill Near Brighton | John Constable | 5
+p306 | hilaire-belloc_the-servile-state | At Madrid Coal Mine, New Mexico | Carl Redin | 5
+p307 | honore-de-balzac_father-goriot_ellen-marriage | Young Man at the Window | Gustave Caillebotte | 5,4
+p308 | honore-de-balzac_lost-illusions_ellen-marriage | Le Café des Aveugles, au Palais-Royal | Charles-Joseph Traviès de Villers | 5
+p309 | hope-mirrlees_lud-in-the-mist | The Wealth of Autumn | Andrew John Henry Way | 5,5
+p310 | hugh-lofting_the-story-of-doctor-dolittle | A Portrait | Levi Wells Prentice | 5,4
+p311 | hugh-lofting_the-voyages-of-doctor-dolittle | Birds on a Balustrade | Melchior d’Hondecoeter | 7
+p312 | hugh-walpole_the-secret-city | The First Cloud | William Quiller Orchardson | 2
+p313 | israel-zangwill_the-big-bow-mystery | Street in Quimper, Brittany, Nocturnal View | Oscar Kleineh | 5,5
+p314 | ivan-bunin_the-village_isabel-f-hapgood | Thunderstorm | Józef Chełmoński | 6
+p315 | ivan-turgenev_a-house-of-gentlefolk_constance-garnett | Cast Shadows | Émile Friant | 5,3
+p316 | ivan-turgenev_fathers-and-children_constance-garnett | By the Table | Henri Fantin-Latour | 6
+p319 | j-m-barrie_the-little-white-bird | View of Kensington Gardens, London | John Linnell | 5
+p320 | j-m-synge_the-playboy-of-the-western-world | The Bell Inn | George Morland | 5
+p321 | j-s-fletcher_scarhaven-keep | Landscape with the Ruins of the Castle of Egmond | Jacob van Ruisdael | 5
+p322 | j-s-fletcher_the-borough-treasurer | Petersfield Square | William Gunning King | 6
+p323 | j-s-fletcher_the-charing-cross-mystery | Grand Central Station | Colin Campbell Cooper | 5
+p325 | j-s-fletcher_the-talleyrand-maxim | Taiteilija Fahle Basilier | Antti Favén | 5,4
+p326 | jack-london_martin-eden | The Arguement | Albert Beck Wenzell | 5,4
+p327 | jacob-grimm_wilhelm-grimm_household-tales_margaret-hunt | Red Riding Hood | John Everett Millais | 5,3
+p329 | james-branch-cabell_the-cream-of-the-jest | A Bedroom in Bernstorff Palace Near Copenhagen | Johan Vilhelm Gertner | 5
+p331 | james-hogg_the-private-memoirs-and-confessions-of-a-justified-sinner | Vanitasstilleven met doodshoofd met een lauwerkrans, een boek en twee brandende kaarsen | Jacob van Campen | 5,5,1.25
+p333 | james-stephens_irish-fairy-tales | Road in the Woods | An Unknown Artist | 5,5
+p334 | james-stephens_the-crock-of-gold | Pan in the Reed | Arnold Böcklin | 5
+p335 | james-weldon-johnson_the-autobiography-of-an-ex-colored-man | A Man Leaning on a Parapet | Georges Seurat | 5,5
+p336 | jane-addams_twenty-years-at-hull-house | Fifth Avenue at Twilight | L. Birge Harrison | 5,5
+p337 | jane-austen_emma | Rica | Frederick Goodall | 5,3
+p338 | jane-austen_mansfield-park | Portrait of Catherine Worlée, Princesse de Talleyrand-Périgord | François Gérard | 5,4
+p340 | jane-austen_persuasion | Woman at a Window | Caspar David Friedrich | 5,4
+p341 | jane-austen_pride-and-prejudice | A Wet Sunday Morning | Edmund Blair Leighton | 5,4
+p342 | jane-austen_sense-and-sensibility | At the Mirror | Georg Friedrich Kersting | 5,4
+p343 | jean-jacques-rousseau_the-social-contract_g-d-h-cole | Jean-Jacques Rousseau | Allan Ramsay | 5,3
+p344 | jean-toomer_cane | Still Life with Grapes | Carducius Plantagenet Ream | 5,5
+p345 | jessie-redmon-fauset_plum-bun | Alla Nazimova | Edward E. Simmons | 5,3
+p346 | jessie-redmon-fauset_there-is-confusion | Girl in Pink Dress | Laura Wheeler Waring | 5,3
+p347 | johanna-spyri_heidi_elisabeth-p-stork | Spring in the Alps | Giovanni Segantini | 6
+p348 | john-buchan_greenmantle | The Grand Vizier Crossing the Atmeydanı | Jean Baptiste Vanmour | 5
+p349 | john-buchan_midwinter | Jacobites, 1745 | John Pettie | 5
+p350 | john-buchan_mr-standfast | The Jungfrau, Switzerland | Alexandre Calame | 5
+p351 | john-buchan_the-thirty-nine-steps | Wandering Shadows | Peter Graham | 5
+p352 | john-buchan_the-three-hostages | View of Odda at the Sør Fjord in Hardanger, Norway. Morning Light | Louis Gurlitt | 5
+p353 | john-bunyan_the-pilgrims-progress | Crusaders Before Jerusalem | Wilhelm von Kaulbach | 5
+p354 | john-galsworthy_the-forsyte-saga | Return from the Ball | Henri Gervex | 3
+p355 | john-gay_the-beggars-opera | The Beggar’s Opera | William Hogarth | 5
+p356 | john-maynard-keynes_the-economic-consequences-of-the-peace | Homeless | Thomas Benjamin Kennington | 5,4
+p357 | john-meade-falkner_moonfleet | A Shipwreck on the Coast of Norway | Johan Christian Dahl | 5
+p360 | john-ruskin_unto-this-last | The Return to the Fold | Anton Mauve | 6
+p362 | john-stuart-mill_the-subjection-of-women | Woman Mending | Camille Pissarro | 5,3
+p363 | john-webster_the-duchess-of-malfi | Portrait of a Couple and Four Children | An Unknown Artist | 5,4
+p364 | johnston-mcculley_the-mark-of-zorro | Long-Tailed Red Fox | John Woodhouse Audubon | 5
+p365 | jonathan-swift_gullivers-travels | Gulliver and the Lilliputians | Jehan-Georges Vibert | 6
+p366 | joseph-conrad_a-personal-record | A Shipyard, Shoreham, Sussex | Philip Wilson Steer | 5
+p367 | joseph-conrad_almayers-folly | Landscape in the Dutch East Indies | Maurits van den Kerkhoff | 5,5
+p368 | joseph-conrad_an-outcast-of-the-islands | Javanese Jungle | Raden Saleh | 5
+p369 | joseph-conrad_chance | Summer Day | Frank Weston Benson | 5,4
+p370 | joseph-conrad_short-fiction | All Hands to the Pumps | Henry Scott Tuke | 5,5
+p371 | joseph-conrad_suspense | The Coast of Genoa | Jasper Francis Cropsey | 7
+p373 | joseph-conrad_the-mirror-of-the-sea | The Pool, London | Edwin Edwards | 5
+p374 | joseph-conrad_the-nigger-of-the-narcissus | Study of the Model Joseph | Théodore Géricault | 5,3
+p375 | joseph-conrad_the-rescue | Point Judith, Rhode Island | Martin Johnson Heade | 5
+p376 | joseph-conrad_the-rover | Peace: Burial at Sea | J. M. W. Turner | 6
+p377 | joseph-conrad_under-western-eyes | Nonchaloir (Repose) | John Singer Sargent | 5
+p379 | joseph-furphy_such-is-life | Down on His Luck | Frederick McCubbin | 3
+p380 | joshua-slocum_sailing-alone-around-the-world | La Mer orageuse | Gustave Courbet | 5
+p381 | jules-verne_michael-strogoff_w-h-g-kingston | Morning of Execution of Streltsy | Vasily Surikov | 5
+p383 | kahlil-gibran_the-forerunner | A Bedouin Arab | John Singer Sargent | 5,3
+p384 | kate-chopin_short-fiction | Lovers | Henri Martin | 5,4
+p385 | kate-chopin_the-awakening | Summer Evening at Skagen Beach⁠—The Artist and His Wife | Peder Severin Krøyer | 7
+p387 | khalil-gibran_the-prophet | The Arab Sage | An Unknown Artist | 5,4,1.2
+p389 | l-frank-baum_ozma-of-oz | Desert Motif from the Journey to Egypt | Jan Ciągliński | 5
+p391 | l-frank-baum_the-marvelous-land-of-oz | A Farm in Brittany | Paul Gauguin | 6
+p392 | l-frank-baum_the-road-to-oz | Stylized Landscape | An Unknown Artist | 4
+p393 | l-frank-baum_the-wonderful-wizard-of-oz | Heroic Landscape with Rainbow | Joseph Anton Koch | 5
+p394 | l-m-montgomery_anne-of-avonlea | Country School | Winslow Homer | 6
+p395 | l-m-montgomery_emily-of-new-moon | Woman Standing by a Tree | a Tree , a painting completed in 1866 by Pierre-Auguste Renoir | 5,4
+p396 | l-m-montgomery_the-blue-castle | Cabin in Algonquin Park | Max Brödel | 4
+p397 | laurence-sterne_the-life-and-opinions-of-tristram-shandy-gentleman | Uncle Toby and Widow Wadman | Charles Robert Leslie | 5,4
+p398 | leo-tolstoy_anna-karenina_constance-garnett | Elizabeth Winthrop Chanler ( Mrs. John Jay Chapman) | John Singer Sargent | 5,3
+p399 | leo-tolstoy_hadji-murad_aylmer-maude | A Caucasian | Jan Ciągliński | 5,3
+p400 | lewis-carroll_alices-adventures-in-wonderland | Amanita | Ivan Ivanovich Shishkin | 4
+p401 | lewis-carroll_sylvie-and-bruno | Uczące się dzieci | Saturnin Świerzyński | 5,4
+p402 | liam-oflaherty_the-informer | The Return of the Miners | Constantin Meunier | 6
+p404 | louis-hemon_maria-chapdelaine_w-h-blake | A Quebec Village in Winter | Clarence Gagnon | 4
+p405 | ludwig-wittgenstein_tractatus-logico-philosophicus_c-k-ogden | Physical Culture | Francis Picabia | 5
+p406 | luigi-pirandello_six-characters-in-search-of-an-author_edward-storer | Parade de cirque | Georges Seurat | 5
+p408 | marcus-aurelius_meditations_george-long | After the Audience | Lawrence Alma-Tadema | 5,5
+p409 | margaret-oliphant_hester | Young Girl Seated | Thomas Dewing | 5,3
+p410 | margaret-oliphant_miss-marjoribanks | Woman at the Piano | Pierre-Auguste Renoir | 5,4
+p411 | margaret-oliphant_phoebe-junior | Two Women in a Grove | Eugeniusz Wrzeszcz | 6
+p412 | margaret-oliphant_salem-chapel | Horace Binney | Gilbert Stuart | 5,3
+p413 | margaret-oliphant_the-perpetual-curate | February Fill Dyke | Benjamin Williams Leader | 5
+p414 | margaret-oliphant_the-rector-and-the-doctors-family | All Saints Church, Hastings | David Cox | 6
+p415 | maria-edgeworth_castle-rackrent | Powerscourt, County Wicklow, Ireland | George Barret | 6
+p416 | marie-belloc-lowndes_the-lodger | Ennui | Walter Sickert | 5,5
+p417 | mark-twain_a-connecticut-yankee-in-king-arthurs-court | Sir Mador’s Spear Brake All to Pieces, but the Other’s Spear Held | N. C. Wyeth | 5,5
+p419 | mark-twain_puddnhead-wilson | Missouri Courtroom | William Josiah Brickey , | 7
+p421 | mark-twain_the-adventures-of-tom-sawyer | Boy Fishing | Eastman Johnson | 5,4
+p422 | mark-twain_the-prince-and-the-pauper | A View of London Bridge Before the Late Alterations | Samuel Scott | 6
+p423 | mary-roberts-rinehart_the-circular-staircase | Room Interior with Winding Staircase | Francis Davis Millet | 5,5
+p426 | maurice-leblanc_813_alexander-teixeira-de-mattos | Edward Robinson | John Singer Sargent | 5,3
+p427 | maurice-leblanc_arsene-lupin-versus-herlock-sholmes_george-morehead | François Flameng and Paul Helleu | John Singer Sargent | 5,3
+p428 | maurice-leblanc_the-confessions-of-arsene-lupin_alexander-teixeira-de-mattos | Maxfield Parrish | Kenyon Cox | 5,3
+p429 | maurice-leblanc_the-crystal-stopper_alexander-teixeira-de-mattos | Self-Portrait | Frédéric Bazille | 5,4
+p430 | maurice-leblanc_the-eight-strokes-of-the-clock_alexander-teixeira-de-mattos | Paris Street; Rainy Day | Gustave Caillebotte | 7
+p430b | maurice-leblanc_the-eight-strokes-of-the-clock_alexander-teixeira-de-mattos | Paris Street; Rainy Day | Gustave Caillebotte | 3,5,1.2
+p431 | maurice-leblanc_the-extraordinary-adventures-of-arsene-lupin-gentleman-burglar_george-morehead | Chez Tortoni | Édouard Manet | 6
+p432 | maurice-leblanc_the-golden-triangle_alexander-teixeira-de-mattos | Portrait of the Painter | John La Farge | 5,3
+p433 | maurice-leblanc_the-hollow-needle_alexander-teixeira-de-mattos | Portrait of Ambroise Vollard | Paul Cézanne | 5,4
+p434 | maurice-leblanc_the-secret-of-sarek_alexander-teixeira-de-mattos | The Photographer Christopher Franzen | Joaquín Sorolla | 5,3
+p435 | maurice-leblanc_the-teeth-of-the-tiger_alexander-teixeira-de-mattos | Portrait of the Swedish Painter Gustaf Wolmar | Johan Rohde | 5,4,1.25
+p436 | max-beerbohm_zuleika-dobson | The Wyndham Sisters | John Singer Sargent | 5,4
+p437 | michael-arlen_the-green-hat | Ruth St. Denis | Alice Pike Barney | 5,3
+p438 | moliere_tartuffe_curtis-hidden-page | The Gentleman in the Shop | An Unknown Artist | 4
+p439 | nathaniel-hawthorne_the-blithedale-romance | Cider Making | William Sidney Mount | 6
+p440 | nathaniel-hawthorne_the-house-of-the-seven-gables | Bondehave Fra Mjøstrakterne | Gerhard Munthe | 4
+p442 | nella-larsen_quicksand | Jossa | Christian Krohg | 5,4
+p443 | niccolo-machiavelli_discourses-on-livy_ninian-hill-thomson | Brutus Condemning His Sons to Death | Guillaume Guillon Lethière | 6
+p444 | nikolai-gogol_dead-souls_c-j-hogarth | The Abolition of Serfdom in Russia | Alphonse Mucha | 5
+p445 | o-henry_short-fiction | The Soul of the Soulless City | C. R. W. Nevinson | 5,5
+p447 | oliver-goldsmith_she-stoops-to-conquer | Viscountess Ligonier | Thomas Gainsborough | 5,4
+p448 | oscar-wilde_a-woman-of-no-importance | The Two Central Figures in “Derby Day” | William Powell Frith | 5,4
+p449 | oscar-wilde_an-ideal-husband | News from Afar | Alfred Stevens | 5,4
+p451 | oscar-wilde_lady-windermeres-fan | Au Bal | Berthe Morisot | 5,3
+p452 | oscar-wilde_poetry | Birds | Albert Joseph Moore | 5,3
+p453 | oscar-wilde_the-importance-of-being-earnest | Aubrey Beardsley | Jacques-Émile Blanche | 5,3
+p454 | oscar-wilde_the-picture-of-dorian-gray | The Garden | John Collier | 5,4
+p455 | owen-wister_the-virginian | The Roping | William Robinson Leigh | 5,4
+p456 | p-g-wodehouse_a-damsel-in-distress | Malvern Hall | John Constable | 6
+p458 | p-g-wodehouse_leave-it-to-psmith | Castle and Watermill by a River | a River , a painting completed in 1670 by Jacob van Ruisdael | 5
+p459 | p-g-wodehouse_love-among-the-chickens | Young Husband: First Marketing | Lilly Martin Spencer | 5,4
+p460 | p-g-wodehouse_mike | A Country Cricket Match | John Robertson Reid | 4
+p461 | p-g-wodehouse_piccadilly-jim | Crossing the Brook | J. M. W. Turner | 5,5
+p462 | p-g-wodehouse_psmith-in-the-city | Léon Delafosse | John Singer Sargent | 5,3
+p464 | p-g-wodehouse_school-stories | Harrow School | John Fulleylove | 5,5
+p465 | p-g-wodehouse_short-fiction | A Couple Walking Along the Basin | Henri Martin | 5,4
+p466 | p-g-wodehouse_something-new | Eton College from Windsor | Ernest William Haslehust | 6
+p467 | p-g-wodehouse_the-adventures-of-sally | Portrait of Doña María Mercedes de Alvear | Philip de László | 5,3
+p468 | p-g-wodehouse_the-coming-of-bill | Mother and Son | W. Beckwith McInnes | 5
+p469 | p-g-wodehouse_the-little-nugget | One Dollar Silver Certificate | Victor Dubreuil | 6
+p470 | paul-laurence-dunbar_the-sport-of-the-gods | East Side, New York | Louis Eilshemius | 5
+p471 | peter-kropotkin_memoirs-of-a-revolutionist | Porte de l’infirmerie de la prison Saint-Lazare, rue du Faubourg-Saint-Denis, 10ème arrondissement, en 1889 | Jean-Jacques Rousseau | 6
+p473 | poul-anderson_short-fiction | Dances at the Spring | Francis Picabia | 5,5
+p474 | r-austin-freeman_the-eye-of-osiris | The Egyptian Window | Lawrence Alma-Tadema | 5
+p475 | r-austin-freeman_the-mystery-of-31-new-inn | Dance Hall Bellevue (Obverse) | Ernst Ludwig Kirchner | 6
+p477 | rabindranath-tagore_gitanjali | Bharat Mata | Abanindranath Tagore | 5,3
+p478 | radclyffe-hall_adams-breed | Pariser Café | Albert Weisgerber | 5
+p479 | rafael-sabatini_captain-blood | Captain Keitt | Howard Pyle | 5,4
+p480 | ralph-waldo-emerson_representative-men | Napoleon Bonaparte ( 1769 ⁠–⁠ 1821 ) | An Unknown Artist | 5,4,1.2
+p481 | ray-bradbury_short-fiction | The Great Comet of 1843 | Charles Piazzi Smyth | 5,5
+p482 | richard-brinsley-sheridan_the-school-for-scandal | The Ladies Waldegrave | Joshua Reynolds | 5
+p483 | richard-henry-dana-jr_two-years-before-the-mast | Kalme zee | Hendrik Willem Mesdag | 5,5
+p484 | richard-marsh_the-beetle | Beetle | Jan Augustin van der Goes | 5,5,1.35
+p485 | robert-e-howard_conan-stories | Victory | Ralph Peacock | 5
+p486 | robert-frost_new-hampshire | Twilight in the Cedars at Darien, Connecticut | John Frederick Kensett | 5
+p487 | robert-frost_north-of-boston | The White Fence | William Merritt Chase | 4
+p489 | robert-louis-stevenson_kidnapped | The Siege of the Roundhouse | N. C. Wyeth | 5,4
+p490 | robert-louis-stevenson_poetry | Boys Playing on the Shore | Albert Edelfelt | 6
+p491 | robert-louis-stevenson_prince-otto | Mountain Brook | Albert Bierstadt | 5,5
+p493 | robert-louis-stevenson_the-master-of-ballantrae | Whitby Harbor | John Atkinson Grimshaw | 4
+p494 | robert-louis-stevenson_treasure-island | One More Step, Mr. Hands | N. C. Wyeth | 5,5
+p495 | robert-sheckley_short-fiction | Circles in a Circle | Wassily Kandinsky | 5,5
+p496 | rose-macaulay_dangerous-ages | Portrait of a Woman (With Cactus) | Frederick Carl Frieseke | 5,3
+p498 | russell-thorndike_doctor-syn | Overschie in the Moonlight | Johan Barthold Jongkind | 4
+p499 | s-s-van-dine_the-benson-murder-case | Interiør med en samovar. Aften | Peter Ilsted | 5,5
+p500 | s-s-van-dine_the-canary-murder-case | The Whist Players | John Collier | 5
+p501 | s-s-van-dine_the-greene-murder-case | In the Library | Józef Rapacki | 5,5
+p502 | samuel-butler_erewhon-revisited | Rainy Season in the Tropics | Frederic Edwin Church | 5
+p503 | samuel-pepys_the-diary | Samuel Pepys | John Hayls | 5,3
+p504 | samuel-richardson_clarissa | Bianca | Frederic Leighton | 5,3
+p505 | sarah-orne-jewett_the-country-of-the-pointed-firs | Mount Starr King, Yosemite | Albert Bierstadt | 6
+p506 | sax-rohmer_brood-of-the-witch-queen | The Great Pyramid, Giza | Adrien Dauzats | 5,5
+p508 | selma-lagerlof_the-story-of-gosta-berling_pauline-bancroft-flach | Friends | Hanna Hirsch-Pauli | 4
+p509 | selma-lagerlof_the-wonderful-adventures-of-nils_velma-swanston-howard | Det Gamla Slottet | Prince Eugen | 5
+p510 | seneca_dialogues_aubrey-stewart | The Roman Ruins in Schönbrunn | Ferdinand Georg Waldmüller | 5
+p511 | sherwood-anderson_winesburg-ohio | Main Street, Montreal | Louis Wiesenberg | 5,5
+p513 | sinclair-lewis_elmer-gantry | Lyman Beecher | James Henry Beard | 5,3
+p514 | solomon-northup_twelve-years-a-slave | The Captive Slave | John Simpson | 5,3
+p515 | sophocles_antigone_francis-storr | The Spirit of the Summit | Frederic Leighton | 5,3
+p517 | stanley-g-weinbaum_short-fiction | Night | Mikalojus Konstantinas Čiurlionis | 5
+p518 | stendhal_the-charterhouse-of-parma_c-k-scott-moncrieff | The Battle of Waterloo | Jan Willem Pieneman | 5
+p519 | stephen-crane_the-red-badge-of-courage | Rations | Winslow Homer | 5,5
+p521 | stephen-vincent-benet_john-browns-body | The Last Moments of John Brown | Thomas Hovenden | 5,5
+p522 | suetonius_the-lives-of-the-caesars_j-c-rolfe | The Triumph of Titus | Lawrence Alma-Tadema | 5,5
+p523 | sun-tzu_the-art-of-war_lionel-giles | Portrait of the Imperial Bodyguard Zhanyinbao | An Unknown Artist | 5,6
+p524 | sylvia-townsend-warner_lolly-willowes | Cowslips in a Meadow—⁠Marshes | Eugeniusz Dąbrowa-Dąbrowski | 5
+p525 | theodore-dreiser_an-american-tragedy | Lake George, Free Study | John Frederick Kensett | 5
+p526 | theodore-dreiser_sister-carrie | New York Street | Childe Hassam | 5
+p527 | theodore-dreiser_the-titan | Charles Tyson Yerkes | Jan Van Beers | 5,3
+p528 | theodore-roosevelt_an-autobiography | Theodore Roosevelt | John Singer Sargent | 5,3
+p532 | thomas-hardy_a-pair-of-blue-eyes | Love’s Melancholy | Constant Mayer | 5,3
+p533 | thomas-hardy_jude-the-obscure | High Street, Oxford | J. M. W. Turner | 6
+p534 | thomas-hardy_short-fiction | Kegelgesellschaft⁠—Zehn Künstlerporträts | Franz von Lenbach | 5,4
+p535 | thomas-hardy_tess-of-the-durbervilles | The Milkmaid of Bordeaux | Francisco Goya | 5,4
+p536 | thomas-hardy_the-mayor-of-casterbridge | Portrait of Luman Reed | Asher Brown Durand | 5,3
+p537 | thomas-hardy_the-return-of-the-native | Heath with Standing Water | Frederic Golden Short | 5
+p538 | thomas-hardy_the-woodlanders | The Cornfield | John Constable | 5,5
+p539 | thomas-malory_le-morte-darthur | And When They Came to the Sword That the Hand Held, King Arthur Took It Up | N. C. Wyeth | 4,5
+p540 | thomas-paine_the-american-crisis | Allies Day, May 1917 | Childe Hassam | 5,5
+p541 | thornton-wilder_the-bridge-of-san-luis-rey | The Rope Bridge at Serinagur | Thomas Daniell | 5
+p542 | thornton-wilder_the-cabala | Italian Landscape | Bronisława Rychter-Janowska | 6
+p543 | ulysses-s-grant_personal-memoirs-of-ulysses-s-grant | General Ulysses S. Grant in the Trenches before Vicksburg | Ole Peter Hansen Balling | 5,3
+p544 | upton-sinclair_king-coal | The Fire Boss | George Luks | 5,3
+p545 | upton-sinclair_oil | Burning Oil Well at Night, Near Rouseville, Pennsylvania | James Hamilton | 5,4
+p546 | victor-hugo_les-miserables_isabel-f-hapgood | The Defense of Paris | Ernest Meissonier | 5
+p547 | victor-hugo_notre-dame-de-paris_isabel-f-hapgood | Notre Dame Seen from the Quai de la Tournelle | Jean-François Raffaëlli | 6
+p548 | virgil_the-aeneid_john-dryden | Aeneas and the Sibyl | An Unknown Artist | 4
+p549 | virginia-woolf_mrs-dalloway | Portrait of a Woman | Isaac Israëls | 5,4
+p550 | virginia-woolf_orlando | Queen Henrietta Maria with Sir Jeffrey Hudson | Anthony van Dyck | 5,4
+p551 | virginia-woolf_the-voyage-out | Lucia | Frederic Leighton | 5,4
+p552 | voltaire_candide_the-modern-library | Voltaire à son lever à Ferney, dictant à son secrétaire Collini | Jean Huber | 6
+p554 | w-e-b-du-bois_darkwater | Repose | Edward Mitchell Bannister | 5
+p555 | w-e-b-du-bois_the-quest-of-the-silver-fleece | The Cotton Pickers | Winslow Homer | 4
+p556 | w-h-hudson_the-purple-land | Rest Under Rocks | Stanisław Witkiewicz | 6
+p557 | w-somerset-maugham_ashenden | Terrace and Observation Deck at the Moulin de Blute-Fin, Montmartre | Vincent van Gogh | 5,5
+p558 | w-somerset-maugham_cakes-and-ale | Blue and Silver | David Muirhead | 5,3
+p559 | w-somerset-maugham_of-human-bondage | Portrait of Fyodor Shalyapin | Konstantin Korovin | 5,4
+p561 | wilkie-collins_basil | The Bayswater Omnibus | George W. Joy | 7
+p561b | wilkie-collins_basil | The Bayswater Omnibus | George W. Joy | 3,5,1.1
+p562 | wilkie-collins_man-and-wife | A Confession | John Collier | 6
+p563 | wilkie-collins_no-name | Retrospection | Thomas Eakins | 5,5
+p564 | wilkie-collins_the-dead-secret | The Silent Evening Hour | Benjamin Williams Leader | 5
+p565 | wilkie-collins_the-haunted-hotel | Palazzo da Mula, Venice | Claude Monet | 5
+p566 | wilkie-collins_the-law-and-the-lady | Lady in Black | Edvard Munch | 5,3
+p567 | wilkie-collins_the-moonstone | Study for “Portrait of an Indian” | Anne-Louis Girodet Roussy-Trioson | 5,3
+p568 | wilkie-collins_the-woman-in-white | Symphony in White, No. 1: The White Girl | James McNeill Whistler | 5,3
+p570 | willa-cather_o-pioneers | Song of the Lark | Winslow Homer | 5,4
+p571 | willa-cather_one-of-ours | Haystacks on the Newburyport Marshes | Martin Johnson Heade | 6
+p572 | willa-cather_the-professors-house | Desert Village, Arizona | Francis John McComas | 6
+p573 | willa-cather_the-song-of-the-lark | The Shepherd’s Star | Jules Breton | 5,3
+p574 | william-beckford_vathek_samuel-henley | Presentation of the Trophies | Vasily Vereshchagin | 5,5
+p575 | william-carlos-williams_poetry | In the Woods | Asher Brown Durand | 5,5
+p576 | william-congreve_the-way-of-the-world | The Love Letter | Jean-Honoré Fragonard | 5,4
+p577 | william-dean-howells_a-hazard-of-new-fortunes | The Third Avenue Railroad Depot | William H. Schenck | 5
+p578 | william-dean-howells_indian-summer | Ponte Santa Trinità | Childe Hassam | 5
+p579 | william-dean-howells_the-rise-of-silas-lapham | Boston Street Scene (Boston Common) | Edward Mitchell Bannister | 5,5
+p580 | william-faulkner_as-i-lay-dying | Untitled | Henry Ward Ranger | 5
+p581 | william-faulkner_soldiers-pay | Moonlight on Passamaquoddy Bay | George Inness | 7
+p583 | william-hazlitt_table-talk | Blind Orion Searching for the Rising Sun | Nicolas Poussin | 5,5,1.2
+p585 | william-makepeace-thackeray_barry-lyndon | Portrait of John Talbot, Later 1st Earl Talbot | Pompeo Batoni | 5,4
+p586 | william-makepeace-thackeray_the-history-of-henry-esmond | Beatrix Knighting Esmond | Augustus Leopold Egg | 6
+p587 | william-morris_the-water-of-the-wondrous-isles | The Island of Life | Arnold Böcklin | 5
+p588 | william-morris_the-well-at-the-worlds-end | “You Design Murder?” Richard Asked | Howard Pyle | 5,4
+p590 | william-shakespeare_alls-well-that-ends-well | The Ring | John White Alexander | 5,3
+p591 | william-shakespeare_antony-and-cleopatra | The Meeting of Antony and Cleopatra | Lawrence Alma-Tadema | 7
+p592 | william-shakespeare_as-you-like-it | In the Forest of Arden | John Collier | 5,5
+p593 | william-shakespeare_coriolanus | John Philip Kemble, as Coriolanus in Coriolanus by William Shakespeare | William Shakespeare , a painting completed in 1798 by Thomas Lawrence | 5,3
+p596 | william-shakespeare_henry-iv-part-i | Esquisse pour l’ancien Hôtel de Ville de Paris: Brissac négociant auprès des échevins l’entrée d’Henri IV dans Paris | Jean-Baptiste Messier | 5
+p597 | william-shakespeare_henry-iv-part-ii | Sir John Falstaff Reviewing His Ragged Regiment | John Gilbert | 5
+p598 | william-shakespeare_henry-v | Morning of the Battle of Agincourt | John Gilbert | 5
+p600 | william-shakespeare_henry-vi-part-ii | Chevalier conduisant son armée | Édouard Odier | 5,4
+p602 | william-shakespeare_henry-viii | The Courtship of Anne Boleyn | Emanuel Gottlieb Leutze | 5
+p603 | william-shakespeare_king-john | Herbert Beerbohm Tree as King John | Charles August Buchel | 5,3
+p605 | william-shakespeare_measure-for-measure | Mariana | John Everett Millais | 5,3
+p606 | william-shakespeare_much-ado-about-nothing | Esther Before Ahasuerus | Artemisia Gentileschi | 7
+p606b | william-shakespeare_much-ado-about-nothing | Esther Before Ahasuerus | Artemisia Gentileschi | 3,5
+p607 | william-shakespeare_othello | Ira Aldridge in the Role of Shakespeare’s Othello | William Mulready | 5,3
+p608 | william-shakespeare_poetry | The Chandos Portrait of William Shakespeare | John Taylor | 5,3
+p609 | william-shakespeare_richard-ii | Richard II Resigning the Crown to Bolingbroke | John Gilbert | 5,4
+p610 | william-shakespeare_romeo-and-juliet | The Kiss | Francesco Hayez | 5,4
+p611 | william-shakespeare_the-comedy-of-errors | Lord John Stuart and His Brother, Lord Bernard Stuart | Anthony van Dyck | 5,4
+p612 | william-shakespeare_the-merry-wives-of-windsor | Anne Page Inviting Slender to Dinner | Thomas Duncan | 5,5
+p613 | william-shakespeare_the-taming-of-the-shrew | The Taming of the Shrew | John Gilbert | 5
+p614 | william-shakespeare_the-tempest | A Scene From Shakespeare’s The Tempest | Francis Wheatley | 5
+p615 | william-shakespeare_the-two-gentlemen-of-verona | Two Gentlemen of Verona, Valentine Rescuing Sylvia from Proteus | William Holman Hunt | 5
+p616 | william-shakespeare_the-winters-tale | Autolycus | Charles Robert Leslie | 5
+p617 | william-shakespeare_timon-of-athens | The Parthenon | Frederic Edwin Church | 5
+p619 | william-shakespeare_troilus-and-cressida | Achilles Lamenting the Death of Patroclus | An Unknown Artist | 5
+p620 | william-shakespeare_twelfth-night | Olivia, Maria and Malvolio from “Twelfth Night,” Act III , Scene IV | Johann Heinrich Ramberg | 7
+p621 | winston-churchill_savrola | Épisode de la Commune, place de la Concorde | Gustave Clarence Rodolphe Boulanger | 6
+p622 | zane-grey_betty-zane | Meach-o-shín-gaw , Little White Bear | George Catlin | 5,3
+p623 | zane-grey_riders-of-the-purple-sage | Cliffs of the Upper Colorado River, Wyoming Territory | Thomas Moran | 6
+p624 | andre-norton_key-out-of-time | Moonlight, Wood Island Light | Winslow Homer | 6
+p625 | andre-norton_plague-ship | Dynamism of an Automobile | Luigi Russolo | 5
+p626 | andre-norton_star-born | Dinamismo Di Un Ciclista | Umberto Boccioni | 5
+p627 | andre-norton_star-hunter | States of Mind: Those Who Go | Umberto Boccioni | 5
+p628 | andre-norton_storm-over-warlock | Burning Steamer | Marcus Larson | 5
+p629 | andre-norton_the-defiant-agents | Transverse Line | Wassily Kandinsky | 7
+p630 | andre-norton_the-time-traders | Tierschicksale | Franz Marc | 6
+p631 | andre-norton_voodoo-planet | Materia | Umberto Boccioni | 5,4
+p632 | anna-katharine-green_hand-and-ring | View of Poestenkill, New York | Joseph H. Hidley | 5
+p633 | anthony-trollope_harry-heathcote-of-gangoil | A Break Away! | Tom Roberts | 6
+p634 | anthony-trollope_the-vicar-of-bullhampton | The Goose Girl | Valentine Cameron Prinsep | 4
+p635 | aristophanes_the-birds_the-athenian-society | Concert of Birds | Paul de Vos | 5
+p637 | arthur-ransome_racundras-first-cruise | The Channel at Gravelines, Evening | Georges Seurat | 6
+p638 | arthur-ransome_swallows-and-amazons | Derwent Water, with Skiddaw in the Distance | Joseph Wright of Derby | 6
+p639 | baroness-orczy_pimpernel-and-rosemary | A Rose | Thomas Anshutz | 5,3
+p640 | baroness-orczy_the-first-sir-percy | Portrait of a Man | Frans Hals | 5,3
+p642 | carolyn-wells_the-gold-bag | The Yellow Rose | Irving Ramsey Wiles | 5,3
+p643 | charlotte-m-yonge_the-clever-woman-of-the-family | Cliff Walk at Pourville | Claude Monet | 7
+p646 | dorothy-m-richardson_the-trap | Moulin de la Galette | Henri de Toulouse-Lautrec | 7
+p649 | edgar-rice-burroughs_beyond-thirty | Lion in Artis, Amsterdam | Auguste Allebé | 4
+p653 | edgar-saltus_mr-incouls-misadventure | Portrait of a Man with a Cigarette | An Unknown Artist | 5,3
+p654 | edgar-saltus_short-fiction | Fifth Avenue, New York | Colin Campbell Cooper | 5
+p655 | edgar-saltus_the-perfume-of-eros | Wet Night, Gramercy Park (After Rain; Nocturne) | Ernest Lawson | 5
+p656 | edgar-saltus_the-truth-about-tristrem-varick | Portrait of a Young Man | Anne Goldthwaite | 5,3
+p657 | edgar-wallace_the-crimson-circle | Clockmaker | Yrjö Ollila | 5,3
+p658 | edgar-wallace_the-door-with-seven-locks | The Door | Helene Schjerfbeck | 5,5
+p659 | edgar-wallace_the-law-of-the-four-just-men | Ludgate Hill | Wilhelm Trübner | 5,5
+p660 | edgar-wallace_the-mind-of-mr-j-g-reeder | Archibald Simpson, Architect | James Giles | 5,3
+p662 | fergus-hume_the-mystery-of-a-hansom-cab | Fifth Avenue Nocturne | Childe Hassam | 5,5
+p667 | george-bernard-shaw_fannys-first-play | Music Hall Audience | Thérèse Lessore | 5,4
+p669 | george-macdonald_if-i-had-a-father | A Painter’s Studio | Louis-Léopold Boilly | 6,5
+p670 | george-macdonald_poetry | The Bard | John Martin | 6,4
+p672 | george-macdonald_within-and-without | The Sunlight | Ture Nikolaus Cederström | 5,4
+p673 | h-c-mcneile_bulldog-drummond | Swooping Down on a Hostile Plane | C. R. W. Nevinson | 5,5
+p678 | henry-van-dyke-jr_the-house-of-rimmon | Belshazzar’s Feast | John Martin | 5
+p679 | herbert-gorman_the-place-called-dagon | The Chasseur in the Forest | Caspar David Friedrich | 5,6
+p680 | j-storer-clouston_the-man-from-the-clouds | Caught in the Act | Harry Townsend | 5,4
+p683 | james-branch-cabell_domnei | The Accolade | Edmund Blair Leighton | 5,4
+p684 | james-branch-cabell_the-cords-of-vanity | Les Belles de Nuit | Jean Béraud | 5
+p687 | joseph-conrad_ford-madox-ford_romance | View of a Harbour | Caspar David Friedrich | 5,5
+p688 | joseph-conrad_ford-madox-ford_the-inheritors | Portrait of George Jacob Holyoake (1817⁠–⁠1906) | William Holyoake | 6
+p690 | louis-joseph-vance_the-lone-wolf | L’Esplanade des Invalides, en 1916 | Henri Gervex | 5,6
+p691 | maria-lowell_poetry | Melancholia | Domenico Fetti | 5,4
+p692 | max-weber_the-protestant-ethic-and-the-spirit-of-capitalism_talcott-parsons | Pilgrims Going to Church | George Henry Boughton | 6
+p693 | mor-jokai_midst-the-wild-carpathians_robert-nisbet-bain | Crocuses with Snowy Mountains Behind | Stanisław Witkiewicz | 5
+p694 | mor-jokai_the-slaves-of-the-padishah_robert-nisbet-bain | Combat of a Greek and a Turk | An Unknown Artist | 5,4
+p695 | mourning-dove_cogewea-the-half-blood | Canadian Rockies (Lake Louise) | Albert Bierstadt | 5
+p696 | samuel-taylor-coleridge_robert-southey_the-fall-of-robespierre | The Festival of the Fédération, 14 July 1790, on the Champ-de-Mars | Charles Thévenin | 5
+p699 | walter-white_flight | High Bridge at Night, New York City | Ernest Lawson | 5
+p700 | walter-white_the-fire-in-the-flint | Picking Cotton | William Gilbert Gaul | 6
+p0c | a-a-milne_the-house-at-pooh-corner | The Old Footbridge Over the River Cole at Yardley | Frederick Henry Henshaw | 1.585,4.591,2.365
+p1c | a-a-milne_the-red-house-mystery | The Canal at ’s-Graveland | Pieter Gerardus van Os | 2.491,6.653,2.200
+p3c | a-a-milne_winnie-the-pooh | Long Island Farmhouses | William Sidney Mount | 7.534,3.909,2.365
+p4c | a-e-w-mason_the-four-feathers | Arab Mendicant in Meditation | Charles Camino | 5.000,6.637,1.800
+p6c | aesop_fables_v-s-vernon-jones | The Fox Visiting the Heron | Frans Snyders | 8.330,4.379,1.559
+p9c | agatha-christie_the-big-four | Shakinpelaajat (Chess Players) | Peter Alfred Schou | 7.423,6.333,1.935
+p12c | agatha-christie_the-murder-on-the-links | The Brioche | Édouard Manet | 8.241,6.636,2.365
+p13c | agatha-christie_the-mystery-of-the-blue-train | Ausfahrender Zug | Hermann Pleuer | 1.750,4.111,1.935
+p19c | alexandre-dumas_the-black-tulip_p-f-collier-and-son | Floral Still Life | Hans Bollongier | 5.000,6.672,2.200
+p27c | ann-radcliffe_a-sicilian-romance | Evening: Landscape with an Aqueduct | Théodore Géricault | 2.289,3.227,2.365
+p29c | anna-katharine-green_lost-mans-lane | Twilight After the Rain | Norwood MacGilvary | 5.000,5.273,2.245
+p38c | anthony-hope_the-prisoner-of-zenda | View of La Crescenza | Claude Lorrain | 8.228,4.111,1.935
+p48c | anthony-trollope_phineas-redux | Charing Cross Bridge, London | Camille Pissarro | 8.273,6.333,1.935
+p56c | anthony-trollope_the-warden | Last Muster | Hubert von Herkomer | 2.491,6.059,2.200
+p64c | arnold-bennett_the-old-wives-tale | Girls Binding Garlands | Albert Edelfelt | 1.586,5.273,2.365
+p65c | arthur-conan-doyle_brigadier-gerard-stories | Vive l’Empereur! | Édouard Detaille | 8.171,3.909,2.365
+p68c | arthur-conan-doyle_the-casebook-of-sherlock-holmes | Fire in London, Seen from Hampstead | John Constable | 8.318,3.556,1.935
+p70c | arthur-conan-doyle_the-memoirs-of-sherlock-holmes | The Great Fall of the Reichenbach | J. M. W. Turner | 7.044,6.570,1.800
+p72c | arthur-conan-doyle_the-sign-of-the-four | Rough Weather | Emile Claus | 7.927,5.955,2.365
+p87c | benjamin-disraeli_sybil | When the Day Is Done | Thomas Faed | 1.960,5.778,1.935
+p88c | bertrand-russell_the-problems-of-philosophy | Still Life with Cheese | Floris Claesz. van Dijck | 1.683,6.333,1.935
+p92c | booth-tarkington_the-magnificent-ambersons | The Hatch Family | Eastman Johnson | 1.748,5.778,1.935
+p94c | charles-darwin_the-origin-of-species | The Sick Monkey | Edwin Landseer | 4.373,5.982,2.200
+p95c | charles-darwin_the-voyage-of-the-beagle | The Nitrate Ship | Thomas Somerscales | 5.000,6.636,2.365
+p96c | charles-dickens_a-christmas-carol | The New Bonnet | Eastman Johnson | 1.683,5.273,2.365
+p97c | charles-dickens_a-tale-of-two-cities | Camille Desmoulins au Palais-Royal | Félix-Joseph Barrias | 2.491,4.548,2.200
+p100c | charles-dickens_david-copperfield | The Writer | Carl Spitzweg | 5.000,6.959,2.200
+p108c | charles-dickens_the-mystery-of-edwin-drood | Kirchhofpforte | Caspar David Friedrich | 7.702,2.545,2.365
+p113c | charles-robert-maturin_melmoth-the-wanderer | Shipwreck Off a Rocky Coast | Thomas Buttersworth | 7.441,6.333,1.935
+p132c | david-hume_a-treatise-of-human-nature | Soap Bubbles | Jean Baptiste Siméon Chardin | 4.366,5.955,2.228
+p138c | dorothy-m-richardson_honeycomb | Interior in Strandgade, Sunlight on the Floor | Vilhelm Hammershøi | 1.866,5.955,2.365
+p139c | dorothy-m-richardson_interim | Anna ved klaveret | Michael Ancher | 2.368,2.545,2.338
+p141c | dorothy-m-richardson_the-tunnel | Sylvia Darning | Harold Gilman | 8.108,5.955,2.365
+p146c | e-m-forster_where-angels-fear-to-tread | A Tuscan Farm | Edward Bruce | 1.909,4.767,1.559
+p152c | e-nesbit_the-story-of-the-amulet | The Visit of the Queen of Sheba to King Solomon | Edward Poynter | 8.235,2.545,2.365
+p153c | e-nesbit_the-story-of-the-treasure-seekers | The Meeting | Marie Bashkirtseff | 5.670,5.273,2.365
+p159c | earl-derr-biggers_the-chinese-parrot | Still Life with Artichokes and a Parrot | An Unknown Artist | 8.236,6.333,1.935
+p161c | edgar-allan-poe_the-narrative-of-arthur-gordon-pym-of-nantucket | De Windstoot | Willem van de Velde the Younger | 6.927,6.636,2.265
+p164c | edgar-rice-burroughs_the-land-that-time-forgot | Lundy Island | Charles Thomas Burt | 6.882,5.983,2.200
+p168c | edgar-wallace_the-four-just-men | St. Paul’s and Blackfriars Bridge | William Marlow | 8.216,6.333,1.935
+p172c | edith-wharton_hudson-river-bracketed | Autumn⁠—On the Hudson River | Jasper Francis Cropsey | 1.799,5.543,1.559
+p174c | edith-wharton_the-age-of-innocence | In the Loge | Mary Cassatt | 3.100,3.909,2.226
+p177c | edmund-spenser_the-faerie-queene | The Ermine Portrait of Elizabeth I of England | William Segar | 5.530,6.333,1.854
+p178c | edna-ferber_cimarron | The Open Range | W. Herbert Dunton | 8.247,6.333,1.935
+p179c | edna-ferber_so-big | Mother and Child | Gari Melchers | 3.677,5.273,2.354
+p180c | edward-bellamy_looking-backward | The Willimantic Thread Factory | Julian Alden Weir | 2.216,5.155,1.559
+p184c | elizabeth-gaskell_north-and-south | Der Streik | Robert Koehler | 1.666,3.000,1.935
+p193c | ernest-hemingway_short-fiction | Bullfight in a Divided Ring , | Francisco Goya | 1.709,6.636,2.365
+p196c | erskine-childers_the-riddle-of-the-sands | Regatta at Sainte-Adresse | Claude Monet | 8.361,5.273,2.365
+p204c | ford-madox-ford_the-good-soldier | At Mouquin’s | William Glackens | 6.882,4.571,2.200
+p205c | ford-madox-ford_the-last-post | The Hay-Wain | John Constable | 8.190,5.778,1.935
+p218c | freeman-wills-crofts_the-ponson-case | View in Gidley Park, Devon | William Widgery | 5.627,6.666,2.200
+p223c | fyodor-dostoevsky_demons_constance-garnett | A Studio in Batignolles | Henri Fantin-Latour | 1.914,4.111,1.935
+p228c | fyodor-sologub_the-created-legend_john-cournos | Wonderland | August Strindberg | 6.255,6.763,2.200
+p229c | g-k-chesterton_heretics | Wine, Cheese, and Fruit | John F. Francis | 1.796,6.636,2.365
+p234c | g-k-chesterton_the-incredulity-of-father-brown | L’église de Marissel, près de Beauvais | Jean-Baptiste-Camille Corot | 7.044,5.844,1.800
+p239c | geoffrey-chaucer_the-canterbury-tales | Lonely Ride | Hans Thoma | 5.000,6.636,2.279
+p240c | george-bernard-shaw_arms-and-the-man | A Cavalryman | Alphonse-Marie-Adolphe de Neuville | 6.282,4.591,2.260
+p241c | george-bernard-shaw_back-to-methuselah | The Garden of Eden | Roelant Savery | 8.394,5.778,1.935
+p248c | george-bernard-shaw_mrs-warrens-profession | The Englishman at the Moulin Rouge | Henri de Toulouse-Lautrec | 5.000,4.570,2.200
+p256c | george-eliot_the-mill-on-the-floss | Watermill at Gillingham | John Constable | 2.439,3.227,2.256
+p259c | george-macdonald_at-the-back-of-the-north-wind | Night with Her Train of Stars | Edward Robert Hughes | 1.620,5.778,1.935
+p270c | guy-de-maupassant_pierre-and-jean_clara-bell | The Beach at Sainte-Adresse | Claude Monet | 1.622,6.636,2.365
+p272c | h-beam-piper_little-fuzzy | Exotic Landscape | Henri Rousseau | 1.899,3.227,2.365
+p278c | h-g-wells_mr-britling-sees-it-through | Wivenhoe Park | John Constable | 1.773,5.931,1.559
+p296c | henry-james_the-portrait-of-a-lady | Madame Paul Escudier (Louise Lefevre) | John Singer Sargent | 6.882,3.799,2.200
+p301c | henryk-sienkiewicz_the-deluge_jeremiah-curtin | Departure of John III Sobieski and Marysieńka Sobieska from Wilanów | Józef Brandt | 1.897,3.603,1.559
+p302c | henryk-sienkiewicz_with-fire-and-sword_jeremiah-curtin | Standard-Bearer on the Battlefield | Józef Brandt | 6.255,3.808,2.200
+p304c | hilaire-belloc_the-four-men | A Windmill Near Brighton | John Constable | 2.040,4.667,1.935
+p307c | honore-de-balzac_father-goriot_ellen-marriage | Young Man at the Window | Gustave Caillebotte | 2.956,2.639,1.800
+p309c | hope-mirrlees_lud-in-the-mist | The Wealth of Autumn | Andrew John Henry Way | 4.373,5.970,2.200
+p310c | hugh-lofting_the-story-of-doctor-dolittle | A Portrait | Levi Wells Prentice | 2.404,5.273,2.295
+p312c | hugh-walpole_the-secret-city | The First Cloud | William Quiller Orchardson | 7.857,5.155,1.559
+p314c | ivan-bunin_the-village_isabel-f-hapgood | Thunderstorm | Józef Chełmoński | 1.709,5.778,1.935
+p316c | ivan-turgenev_fathers-and-children_constance-garnett | By the Table | Henri Fantin-Latour | 1.594,5.955,2.365
+p320c | j-m-synge_the-playboy-of-the-western-world | The Bell Inn | George Morland | 8.295,6.636,2.365
+p321c | j-s-fletcher_scarhaven-keep | Landscape with the Ruins of the Castle of Egmond | Jacob van Ruisdael | 1.654,6.636,2.365
+p322c | j-s-fletcher_the-borough-treasurer | Petersfield Square | William Gunning King | 1.692,4.591,2.365
+p327c | jacob-grimm_wilhelm-grimm_household-tales_margaret-hunt | Red Riding Hood | John Everett Millais | 4.489,3.362,1.800
+p333c | james-stephens_irish-fairy-tales | Road in the Woods | An Unknown Artist | 5.000,4.537,2.200
+p340c | jane-austen_persuasion | Woman at a Window | Caspar David Friedrich | 5.634,3.909,2.228
+p342c | jane-austen_sense-and-sensibility | At the Mirror | Georg Friedrich Kersting | 5.000,5.285,2.200
+p347c | johanna-spyri_heidi_elisabeth-p-stork | Spring in the Alps | Giovanni Segantini | 1.724,3.603,1.559
+p348c | john-buchan_greenmantle | The Grand Vizier Crossing the Atmeydanı | Jean Baptiste Vanmour | 1.606,5.273,2.365
+p355c | john-gay_the-beggars-opera | The Beggar’s Opera | William Hogarth | 8.317,5.955,2.365
+p360c | john-ruskin_unto-this-last | The Return to the Fold | Anton Mauve | 1.919,3.603,1.559
+p362c | john-stuart-mill_the-subjection-of-women | Woman Mending | Camille Pissarro | 6.924,4.591,2.261
+p364c | johnston-mcculley_the-mark-of-zorro | Long-Tailed Red Fox | John Woodhouse Audubon | 8.253,3.909,2.365
+p367c | joseph-conrad_almayers-folly | Landscape in the Dutch East Indies | Maurits van den Kerkhoff | 5.000,3.909,2.365
+p369c | joseph-conrad_chance | Summer Day | Frank Weston Benson | 5.000,5.955,2.365
+p370c | joseph-conrad_short-fiction | All Hands to the Pumps | Henry Scott Tuke | 2.491,3.087,2.200
+p371c | joseph-conrad_suspense | The Coast of Genoa | Jasper Francis Cropsey | 2.097,3.603,1.559
+p373c | joseph-conrad_the-mirror-of-the-sea | The Pool, London | Edwin Edwards | 1.575,2.545,2.365
+p375c | joseph-conrad_the-rescue | Point Judith, Rhode Island | Martin Johnson Heade | 8.188,3.603,1.559
+p380c | joshua-slocum_sailing-alone-around-the-world | La Mer orageuse | Gustave Courbet | 1.608,6.636,2.365
+p381c | jules-verne_michael-strogoff_w-h-g-kingston | Morning of Execution of Streltsy | Vasily Surikov | 1.571,5.778,1.935
+p389c | l-frank-baum_ozma-of-oz | Desert Motif from the Journey to Egypt | Jan Ciągliński | 8.331,6.636,2.365
+p391c | l-frank-baum_the-marvelous-land-of-oz | A Farm in Brittany | Paul Gauguin | 1.735,2.545,2.365
+p392c | l-frank-baum_the-road-to-oz | Stylized Landscape | An Unknown Artist | 8.242,5.778,1.935
+p394c | l-m-montgomery_anne-of-avonlea | Country School | Winslow Homer | 1.729,6.333,1.935
+p396c | l-m-montgomery_the-blue-castle | Cabin in Algonquin Park | Max Brödel | 7.945,3.603,1.559
+p401c | lewis-carroll_sylvie-and-bruno | Uczące się dzieci | Saturnin Świerzyński | 5.000,5.273,2.289
+p404c | louis-hemon_maria-chapdelaine_w-h-blake | A Quebec Village in Winter | Clarence Gagnon | 8.321,6.636,2.365
+p411c | margaret-oliphant_phoebe-junior | Two Women in a Grove | Eugeniusz Wrzeszcz | 1.736,4.667,1.935
+p413c | margaret-oliphant_the-perpetual-curate | February Fill Dyke | Benjamin Williams Leader | 8.253,3.556,1.935
+p415c | maria-edgeworth_castle-rackrent | Powerscourt, County Wicklow, Ireland | George Barret | 1.652,5.273,2.365
+p419c | mark-twain_puddnhead-wilson | Missouri Courtroom | William Josiah Brickey , | 2.551,6.636,2.365
+p427c | maurice-leblanc_arsene-lupin-versus-herlock-sholmes_george-morehead | François Flameng and Paul Helleu | John Singer Sargent | 5.000,4.591,2.248
+p430c | maurice-leblanc_the-eight-strokes-of-the-clock_alexander-teixeira-de-mattos | Paris Street; Rainy Day | Gustave Caillebotte | 1.699,4.591,2.365
+p439c | nathaniel-hawthorne_the-blithedale-romance | Cider Making | William Sidney Mount | 1.726,6.636,2.365
+p443c | niccolo-machiavelli_discourses-on-livy_ninian-hill-thomson | Brutus Condemning His Sons to Death | Guillaume Guillon Lethière | 1.807,5.543,1.559
+p444c | nikolai-gogol_dead-souls_c-j-hogarth | The Abolition of Serfdom in Russia | Alphonse Mucha | 1.840,6.333,1.935
+p445c | o-henry_short-fiction | The Soul of the Soulless City | C. R. W. Nevinson | 3.745,2.153,2.200
+p455c | owen-wister_the-virginian | The Roping | William Robinson Leigh | 6.255,3.119,2.200
+p456c | p-g-wodehouse_a-damsel-in-distress | Malvern Hall | John Constable | 1.760,5.222,1.935
+p458c | p-g-wodehouse_leave-it-to-psmith | Castle and Watermill by a River | a River , a painting completed in 1670 by Jacob van Ruisdael | 2.491,4.589,2.200
+p461c | p-g-wodehouse_piccadilly-jim | Crossing the Brook | J. M. W. Turner | 2.390,4.591,2.311
+p464c | p-g-wodehouse_school-stories | Harrow School | John Fulleylove | 2.491,4.504,2.200
+p466c | p-g-wodehouse_something-new | Eton College from Windsor | Ernest William Haslehust | 1.847,4.379,1.559
+p474c | r-austin-freeman_the-eye-of-osiris | The Egyptian Window | Lawrence Alma-Tadema | 1.662,3.909,2.365
+p478c | radclyffe-hall_adams-breed | Pariser Café | Albert Weisgerber | 8.183,6.636,2.365
+p479c | rafael-sabatini_captain-blood | Captain Keitt | Howard Pyle | 5.627,2.917,2.200
+p482c | richard-brinsley-sheridan_the-school-for-scandal | The Ladies Waldegrave | Joshua Reynolds | 8.168,6.636,2.365
+p483c | richard-henry-dana-jr_two-years-before-the-mast | Kalme zee | Hendrik Willem Mesdag | 5.627,6.639,2.200
+p486c | robert-frost_new-hampshire | Twilight in the Cedars at Darien, Connecticut | John Frederick Kensett | 1.790,3.000,1.935
+p494c | robert-louis-stevenson_treasure-island | One More Step, Mr. Hands | N. C. Wyeth | 3.745,5.273,2.200
+p499c | s-s-van-dine_the-benson-murder-case | Interiør med en samovar. Aften | Peter Ilsted | 5.000,5.222,1.935
+p500c | s-s-van-dine_the-canary-murder-case | The Whist Players | John Collier | 8.171,5.222,1.935
+p501c | s-s-van-dine_the-greene-murder-case | In the Library | Józef Rapacki | 5.000,6.137,2.200
+p502c | samuel-butler_erewhon-revisited | Rainy Season in the Tropics | Frederic Edwin Church | 8.245,6.333,1.935
+p505c | sarah-orne-jewett_the-country-of-the-pointed-firs | Mount Starr King, Yosemite | Albert Bierstadt | 2.839,3.991,1.559
+p506c | sax-rohmer_brood-of-the-witch-queen | The Great Pyramid, Giza | Adrien Dauzats | 4.373,6.684,2.200
+p508c | selma-lagerlof_the-story-of-gosta-berling_pauline-bancroft-flach | Friends | Hanna Hirsch-Pauli | 8.277,5.273,2.365
+p509c | selma-lagerlof_the-wonderful-adventures-of-nils_velma-swanston-howard | Det Gamla Slottet | Prince Eugen | 5.000,6.636,2.365
+p511c | sherwood-anderson_winesburg-ohio | Main Street, Montreal | Louis Wiesenberg | 3.118,4.572,2.200
+p518c | stendhal_the-charterhouse-of-parma_c-k-scott-moncrieff | The Battle of Waterloo | Jan Willem Pieneman | 1.762,5.778,1.935
+p519c | stephen-crane_the-red-badge-of-courage | Rations | Winslow Homer | 7.509,2.400,2.200
+p521c | stephen-vincent-benet_john-browns-body | The Last Moments of John Brown | Thomas Hovenden | 2.455,3.227,2.239
+p522c | suetonius_the-lives-of-the-caesars_j-c-rolfe | The Triumph of Titus | Lawrence Alma-Tadema | 7.044,6.640,1.800
+p524c | sylvia-townsend-warner_lolly-willowes | Cowslips in a Meadow—⁠Marshes | Eugeniusz Dąbrowa-Dąbrowski | 1.631,2.545,2.365
+p525c | theodore-dreiser_an-american-tragedy | Lake George, Free Study | John Frederick Kensett | 8.187,6.333,1.935
+p526c | theodore-dreiser_sister-carrie | New York Street | Childe Hassam | 6.939,5.955,2.284
+p532c | thomas-hardy_a-pair-of-blue-eyes | Love’s Melancholy | Constant Mayer | 4.373,3.776,2.200
+p537c | thomas-hardy_the-return-of-the-native | Heath with Standing Water | Frederic Golden Short | 1.632,5.931,1.559
+p539c | thomas-malory_le-morte-darthur | And When They Came to the Sword That the Hand Held, King Arthur Took It Up | N. C. Wyeth | 7.064,5.222,1.814
+p540c | thomas-paine_the-american-crisis | Allies Day, May 1917 | Childe Hassam | 3.079,6.636,2.256
+p541c | thornton-wilder_the-bridge-of-san-luis-rey | The Rope Bridge at Serinagur | Thomas Daniell | 8.280,6.636,2.365
+p547c | victor-hugo_notre-dame-de-paris_isabel-f-hapgood | Notre Dame Seen from the Quai de la Tournelle | Jean-François Raffaëlli | 1.738,6.636,2.365
+p556c | w-h-hudson_the-purple-land | Rest Under Rocks | Stanisław Witkiewicz | 1.756,6.333,1.935
+p557c | w-somerset-maugham_ashenden | Terrace and Observation Deck at the Moulin de Blute-Fin, Montmartre | Vincent van Gogh | 3.118,5.286,2.200
+p561c | wilkie-collins_basil | The Bayswater Omnibus | George W. Joy | 2.186,3.603,1.559
+p571c | willa-cather_one-of-ours | Haystacks on the Newburyport Marshes | Martin Johnson Heade | 1.663,5.931,1.559
+p572c | willa-cather_the-professors-house | Desert Village, Arizona | Francis John McComas | 1.856,2.545,2.365
+p573c | willa-cather_the-song-of-the-lark | The Shepherd’s Star | Jules Breton | 5.000,3.134,2.200
+p574c | william-beckford_vathek_samuel-henley | Presentation of the Trophies | Vasily Vereshchagin | 6.882,5.985,2.200
+p576c | william-congreve_the-way-of-the-world | The Love Letter | Jean-Honoré Fragonard | 7.530,6.636,2.223
+p577c | william-dean-howells_a-hazard-of-new-fortunes | The Third Avenue Railroad Depot | William H. Schenck | 1.608,5.955,2.365
+p587c | william-morris_the-water-of-the-wondrous-isles | The Island of Life | Arnold Böcklin | 8.235,3.000,1.935
+p588c | william-morris_the-well-at-the-worlds-end | “You Design Murder?” Richard Asked | Howard Pyle | 5.000,2.175,2.200
+p598c | william-shakespeare_henry-v | Morning of the Battle of Agincourt | John Gilbert | 1.619,5.955,2.365
+p605c | william-shakespeare_measure-for-measure | Mariana | John Everett Millais | 2.451,3.227,2.243
+p616c | william-shakespeare_the-winters-tale | Autolycus | Charles Robert Leslie | 8.365,3.227,2.365
+p617c | william-shakespeare_timon-of-athens | The Parthenon | Frederic Edwin Church | 1.664,6.333,1.935
+p621c | winston-churchill_savrola | Épisode de la Commune, place de la Concorde | Gustave Clarence Rodolphe Boulanger | 1.673,6.636,2.365
+p623c | zane-grey_riders-of-the-purple-sage | Cliffs of the Upper Colorado River, Wyoming Territory | Thomas Moran | 1.775,6.333,1.935
+p624c | andre-norton_key-out-of-time | Moonlight, Wood Island Light | Winslow Homer | 1.675,6.636,2.365
+p628c | andre-norton_storm-over-warlock | Burning Steamer | Marcus Larson | 1.654,5.273,2.365
+p629c | andre-norton_the-defiant-agents | Transverse Line | Wassily Kandinsky | 2.607,4.111,1.935
+p632c | anna-katharine-green_hand-and-ring | View of Poestenkill, New York | Joseph H. Hidley | 1.812,6.333,1.935
+p633c | anthony-trollope_harry-heathcote-of-gangoil | A Break Away! | Tom Roberts | 1.770,6.636,2.365
+p635c | aristophanes_the-birds_the-athenian-society | Concert of Birds | Paul de Vos | 8.387,6.636,2.365
+p638c | arthur-ransome_swallows-and-amazons | Derwent Water, with Skiddaw in the Distance | Joseph Wright of Derby | 1.576,6.636,2.365
+p643c | charlotte-m-yonge_the-clever-woman-of-the-family | Cliff Walk at Pourville | Claude Monet | 1.739,5.955,2.365
+p654c | edgar-saltus_short-fiction | Fifth Avenue, New York | Colin Campbell Cooper | 8.329,6.636,2.365
+p656c | edgar-saltus_the-truth-about-tristrem-varick | Portrait of a Young Man | Anne Goldthwaite | 5.642,5.273,2.263
+p659c | edgar-wallace_the-law-of-the-four-just-men | Ludgate Hill | Wilhelm Trübner | 2.956,3.423,1.800
+p669c | george-macdonald_if-i-had-a-father | A Painter’s Studio | Louis-Léopold Boilly | 5.632,5.955,2.219
+p683c | james-branch-cabell_domnei | The Accolade | Edmund Blair Leighton | 4.373,5.335,2.200
+p687c | joseph-conrad_ford-madox-ford_romance | View of a Harbour | Caspar David Friedrich | 7.509,5.968,2.200
+p691c | maria-lowell_poetry | Melancholia | Domenico Fetti | 5.627,4.569,2.200
+p693c | mor-jokai_midst-the-wild-carpathians_robert-nisbet-bain | Crocuses with Snowy Mountains Behind | Stanisław Witkiewicz | 8.255,3.909,2.365
+p695c | mourning-dove_cogewea-the-half-blood | Canadian Rockies (Lake Louise) | Albert Bierstadt | 8.200,3.000,1.935
+p696c | samuel-taylor-coleridge_robert-southey_the-fall-of-robespierre | The Festival of the Fédération, 14 July 1790, on the Champ-de-Mars | Charles Thévenin | 8.218,6.333,1.935

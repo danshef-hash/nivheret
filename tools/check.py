@@ -1,7 +1,7 @@
-# checks episodes.json before it is pushed: python3 tools/check.py
+# checks episodes.json before it is pushed: python3 tools/check.py ; with a file name, also the episodes prepared in that file
 import json,os,re,sys
 root=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));bad=[]
-L=json.load(open(root+'/episodes.json',encoding='utf-8'));page=open(root+'/index.html',encoding='utf-8').read()
+L=json.load(open(root+'/episodes.json',encoding='utf-8'));L+=[e for f in sys.argv[1:] for e in json.load(open(f,encoding='utf-8'))];page=open(root+'/index.html',encoding='utf-8').read()
 IDEAS='evil repair body soul humble great pray truth mind faith self heart virtue meaning machine nature story power free meet'.split()
 # a link must be the page of one episode, on a service that answers when we ask it (see links.js)
 DIRECT=(r'https://open\.spotify\.com/episode/[A-Za-z0-9]{22}',r'https://www\.youtube\.com/watch\?v=[\w-]{11}',r'https://www\.spreaker\.com/episode/(?:[\w%-]+--)?\d{6,}',r'https://podcasts\.apple\.com/[a-z]{2}/podcast/(?:[^/?]+/)?id\d+\?i=\d+')

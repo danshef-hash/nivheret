@@ -23,7 +23,7 @@ for c,k in (('m',7),('h',4),('t',3),('s',5)):
         for j in range(min(m,len(G))):s=G[(day*m+j)%len(G)];print(' | '.join(s),'|',have(s[1]))
 # free paintings; words after the command (python3 tools/shows.py sea night) show only those that match
 P=[l.rstrip('\n').split(' | ',1) for l in open(root+'/tools/paintings.txt',encoding='utf-8') if ' | ' in l and l[0]!='#']
-used={e['img']:e['added'] for e in L};same=lambda n:re.sub(r'^(p\d+)[bc]$',r'\1',n);recent={same(e['img']) for e in L[-60:]}
+used={e['img']:e['added'] for e in L};same=lambda n:re.sub(r'^(p\d+)[bcd]$',r'\1',n);recent={same(e['img']) for e in L[-60:]}
 free=[(n,d) for n,d in P if n not in used and os.path.exists(f'{root}/art/x-{n}.webp')];now=[(n,d) for n,d in free if same(n) not in recent]
 ask=[w.lower() for w in sys.argv[1:]];show=[(n,d) for n,d in now if not ask or any(w in d.lower() for w in ask)]
 print(f'\nFREE PAINTINGS ({len(free)} left, enough for about {len(free)//4} nights)');[print(n,'=',d) for n,d in show]

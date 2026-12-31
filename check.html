@@ -4,7 +4,7 @@
 <script src="links.js"></script>
 <script>
 // check.html            the live bank
-// check.html?ref=NAME   episodes.json from another branch or commit, before it goes live
+// check.html?ref=NAME   episodes.json from another branch or commit, before it goes live; &file=tools/stock/batch.json tests the episodes prepared for the large update
 // check.html?all=1      show also the good ones
 // check.html?find=WORDS real episodes by name (Apple's open catalogue), with their direct links
 // check.html?shows=TOPIC,TOPIC   Hebrew podcasts by topic, with their Apple ids; &has=2026-01-01 keeps those with a newer episode
@@ -49,7 +49,7 @@ const short=u=>{const m=String(u).match(/id(\d+)\?i=(\d+)/);return m?`https://po
   const page=await txt('index.html'),i=page.indexOf('const E=['),built=new Function('return '+page.slice(i+8,page.indexOf('\n];',i)+2))();
   const safe=/^[\w./-]{1,80}$/.test(ref||'')&&!ref.includes('..');
   const live=JSON.parse(await txt('episodes.json')),fix=JSON.parse(await txt('links.json').catch(()=>'{}'));
-  const more=safe?JSON.parse(await txt(`https://raw.githubusercontent.com/danshef-hash/nivheret/${ref}/episodes.json`)):live;
+  const more=safe?JSON.parse(await txt(`https://raw.githubusercontent.com/danshef-hash/nivheret/${ref}/${Q.get('file')==='tools/stock/batch.json'?'tools/stock/batch.json':'episodes.json'}`)):live;
   const had=new Set(live.map(e=>e.id+' '+e.u)),L=(safe?more.filter(e=>!had.has(e.id+' '+e.u)):[...built,...more].filter(e=>fix[e.id]!==null).map(e=>({...e,...fix[e.id]})));
   const R=[];let n=0;const work=async()=>{while(n<L.length){const e=L[n++],r=await Links.look(e.u);
     if(r.state==='ok'){if(Links.like(e.t,r.t)<.5)r.state='wrong';const w=[];
